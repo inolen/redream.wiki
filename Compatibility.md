@@ -21,7 +21,7 @@ Bangai-O (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Black s
 Blue Stinger (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Starts, seems playable.
 Bomber hehhe! (Japan) | In game.
 Buggy Heat (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable at 30 FPS.
-Bust-A-Move 4 (PAL) | Crashes : MMU not currently supported.  [#85](https://github.com/inolen/redream/issues/85)
+Bust-A-Move 4 (PAL) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Crashes : MMU not currently supported.  [#85](https://github.com/inolen/redream/issues/85)
 Capcom vs. SNK (PAL)| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Check failed: res == 0. video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)
 ChuChu Rocket! (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable
 Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger
@@ -29,7 +29,7 @@ Daytona USA 2001 (PAL) (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?
 ECCO the Dolphin - Defender of the Future (PAL, NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, lots of glitches. Crashes : Check failed: res == 0 video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)| ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
 F1 World Grand Prix (Europe) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but 'invalid interrupt type. core dumped' when pushing A at the beginning of a race.
 F1 World Grand Prix II (Europe) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but 'Check failed: res == 0 [/redream-master/src/host/sdl_host.c:278] video_bind_context failed: Unable to make GL context current' Erreur de segmentation (core dumped) at the beginning of a race. [#109](https://github.com/inolen/redream/issues/109)
-F355 Challenge (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported.
+F355 Challenge (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported. [#85](https://github.com/inolen/redream/issues/85)
 Gauntlet Legends | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)Playable, issues with broken effects and disappearing polys
 House of the Dead 2 (PAL, NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. | ![capture du 2017-06-24 11-09-50](https://user-images.githubusercontent.com/14124836/27507359-ba01e7fc-58cd-11e7-85c8-be9935086db6.png)
 Hydro Thunder (PAL) | Playable, but glitches and bad sound.
