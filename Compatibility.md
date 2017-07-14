@@ -7,8 +7,8 @@
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 4 Wheel Thunder (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. Minor flickerings. | ![4 Wheel Thunder](https://user-images.githubusercontent.com/14124836/27444630-3b8c20ba-5777-11e7-8e04-615eabf744d2.png)
-18 Wheeler: American Pro Trucker (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Crashes : MMU not currently supported
-90 Minutes - Sega Championship Football (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported
+18 Wheeler: American Pro Trucker (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Crashes : MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
+90 Minutes - Sega Championship Football (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
 102 Dalmatians - Puppies to the Rescue (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, some flickering, sound not very good.
 AeroWings 1 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. Glitches in menu. | 
 AeroWings 2 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. Major glitches in menu. [#53](https://github.com/inolen/redream/issues/53)  | ![capture du 2017-06-25 08-31-58](https://user-images.githubusercontent.com/14124836/27514113-dde66a9a-5980-11e7-9726-78a98e3d8863.png)
@@ -21,33 +21,33 @@ Bangai-O (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Black s
 Blue Stinger (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Starts, seems playable.
 Bomber hehhe! (Japan) | In game.
 Buggy Heat (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable at 30 FPS.
-Bust-A-Move 4 (PAL) | Crashes : MMU not currently supported. 
-Capcom vs. SNK (PAL)| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Check failed: res == 0. video_bind_context failed: Unable to make GL context current
+Bust-A-Move 4 (PAL) | Crashes : MMU not currently supported.  [#85](https://github.com/inolen/redream/issues/85)
+Capcom vs. SNK (PAL)| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Check failed: res == 0. video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)
 ChuChu Rocket! (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable
 Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger
-Daytona USA 2001 (PAL) (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable (bug : #101) |  ![Daytona USA 2001](https://user-images.githubusercontent.com/733707/27398817-f1206886-5688-11e7-9a24-0be0a49a7ebb.png)
-ECCO the Dolphin - Defender of the Future (PAL, NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, lots of glitches. Crashes : Check failed: res == 0 video_bind_context failed: Unable to make GL context current | ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
+Daytona USA 2001 (PAL) (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable (bug : [#101](https://github.com/inolen/redream/issues/101)) |  ![Daytona USA 2001](https://user-images.githubusercontent.com/733707/27398817-f1206886-5688-11e7-9a24-0be0a49a7ebb.png)
+ECCO the Dolphin - Defender of the Future (PAL, NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, lots of glitches. Crashes : Check failed: res == 0 video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)| ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
 F1 World Grand Prix (Europe) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but 'invalid interrupt type. core dumped' when pushing A at the beginning of a race.
-F1 World Grand Prix II (Europe) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but 'Check failed: res == 0 [/redream-master/src/host/sdl_host.c:278] video_bind_context failed: Unable to make GL context current' Erreur de segmentation (core dumped) at the beginning of a race.
+F1 World Grand Prix II (Europe) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but 'Check failed: res == 0 [/redream-master/src/host/sdl_host.c:278] video_bind_context failed: Unable to make GL context current' Erreur de segmentation (core dumped) at the beginning of a race. [#109](https://github.com/inolen/redream/issues/109)
 F355 Challenge (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported.
 Gauntlet Legends | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)Playable, issues with broken effects and disappearing polys
 House of the Dead 2 (PAL, NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. | ![capture du 2017-06-24 11-09-50](https://user-images.githubusercontent.com/14124836/27507359-ba01e7fc-58cd-11e7-85c8-be9935086db6.png)
 Hydro Thunder (PAL) | Playable, but glitches and bad sound.
-Ikaruga (JAP) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported.
+Ikaruga (JAP) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported. [#85](https://github.com/inolen/redream/issues/85)
 Jet Set Radio (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
-Marvel vs Capcom 2|Playable until the 2nd stage (siddamastamind) [#81](https://github.com/inolen/redream/issues/81)
+Marvel vs Capcom 2|Playable until the 2nd stage [#81](https://github.com/inolen/redream/issues/81)
 Metropolis Street Racer (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes. Erreur de segmentation (core dumped).
 Napple Tale - Arsia in Daydream (Japan) | In game.
-Ooga Booga (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported
-Outtrigger (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported
+Ooga Booga (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
+Outtrigger (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
 Power Stone (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Project Justice (PAL)|![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. There is no music playing the background but other than that, it plays.
 Rayman 2 (PAL) | Crashes at the very beginning of the game : Unsupported tcw pixel format 4
 Resident Evil 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported.
 Re-Volt (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable.
 Sega GT (PAL) | Some glitches in menu. In game.
-Sega Rally 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes : MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported.
-Shenmue (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes during intro. #82
+Sega Rally 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes : MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. [#85](https://github.com/inolen/redream/issues/85)
+Shenmue (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes during intro. [#82](https://github.com/inolen/redream/issues/82)
 Sonic Adventure (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. FPS ±30; some glitches (e.g. select a character).
 Sonic Adventure 2 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
 Soul Calibur (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches in menus. Almost playable.
