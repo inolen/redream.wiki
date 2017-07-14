@@ -21,7 +21,7 @@ Bangai-O (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Black s
 Blue Stinger (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Starts, seems playable.
 Bomber hehhe! (Japan) | In game.
 Buggy Heat (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable at 30 FPS.
-Bust-A-Move 4 (PAL) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Crashes : MMU not currently supported.  [#85](https://github.com/inolen/redream/issues/85)
+Bust-A-Move 4 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Crashes : MMU not currently supported.  [#85](https://github.com/inolen/redream/issues/85)
 Capcom vs. SNK (PAL)| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Check failed: res == 0. video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)
 ChuChu Rocket! (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable
 Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger
