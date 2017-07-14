@@ -80,9 +80,45 @@ Bust-A-Move 4 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) C
 ### C
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
-Capcom vs. SNK (PAL)| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Check failed: res == 0. video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)
+Caesars Palace 2000: Millennium Gold Edition
+Cafe Little Wish
+Canary: Kono Omoi o Uta ni Nosete
+Candy Stripe: Minarai Tenshi
+Cannon Spike
+Canvas: Sepia Iro no Motif
+Capcom vs. SNK 2 Millionaire Fighting 2001
+Capcom vs. SNK Millennium Fight 2000 Pro
+Capcom vs. SNK: Millennium Fight 2000 (PAL)| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Check failed: res == 0. video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)
+Card of Destiny: Hikari to Yami no Tougousha
+Cardcaptor Sakura: Tomoyo no Video Daisakusen
+Carrier
+Castle Fantasia Seima Taisen
+Centipede
+Championship Surfer
+Chaos Field
+Charge 'N Blast
+Cherry Blossom
+Chicken Run
+Chocolat: Maid Cafe "Curio"
+Chou Hatsumei Boy Kani Pan: Bousou Roboto no Nazo!?
+Christmas Seaman: Omoi o Tsutaeru Mou Hitotsu no Houhou
 ChuChu Rocket! (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable
+ChuChu Rocket! Taikenban
+Cleopatra Fortune
+Close to: Inori no Oka
+Coaster Works
+Comic Party
+Confidential Mission
+Conflict Zone
+Cool Cool Toon
+Cool Cool Toon Taikenban
+Cool Herders
+Cosmic Smash
+CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI
 Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger
+Crazy Taxi 2
+Culdcept Second
+Cyber Troopers Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.4
 
 ### D
 Game |  Comments | Screenshots
