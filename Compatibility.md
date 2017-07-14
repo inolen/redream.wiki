@@ -306,6 +306,8 @@ Konohana: True Report
 Kuon no Kizuna: Sairinshou
 
 ### L
+Game |  Comments | Screenshots
+------------ | ------------- | -------------
 L.O.L.
 Lake Masters Pro Dreamcast plus!
 Langrisser Millennium
