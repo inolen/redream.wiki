@@ -44,9 +44,24 @@ Atsumare! Guru Guru Onsen
 Atsumare! Guru Guru Onsen BB
 Atsumare! Guru Guru Onsen Taikenban
 Les Aventures de Buzz l'Eclair (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
+Baldr Force EXE
+Bang! Gunship Elite
 Bangai-O (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Black screen after menu.
+Bass Rush Dream: EcoGear PowerWorm Championship
+Battle Beaster
+Bikkuriman 2000 Viva! Festival!
+Biohazard Code: Veronica Kanzenban
+Black/Matrix Advanced
 Blue Stinger (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Starts, seems playable.
+Blue-Sky-Blue: Sora o Mau Tsubasa
+Bokomu no Tatsujin
+Boku Doraemon
+Boku no Tennis Jinsei
+Boku to, Bokura no Natsu
 Bomber hehhe! (Japan) | In game.
+Bomberman Online
+Border Down
+Bounty Hunter Sarah: Holy Mountain no Teiou
 Buggy Heat (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable at 30 FPS.
 Bust-A-Move 4 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Crashes : MMU not currently supported.  [#85](https://github.com/inolen/redream/issues/85)
 Capcom vs. SNK (PAL)| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Check failed: res == 0. video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)
