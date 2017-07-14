@@ -223,19 +223,60 @@ Guru Guru Onsen 3
 ### H
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
+Hanagumi Taisen Columns 2
+Happy Breeding
+Happy Lesson
+Happy Lesson: First Lesson
+Harusame Youbi
+Headhunter
+Heavy Metal Geomatrix
+Heisei Mahjong Sou
+Hello Kitty no 'Otonaru' Mail
+Hello Kitty no Garden Panic
+Hello Kitty no Lovely Fruit Park
+Hello Kitty no Magical Block
+Hello Kitty no Waku Waku Cookies
+Hidden & Dangerous
+Himitsu: Yui ga Ita Natsu
+Hitachi SH-4 Demo Disc
 House of the Dead 2 (PAL, NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. | ![capture du 2017-06-24 11-09-50](https://user-images.githubusercontent.com/14124836/27507359-ba01e7fc-58cd-11e7-85c8-be9935086db6.png)
+Hoyle Casino
+Hundred Swords
 Hydro Thunder (PAL) | Playable, but glitches and bad sound.
 
 ### I
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
+Illbleed
 Ikaruga (JAP) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported. [#85](https://github.com/inolen/redream/issues/85)
+Idol Janshi wo Tsukucchaou
+Imakoso!! Dreamcast with SPECIAL GD!!
+Incoming
+Industrial Spy: Operation Espionage
+Inoue Ryouko: Last Scene
+Inoue Ryouko: Roommate
+Interlude
+Irides: Master of Blocks
+Iris
+Iron Aces
+Izumo
 
 ### J
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
+J.League Pro Soccer Club o Tsukurou! (Dreamcast)
+Jahmong
+Jeremy McGrath Supercross 2000
+Jet Coaster Dream 2
 Jet Set Radio (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
 Marvel vs Capcom 2|Playable until the 2nd stage [#81](https://github.com/inolen/redream/issues/81)
+Jikkyou Powerful Pro Yakyuu Dreamcast Edition
+Jimmy White's 2: Cueball
+Jinsei Game for Dreamcast
+Jissen Pachi-Slot Hisshouhou! @VPACHI: Kongdom
+JoJo's Bizarre Adventure
+JRA PAT for Dreamcast
+July
 
 ### K
 Game |  Comments | Screenshots
@@ -263,6 +304,18 @@ Kiteretsu Boy's Gangagan
 Konohana 2: Todokanai Requiem
 Konohana: True Report
 Kuon no Kizuna: Sairinshou
+
+### L
+L.O.L.
+Lake Masters Pro Dreamcast plus!
+Langrisser Millennium
+The Last Blade 2: Heart of the Samurai
+Last Hope
+Le Mans 24 Hours
+Legacy of Kain: Soul Reaver
+Looney Tunes: Space Race
+Love Hina: Smile Again
+Love Hina: Totsuzen no Engage Happening
 
 ### M
 Game |  Comments | Screenshots
