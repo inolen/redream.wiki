@@ -1,6 +1,8 @@
 ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) = Fully tested.  
 ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) = Playable so far, bugs still possible (please report).  
-![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) = More or less playable.
+![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) = More or less playable.  
+![#f03c15](https://placehold.it/15/f03c15/000000?text=+) = Not playable.
+
 
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
@@ -9,7 +11,7 @@ Game |  Comments | Screenshots
 90 Minutes - Sega Championship Football (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported
 102 Dalmatians - Puppies to the Rescue (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, some flickering, sound not very good.
 AeroWings 1 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. Glitches in menu. | 
-AeroWings 2 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. Major glitches in menu. #53  | ![capture du 2017-06-25 08-31-58](https://user-images.githubusercontent.com/14124836/27514113-dde66a9a-5980-11e7-9726-78a98e3d8863.png)
+AeroWings 2 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. Major glitches in menu. [#53](https://github.com/inolen/redream/issues/53)  | ![capture du 2017-06-25 08-31-58](https://user-images.githubusercontent.com/14124836/27514113-dde66a9a-5980-11e7-9726-78a98e3d8863.png)
 Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, but unplayable due to a lot of glitches.
 Alone in the Dark - The New Nightmare (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Game starts. Images flickering short after the beginning. Unplayable.
 Aqua GT (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable, some glitches in menus.
@@ -22,7 +24,7 @@ Buggy Heat (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Play
 Bust-A-Move 4 (PAL) | Crashes : MMU not currently supported. 
 Capcom vs. SNK (PAL)| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Check failed: res == 0. video_bind_context failed: Unable to make GL context current
 ChuChu Rocket! (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable
-Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger (BPaden)
+Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger
 Daytona USA 2001 (PAL) (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable (bug : #101) |  ![Daytona USA 2001](https://user-images.githubusercontent.com/733707/27398817-f1206886-5688-11e7-9a24-0be0a49a7ebb.png)
 ECCO the Dolphin - Defender of the Future (PAL, NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, lots of glitches. Crashes : Check failed: res == 0 video_bind_context failed: Unable to make GL context current | ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
 F1 World Grand Prix (Europe) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but 'invalid interrupt type. core dumped' when pushing A at the beginning of a race.
@@ -31,15 +33,15 @@ F355 Challenge (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) M
 Gauntlet Legends | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)Playable, issues with broken effects and disappearing polys
 House of the Dead 2 (PAL, NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. | ![capture du 2017-06-24 11-09-50](https://user-images.githubusercontent.com/14124836/27507359-ba01e7fc-58cd-11e7-85c8-be9935086db6.png)
 Hydro Thunder (PAL) | Playable, but glitches and bad sound.
-Ikaruga (JAP) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported..
+Ikaruga (JAP) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported.
 Jet Set Radio (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
-Marvel vs Capcom 2|Playable until the 2nd stage (siddamastamind) #81 
+Marvel vs Capcom 2|Playable until the 2nd stage (siddamastamind) [#81](https://github.com/inolen/redream/issues/81)
 Metropolis Street Racer (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes. Erreur de segmentation (core dumped).
 Napple Tale - Arsia in Daydream (Japan) | In game.
 Ooga Booga (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported
 Outtrigger (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported
 Power Stone (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
-Project Justice (PAL)|![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. There is no music playing the background but other than that, it plays. (@siddamastamind)
+Project Justice (PAL)|![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. There is no music playing the background but other than that, it plays.
 Rayman 2 (PAL) | Crashes at the very beginning of the game : Unsupported tcw pixel format 4
 Resident Evil 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported.
 Re-Volt (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable.
@@ -50,7 +52,7 @@ Sonic Adventure (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
 Sonic Adventure 2 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
 Soul Calibur (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches in menus. Almost playable.
 Space Channel 5 (PAL) | In game.
-Spider-Man | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Appears to be in a playable state, but randomly crashes ; bug #105 (@BPaden)
+Spider-Man | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Appears to be in a playable state, but randomly crashes ; bug [#105](https://github.com/inolen/redream/issues/105)
 Street Fighter Alpha 3 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Virtua Fighter 3TB (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
 Virtua Tennis (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Weird light on the players.
