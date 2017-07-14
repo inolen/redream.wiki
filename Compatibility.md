@@ -15,12 +15,34 @@ Game |  Comments | Screenshots
 18 Wheeler: American Pro Trucker (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Crashes : MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
 90 Minutes - Sega Championship Football (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
 102 Dalmatians - Puppies to the Rescue (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, some flickering, sound not very good.
+Advanced Daisenryaku 2001
+Advanced Daisenryaku: Sturm über Europa - Der deutsche Blitzkrieg
+Aero Dancing F Taikenban
+Aero Dancing F: Todoroki Tsubasa no Hatsu Hikou
+Aero Dancing i
+Aero Dancing i Jikai Saku Made Matemasen
+Aero Dancing Todoroki Taichou no Himitsu Disc
 AeroWings 1 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. Glitches in menu. | 
 AeroWings 2 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. Major glitches in menu. [#53](https://github.com/inolen/redream/issues/53)  | ![capture du 2017-06-25 08-31-58](https://user-images.githubusercontent.com/14124836/27514113-dde66a9a-5980-11e7-9726-78a98e3d8863.png)
+After...: Wasureenu Kizuna
+Aikagi: Hidamari to Kanojo no Heyagi
+Air
+Airforce Delta
+Akihabara Dennou-gumi Pata Pies!
+Alabama Meets Will Vi
 Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, but unplayable due to a lot of glitches.
 Alone in the Dark - The New Nightmare (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Game starts. Images flickering short after the beginning. Unplayable.
+Angel Present
+Angel Wish: Kimi no Egao ni Chu!
+Animastar
+Ao no 6-go Saigetsufutai Hito: Time and Tide
 Aqua GT (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable, some glitches in menus.
+Armada
 Army Men - Sarge's Heroes (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Unsupported bg_isp.texture.
+Atari Anniversary Edition
+Atsumare! Guru Guru Onsen
+Atsumare! Guru Guru Onsen BB
+Atsumare! Guru Guru Onsen Taikenban
 Les Aventures de Buzz l'Eclair (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
 Bangai-O (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Black screen after menu.
 Blue Stinger (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Starts, seems playable.
