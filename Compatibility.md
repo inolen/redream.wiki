@@ -1,5 +1,5 @@
-![#1589F0](https://placehold.it/15/1589F0/000000?text=+) = Fully tested.
-![#c5f015](https://placehold.it/15/c5f015/000000?text=+) = Playable so far, bugs still possible (please report).
+![#1589F0](https://placehold.it/15/1589F0/000000?text=+) = Fully tested.  
+![#c5f015](https://placehold.it/15/c5f015/000000?text=+) = Playable so far, bugs still possible (please report).  
 ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) = More or less playable.
 
 Game |  Comments | Screenshots
