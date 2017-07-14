@@ -3,6 +3,11 @@
 ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) = More or less playable.  
 ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) = Not playable.
 
+## Games lists
+* [redump](http://redump.org/discs/system/dc/)
+* Sega Retro : [Dreamcast games](https://segaretro.org/Category:Dreamcast_games)
+
+## Compatibility list
 
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
