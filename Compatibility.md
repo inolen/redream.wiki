@@ -128,19 +128,97 @@ Daytona USA 2001 (PAL) (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?
 ### E
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
-ECCO the Dolphin - Defender of the Future (PAL, NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, lots of glitches. Crashes : Check failed: res == 0 video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)| ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
+Ecco the Dolphin: Defender of the Future (PAL, NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, lots of glitches. Crashes : Check failed: res == 0 video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)| ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
+ECW Anarchy Rulz
+ECW Hardcore Revolution
+Eisei Meijin III: Game Creator Yoshimura Nobuhiro no Zunou
+Eldorado Gate Vol. 1
+Eldorado Gate Vol. 2
+Eldorado Gate Vol. 3
+Eldorado Gate Vol. 4
+Eldorado Gate Vol. 5
+Eldorado Gate Vol. 6
+Eldorado Gate Vol. 7
+Elemental Gimmick Gear
+Elysion: Eien no Sanctuary
+Erde: Nezu no Kinoshitade
+Es
+ESPN International Track & Field
+ESPN NBA 2Night
+European Super League
+Eve Zero Kanzenban: Ark of the Matter
+Ever 17: the out of infinity
+Ever 17: the out of infinity: Premium Edition
+Evil Dead: Hail to the King
+Evil Twin: Cyprien's Chronicles
+Evolution 2: Far Off Promise
+Evolution: The World of Sacred Device
+Exhibition of Speed
+Exodus Guilty Neos
+Expendable
+Extra Cawaii!
 
 ### F
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
+F1 Racing Championship
 F1 World Grand Prix (Europe) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but 'invalid interrupt type. core dumped' when pushing A at the beginning of a race.
 F1 World Grand Prix II (Europe) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but 'Check failed: res == 0 [/redream-master/src/host/sdl_host.c:278] video_bind_context failed: Unable to make GL context current' Erreur de segmentation (core dumped) at the beginning of a race. [#109](https://github.com/inolen/redream/issues/109)
 F355 Challenge (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported. [#85](https://github.com/inolen/redream/issues/85)
+Fast Striker
+Fatal Fury: Mark of the Wolves
+Fighting Force 2
+Fighting Vipers 2
+Fire Pro Wrestling D
+First Kiss Monogatari II: Anata ga Irukara
+Flag to Flag
+Floigan Bros. Episode 1
+For Symphony: With All One's Heart
+Fragrance Tale
+Frame Gride
+Frogger 2: Swampy's Revenge
+Fur Fighters
+Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan!
 
 ### G
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
+Gaia Master Kessen! Seikiou Densetsu
+Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou!
 Gauntlet Legends | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)Playable, issues with broken effects and disappearing polys
+Generator Vol. 2
+Get!! Colonies
+Ghost Blade
+Giant Gram 2000: Zen Nihon Pro Wres 3 Eikou no Yuushatachi
+Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan
+Giant Killers
+Giga Wing
+Giga Wing 2
+Godzilla Generations
+Godzilla Generations Maximum Impact
+Golem no Maigo
+Golf Shiyouyo 2: Aratanaru Chousen
+Golf Shiyouyo Course Data Adventure-hen
+Golf Shiyouyo Kouryaku Pack
+Grand Theft Auto 2
+Grandia II
+Grauen no Torikago Kapitel 1: Keiyaku
+Grauen no Torikago Kapitel 2: Torikago
+Grauen no Torikago Kapitel 3: Kansei
+Grauen no Torikago Kapitel 4: Kaikou
+Grauen no Torikago Kapitel 5: Shokuzai
+Grauen no Torikago Kapitel 6: Senritsu
+The Grinch
+Guilty Gear X
+Guilty Gear X Taikenban
+Gunbird 2
+Gundam Battle Online
+Gundam Side Story 0079: Rise from the Ashes
+Gundam Side Story 0079: Rise from the Ashes Premium Disc
+GunLord
+Gunspike Tentou Taikenban
+Guru Guru Onsen 2
+Guru Guru Onsen 3
 
 ### H
 Game |  Comments | Screenshots
@@ -158,6 +236,33 @@ Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Jet Set Radio (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
 Marvel vs Capcom 2|Playable until the 2nd stage [#81](https://github.com/inolen/redream/issues/81)
+
+### K
+Game |  Comments | Screenshots
+------------ | ------------- | -------------
+Kaenseibo: The Virgin on Megiddo
+Kaitou Apricot
+Kanon
+Kao the Kangaroo
+Karous
+Kaze no Uta
+Kidou Senkan Nadesico: Nadesico the Mission
+Kidou Senshi Gundam: Giren no Yabou - Zeon no Keifu
+Kidou Senshi Gundam: Renpou vs. Zeon & DX
+Kimi ga Nozomu Eien
+The King of Fighters 2000
+The King of Fighters 2001
+The King of Fighters 2002
+The King of Fighters: Dream Match 1999
+The King of Fighters: Evolution
+KISS Psycho Circus: The Nightmare Child
+Kita e. Photo Memories
+Kita e. White Illumination
+Kitahei Gold
+Kiteretsu Boy's Gangagan
+Konohana 2: Todokanai Requiem
+Konohana: True Report
+Kuon no Kizuna: Sairinshou
 
 ### M
 Game |  Comments | Screenshots
