@@ -18,7 +18,6 @@ Game |  Comments | Screenshots
 4 Wheel Thunder (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. Minor flickerings. | ![4 Wheel Thunder](https://user-images.githubusercontent.com/14124836/27444630-3b8c20ba-5777-11e7-8e04-615eabf744d2.png)
 18 Wheeler: American Pro Trucker (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Crashes : MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
 90 Minutes - Sega Championship Football (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
-102 Dalmatians - Puppies to the Rescue (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, some flickering, sound not very good.
 
 ### A
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -51,7 +50,6 @@ Army Men - Sarge's Heroes (PAL) |![#f03c15](https://placehold.it/15/f03c15/00000
 Atari Anniversary Edition
 Atsumare! Guru Guru Onsen
 Atsumare! Guru Guru Onsen BB
-Les Aventures de Buzz l'Eclair (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
 
 ### B
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -150,10 +148,10 @@ DeSpiria
 Di Gi Charat Fantasy
 Digital Keiba Shinbun: My Trackman
 Dino Crisis
-Disney's 102 Dalmatians: Puppies to the Rescue
+Disney's 102 Dalmatians: Puppies to the Rescue (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, some flickering, sound not very good.
 Disney's Dinosaur
 Disney's Donald Duck Quack Attack
-Disney/Pixar's Buzz Lightyear of Star Command
+Disney/Pixar's Buzz Lightyear of Star Command (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
 Disney/Pixar's Toy Story 2: Buzz Lightyear to the Rescue!
 Doguu Senki: Haou
 Doki Doki Idol Star Seeker Remix
