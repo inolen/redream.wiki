@@ -322,24 +322,181 @@ Love Hina: Totsuzen no Engage Happening
 ### M
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
+Maboroshi Tsukiyo
+Macross M3
+Macross M3 Taikenban
+MagForce Racing
+Magic: The Gathering
+Mahjong Taikai II Special
+Majo no Ochakai
+Maken X
+Maqiupai
+Marie & Elie no Atelier: Zauruburugu no Renkinjutsushi 1-2
+Marionette Company
+Marionette Company 2
+Marionette Handler
+Marionette Handler 2
+Mars Matrix
+Marvel vs. Capcom 2: New Age of Heroes
+Marvel vs. Capcom: Clash of Super Heroes
+Mat Hoffman's Pro BMX
+Max Steel Covert Missions
+Maximum Pool
+MDK 2
+Mei ☆ Puru
+Memories Off 2nd
+Memories Off Complete
+Mercurius Pretty: End of the Century
+Merge: Marginal
+Metal Wolf
 Metropolis Street Racer (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes. Erreur de segmentation (core dumped).
+Metropolis Street Racer Opel Challenge
+Midway's Greatest Arcade Hits Volume 1
+Midway's Greatest Arcade Hits Volume 2
+Milky Season
+Miss Moonlight
+Missing Parts 2: The Tantei Stories
+Missing Parts 3: The Tantei Stories
+Missing Parts: The Tantei Stories
+Mizu Iro
+Moekan
+Moero! Justice Gakuen Tentou Taikenban
+MoHo
+Monaco Grand Prix
+Morita no Saikyou Reversi
+Morita no Saikyou Shogi
+Mortal Kombat Gold
+Motto Pro Yakyuu Team o Tsukurou!
+Mr. Driller
+Ms. Pac-Man Maze Madness
+MTV Sports: Skateboarding Featuring Andy McDonald
+Musapey no Choco Marker
+My Merry May
+My Merry Maybe
+
 
 ### N
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
-Napple Tale - Arsia in Daydream (Japan) | In game.
+Nakoruru: Anohito Kara no Okurimono
+Namco Museum
+Nanatsu no Hikan: Senritsu no Bishou
+Napple Tale: Arsia in Daydream (Japan) | In game.
+NBA 2K
+NBA 2K1
+NBA 2K2
+NBA Hoopz
+NBA Showtime: NBA on NBC
+NCAA College Football 2K2
+Neo Golden Logres
+NEO XYX
+Neppachi II @VPACHI: CR Harenchi Gauken
+Neppachi III @VPACHI: CR Dokonjou Gaeru 2 - CR Dokonjou Gaeru H
+Neppachi IV @VPACHI: CR Ah! Hanano Ouendan 3
+Neppachi V @VPACHI: CR Monster House
+Neppachi VI @VPACHI: CR Otakara Tankentai
+Neppachi: 10-ren Chan de Las Vegas Ryokou
+Net de Para: Nekosogi Paradise
+Net Versus Chess
+Net Versus Gomoku Narabe to Renju
+Net Versus Hanafuda
+Net Versus Igo
+Net Versus Mahjong
+Net Versus Reversi
+Net Versus Shogi
+Netto de Tennis
+Nettou Golf
+Never 7: The End of Infinity
+The Next Tetris: On-Line Edition
+NFL 2K
+NFL 2K1
+NFL 2K2
+NFL Blitz 2000
+NFL Blitz 2001
+NFL QB Club 2001
+NFL Quarterback Club 2000
+NHL 2K
+NHL 2K2
+Nightmare Creatures II
+Nihon Pro Mahjong Renmei Kounin: Tetsuman Menkyokaiden
+Nijuuei
+Nishikaze no Rhapsody
+Nobunaga no Yabou: Reppuden
+Nobunaga no Yabou: Shouseiroku with Power-Up Kit
+Nomura Home Trade
+
 
 ### O
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
+O.to.i.Re: Dreamcast Sequencer
+Ogami Ichiro Funtouki: Sakura Taisen Kayou Show "Benitokage" Yori
+Omikron: The Nomad Soul
+Omoide ni Kawaru Kimi: Memories Off
 Ooga Booga (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
+Orange Pocket: Cornet
+Oukahouzin: Ouka Sakishi Toki
 Outtrigger (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
 
 ### P
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
+Pachi-Slot Teiou Dream Slot: Heiwa SP
+Pachi-Slot Teiou Dream Slot: Olympia SP
+Pachinko no Dendou CR Nanashi
+Pandora no Yume
+Panzer Front
+Patisserie na Nyanko: Hatsukoi wa Ichigo Aji
+Pen Pen TriIceLon
+Pen Pen TriIceLon Tentou Taikenban
+Phantasy Star Online
+Phantasy Star Online Ver. 2
+Pia Carrot e Youkoso!! 2
+Pia Carrot e Youkoso!! 2.5
+Pia Carrot e Youkoso!! 3
+Pier Solar and the Great Architects
+Pizzicato Polka: Ensa Genya
+Planet Ring
+Plasma Sword: Nightmare of Bilstein
+Plus Plum
+Pocke-Kano: Yumi-Shizuka-Fumio
+POD 2
+Pop'n Music
+Pop'n Music 2
+Pop'n Music 3 Append Disc
+Pop'n Music 4 Append Disc
+Power Jet Racing 2001
+Power Smash 2 Taikenban
+Power Smash Taikenban
 Power Stone (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
+Power Stone 2
+Power Stone Tentou Taikenban
+Prince of Persia: Arabian Nights
+Princess Holiday: Korogaru Ringotei Senyaichiya
+Princess Maker Collection
+Prism Heart
+Prismaticallization
+Pro Mahjong Kiwame D
+Pro Yakyuu Team de Asobou Net!
+Pro Yakyuu Team de Asobou!
+Pro Yakyuu Team de Asobou! Taikenban
+Pro Yakyuu Team o Tsukurou!
+Pro Yakyuu Team o Tsukurou! & Asobou!
+Pro-Pinball Trilogy
 Project Justice (PAL)|![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. There is no music playing the background but other than that, it plays.
+Psychic Force 2012
+Psyvariar 2: The Will To Fabricate
+Puyo Pop Fever
+Puyo Puyo Da! Featuring Ellena System
+Puyo Puyo~n
+Puyo Puyo~n Taikenban
+
+### Q
+Game |  Comments | Screenshots
+------------ | ------------- | -------------
+Q*bert
+Quake III Arena
+Quiz Aa! Megami-sama: Tatakau Tsubasa to Tomoni
 
 ### R
 Game |  Comments | Screenshots
