@@ -21,6 +21,8 @@ Game |  Comments | Screenshots
 102 Dalmatians - Puppies to the Rescue (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, some flickering, sound not very good.
 
 ### A
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Advanced Daisenryaku 2001
@@ -52,6 +54,8 @@ Atsumare! Guru Guru Onsen BB
 Les Aventures de Buzz l'Eclair (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
 
 ### B
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Baldr Force EXE
@@ -76,6 +80,8 @@ Buggy Heat (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Play
 Bust-A-Move 4 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Crashes : MMU not currently supported.  [#85](https://github.com/inolen/redream/issues/85)
 
 ### C
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Caesars Palace 2000: Millennium Gold Edition
@@ -117,6 +123,8 @@ Culdcept Second
 Cyber Troopers Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.4
 
 ### D
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 D+Vine (Luv)
@@ -164,6 +172,8 @@ DUX
 Dynamite Cop
 
 ### E
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Ecco the Dolphin: Defender of the Future (PAL, NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, lots of glitches. Crashes : Check failed: res == 0 video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)| ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
@@ -197,6 +207,8 @@ Expendable
 Extra Cawaii!
 
 ### F
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 F1 Racing Championship
@@ -219,6 +231,8 @@ Fur Fighters
 Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan!
 
 ### G
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Gaia Master Kessen! Seikiou Densetsu
@@ -258,6 +272,8 @@ Guru Guru Onsen 2
 Guru Guru Onsen 3
 
 ### H
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Hanagumi Taisen Columns 2
@@ -282,6 +298,8 @@ Hundred Swords
 Hydro Thunder (PAL) | Playable, but glitches and bad sound.
 
 ### I
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Illbleed
@@ -299,6 +317,8 @@ Iron Aces
 Izumo
 
 ### J
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 J.League Pro Soccer Club o Tsukurou! (Dreamcast)
@@ -316,6 +336,8 @@ JRA PAT for Dreamcast
 July
 
 ### K
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Kaenseibo: The Virgin on Megiddo
@@ -343,6 +365,8 @@ Konohana: True Report
 Kuon no Kizuna: Sairinshou
 
 ### L
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 L.O.L.
@@ -357,6 +381,8 @@ Love Hina: Smile Again
 Love Hina: Totsuzen no Engage Happening
 
 ### M
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Maboroshi Tsukiyo
@@ -412,6 +438,8 @@ My Merry Maybe
 
 
 ### N
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Nakoruru: Anohito Kara no Okurimono
@@ -463,6 +491,8 @@ Nomura Home Trade
 
 
 ### O
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 O.to.i.Re: Dreamcast Sequencer
@@ -475,6 +505,8 @@ Oukahouzin: Ouka Sakishi Toki
 Outtrigger (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
 
 ### P
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Pachi-Slot Teiou Dream Slot: Heiwa SP
@@ -524,6 +556,8 @@ Puyo Puyo Da! Featuring Ellena System
 Puyo Puyo~n
 
 ### Q
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Q*bert
@@ -531,13 +565,44 @@ Quake III Arena
 Quiz Aa! Megami-sama: Tatakau Tsubasa to Tomoni
 
 ### R
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
+Radirgy
+Railroad Tycoon II
+Rainbow Cotton
 Rayman 2 (PAL) | Crashes at the very beginning of the game : Unsupported tcw pixel format 4
-Resident Evil 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported.
+Razor Freestyle Scooter
 Re-Volt (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable.
+Ready 2 Rumble Boxing
+Ready 2 Rumble Boxing Round 2
+Real Sound: Kaze no Regret
+Record of Lodoss War
+Red Dog: Superior Firepower
+Redux: Dark Matters
+Reel Fishing: Wild
+Renai Chu! Happy Perfect
+Rent A Hero No.1
+Resident Evil 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported.
+Resident Evil 3: Nemesis
+Resident Evil Code: Veronica
+Revive...: Sosei
+Rez
+The Ring: Terror's Realm
+Rippin' Riders
+Roadsters
+Roommania 203
+Roommate Asami: Okusama ha Joshikousei - Director's Edition
+Roommate Novel: Satou Yuka
+Run=Dim as Black Soul
+Rune Caster
+Rune Jade
+Rush Rush Rally Racing
 
 ### S
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Sega GT (PAL) | Some glitches in menu. In game.
@@ -551,6 +616,8 @@ Spider-Man | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Appears to
 Street Fighter Alpha 3 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 
 ### V
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Virtua Fighter 3TB (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
