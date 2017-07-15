@@ -326,7 +326,6 @@ Jahmong
 Jeremy McGrath Supercross 2000
 Jet Coaster Dream 2
 Jet Set Radio (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
-Marvel vs Capcom 2|Playable until the 2nd stage [#81](https://github.com/inolen/redream/issues/81)
 Jikkyou Powerful Pro Yakyuu Dreamcast Edition
 Jimmy White's 2: Cueball
 Jinsei Game for Dreamcast
@@ -399,7 +398,7 @@ Marionette Company 2
 Marionette Handler
 Marionette Handler 2
 Mars Matrix
-Marvel vs. Capcom 2: New Age of Heroes
+Marvel vs. Capcom 2: New Age of Heroes|Playable until the 2nd stage [#81](https://github.com/inolen/redream/issues/81)
 Marvel vs. Capcom: Clash of Super Heroes
 Mat Hoffman's Pro BMX
 Max Steel Covert Missions
