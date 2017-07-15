@@ -8,7 +8,7 @@
 * Sega Retro : [Dreamcast games](https://segaretro.org/Category:Dreamcast_games)
 
 ## TOC
-[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) -[W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
 ## Compatibility list
 
@@ -25,7 +25,6 @@ Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Advanced Daisenryaku 2001
 Advanced Daisenryaku: Sturm über Europa - Der deutsche Blitzkrieg
-Aero Dancing F Taikenban
 Aero Dancing F: Todoroki Tsubasa no Hatsu Hikou
 Aero Dancing i
 Aero Dancing i Jikai Saku Made Matemasen
@@ -50,7 +49,6 @@ Army Men - Sarge's Heroes (PAL) |![#f03c15](https://placehold.it/15/f03c15/00000
 Atari Anniversary Edition
 Atsumare! Guru Guru Onsen
 Atsumare! Guru Guru Onsen BB
-Atsumare! Guru Guru Onsen Taikenban
 Les Aventures de Buzz l'Eclair (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
 
 ### B
@@ -103,7 +101,6 @@ Chocolat: Maid Cafe "Curio"
 Chou Hatsumei Boy Kani Pan: Bousou Roboto no Nazo!?
 Christmas Seaman: Omoi o Tsutaeru Mou Hitotsu no Houhou
 ChuChu Rocket! (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable
-ChuChu Rocket! Taikenban
 Cleopatra Fortune
 Close to: Inori no Oka
 Coaster Works
@@ -111,7 +108,6 @@ Comic Party
 Confidential Mission
 Conflict Zone
 Cool Cool Toon
-Cool Cool Toon Taikenban
 Cool Herders
 Cosmic Smash
 CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI
@@ -123,7 +119,49 @@ Cyber Troopers Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.4
 ### D
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
+D+Vine (Luv)
+D-2
+Dance Dance Revolution 2nd Mix Dreamcast Edition
+Dance Dance Revolution Club Version Dreamcast Edition
+Dancing Blade Katte ni Momotenshi II: Tears of Eden Kanzenban
+Dancing Blade: Katte ni Momotenshi! Kanzenban
+Dave Mirra Freestyle BMX
 Daytona USA 2001 (PAL) (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable (bug : [#101](https://github.com/inolen/redream/issues/101)) |  ![Daytona USA 2001](https://user-images.githubusercontent.com/733707/27398817-f1206886-5688-11e7-9a24-0be0a49a7ebb.png)
+Dead or Alive 2
+Death Crimson 2: Meranito no Saidan
+Death Crimson OX
+Deep Fighter
+Dejiko no Maibura
+Demolition Racer: No Exit
+Dengen Tenshi Taisen Mahjong Shangri-La
+Denpa Shonenteki Kenshoseikatsu Soft Nasubi no Heya
+Densha de Go! 2: Kousoku-hen 3000 Bandai
+Derby Tsuku 2
+Derby Tsuku: Derby Ba wo Tsukurou!
+DeSpiria
+Di Gi Charat Fantasy
+Digital Keiba Shinbun: My Trackman
+Dino Crisis
+Disney's 102 Dalmatians: Puppies to the Rescue
+Disney's Dinosaur
+Disney's Donald Duck Quack Attack
+Disney/Pixar's Buzz Lightyear of Star Command
+Disney/Pixar's Toy Story 2: Buzz Lightyear to the Rescue!
+Doguu Senki: Haou
+Doki Doki Idol Star Seeker Remix
+Doricatch Series: Celsior
+Doricatch Series: Estima
+Doricatch Series: FunCargo
+Doricatch Series: Gaia
+Doricatch Series: Land Cruiser 100/Cygnus
+Dousoukai 2 Again & Refrain
+Draconus Cult of the Wyrm
+Dragon Riders: Chronicles of Pern
+DreamParaPara
+Dreamstudio
+Ducati World Racing Challenge
+DUX
+Dynamite Cop
 
 ### E
 Game |  Comments | Screenshots
@@ -210,7 +248,6 @@ Grauen no Torikago Kapitel 5: Shokuzai
 Grauen no Torikago Kapitel 6: Senritsu
 The Grinch
 Guilty Gear X
-Guilty Gear X Taikenban
 Gunbird 2
 Gundam Battle Online
 Gundam Side Story 0079: Rise from the Ashes
@@ -324,7 +361,6 @@ Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Maboroshi Tsukiyo
 Macross M3
-Macross M3 Taikenban
 MagForce Racing
 Magic: The Gathering
 Mahjong Taikai II Special
@@ -466,8 +502,6 @@ Pop'n Music 2
 Pop'n Music 3 Append Disc
 Pop'n Music 4 Append Disc
 Power Jet Racing 2001
-Power Smash 2 Taikenban
-Power Smash Taikenban
 Power Stone (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Power Stone 2
 Power Stone Tentou Taikenban
@@ -479,7 +513,6 @@ Prismaticallization
 Pro Mahjong Kiwame D
 Pro Yakyuu Team de Asobou Net!
 Pro Yakyuu Team de Asobou!
-Pro Yakyuu Team de Asobou! Taikenban
 Pro Yakyuu Team o Tsukurou!
 Pro Yakyuu Team o Tsukurou! & Asobou!
 Pro-Pinball Trilogy
@@ -489,7 +522,6 @@ Psyvariar 2: The Will To Fabricate
 Puyo Pop Fever
 Puyo Puyo Da! Featuring Ellena System
 Puyo Puyo~n
-Puyo Puyo~n Taikenban
 
 ### Q
 Game |  Comments | Screenshots
