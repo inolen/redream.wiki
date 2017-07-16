@@ -302,7 +302,7 @@ Hydro Thunder (PAL) | Playable, but glitches and bad sound.
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Illbleed
-Ikaruga (JAP) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported. [#85](https://github.com/inolen/redream/issues/85)
+Ikaruga (JAP) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable, many audio effects missing.
 Idol Janshi wo Tsukucchaou
 Imakoso!! Dreamcast with SPECIAL GD!!
 Incoming
