@@ -213,7 +213,7 @@ Game |  Comments | Screenshots
 F1 Racing Championship
 F1 World Grand Prix (Europe) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but 'invalid interrupt type. core dumped' when pushing A at the beginning of a race.
 F1 World Grand Prix II (Europe) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches in menu and in game. Bad sound.
-F355 Challenge (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported. [#85](https://github.com/inolen/redream/issues/85)
+F355 Challenge (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) sh4_mmu_utlb_sync memory mapping not supported. sh4_ccn_reset. TRAPA not implemented [#85](https://github.com/inolen/redream/issues/85)
 Fast Striker
 Fatal Fury: Mark of the Wolves
 Fighting Force 2
