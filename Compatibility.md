@@ -87,7 +87,7 @@ Caesars Palace 2000: Millennium Gold Edition
 Cafe Little Wish
 Canary: Kono Omoi o Uta ni Nosete
 Candy Stripe: Minarai Tenshi
-Cannon Spike (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
+Cannon Spike (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) starts and seems playable.
 Canvas: Sepia Iro no Motif
 Capcom vs. SNK 2 Millionaire Fighting 2001
 Capcom vs. SNK Millennium Fight 2000 Pro
@@ -707,7 +707,7 @@ Super Street Fighter II X for Matching Service
 Surf Rocket Racers
 Suzuki Alstare Extreme Racing
 Sweet Season
-Sword of the Berserk: Guts' Rage
+Sword of the Berserk: Guts' Rage | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches and some character move weirdly.
 Sydney 2000
 
 ### T
