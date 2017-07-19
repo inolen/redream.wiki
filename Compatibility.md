@@ -710,7 +710,11 @@ Sweet Season
 Sword of the Berserk: Guts' Rage
 Sydney 2000
 
-###T
+### T
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
+Game |  Comments | Screenshots
+------------ | ------------- | -------------
 Taisen Net Gimmick: Capcom & Psikyo All Stars
 Tako no Marine
 Tamakyuu
@@ -749,6 +753,10 @@ Typing of the Date
 The Typing of the Dead
 
 ### U
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
+Game |  Comments | Screenshots
+------------ | ------------- | -------------
 UEFA Striker
 Ultimate Fighting Championship
 Under Defeat
