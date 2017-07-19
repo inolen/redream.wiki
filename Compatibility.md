@@ -583,7 +583,7 @@ Reel Fishing: Wild
 Renai Chu! Happy Perfect
 Rent A Hero No.1
 Resident Evil 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported.
-Resident Evil 3: Nemesis
+Resident Evil 3: Nemesis (J) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable.
 Resident Evil Code: Veronica
 Revive...: Sosei
 Rez
