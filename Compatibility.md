@@ -36,7 +36,7 @@ AeroWings 2 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Pla
 After...: Wasureenu Kizuna
 Aikagi: Hidamari to Kanojo no Heyagi
 Air
-Airforce Delta|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts
+Airforce Delta (NTSC)|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts
 Akihabara Dennou-gumi Pata Pies!
 Alabama Meets Will Vi
 Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, but unplayable due to a lot of glitches.
@@ -58,7 +58,7 @@ Atsumare! Guru Guru Onsen BB
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Baldr Force EXE
-Bang! Gunship Elite
+Bang! Gunship Elite (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c. Unhandled invalid instruction at 0x000067ec
 Bangai-O (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Black screen after menu.
 Bass Rush Dream: EcoGear PowerWorm Championship
 Battle Beaster
