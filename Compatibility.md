@@ -707,7 +707,7 @@ Super Street Fighter II X for Matching Service
 Surf Rocket Racers
 Suzuki Alstare Extreme Racing
 Sweet Season
-Sword of the Berserk: Guts' Rage | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches and some character move weirdly.
+Sword of the Berserk: Guts' Rage | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches and some characters move weirdly.
 Sydney 2000
 
 ### T
