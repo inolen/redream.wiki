@@ -46,7 +46,7 @@ Angel Wish: Kimi no Egao ni Chu!
 Animastar
 Ao no 6-go Saigetsufutai Hito: Time and Tide
 Aqua GT (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable, some glitches in menus.
-Armada
+Armada |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not fully supported.sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c. Unhandled invalid instruction at 0x000067ec
 Army Men - Sarge's Heroes (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Unsupported bg_isp.texture.
 Atari Anniversary Edition
 Atsumare! Guru Guru Onsen
