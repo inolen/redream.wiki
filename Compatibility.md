@@ -603,15 +603,159 @@ Rush Rush Rally Racing
 
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
+Sakura Momoko Gekijou: Coji Coji
+Sakura Taisen
+Sakura Taisen 2: Kimi, Shinitamou Koto Nakare
+Sakura Taisen 3: Paris wa Moeteiru ka
+Sakura Taisen 4: Koi Seyo, Otome
+Sakura Taisen Complete Box
+Sakura Taisen Kinematron Hanagumi Mail
+Sakura Taisen Online
+Samba de Amigo
+Samba de Amigo Ver.2000
+San Francisco Rush 2049
+Sangokushi VI
+Sangokushi VI with Power-Up Kit
+Seaman
+Seaman: Kindan no Pet: 2001 Nen Taiouban
+Sega Bass Fishing
+Sega Bass Fishing 2
+Sega Extreme Sports
 Sega GT (PAL) | Some glitches in menu. In game.
+Sega Kara
+Sega Marine Fishing
 Sega Rally 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes : MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. [#85](https://github.com/inolen/redream/issues/85)
+Sega Smash Pack Volume 1
+Sega Swirl
+Sega Tetris
+Sega Worldwide Soccer 2000
+Sega Worldwide Soccer 2000: Euro Edition
+Segagaga
+Seireiki Rayblade
+Sekai Fushigi Hakken! Troy
+Sengoku Turb
+Sengoku Turb: Fanfan I love me Dunce-doubletendre
+Sentimental Graffiti 2
+Sentimental Graffiti: Yakusoku
+Seventh Cross Evolution
+Seventh Cross F.I.D.
+Shadow Man
+Shanghai Dynasty
 Shenmue (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes during intro. [#82](https://github.com/inolen/redream/issues/82)
+Shenmue II
+Shikigami no Shiro II
+Shin Honkaku Hanafuda
+Shin Nihon Pro Wrestling Toukon Retsuden 4
+The Shinri Game
+Shinseiki Evangelion: Ayanami Ikusei Keikaku
+Shinseiki Evangelion: Typing E-Keikaku
+Shinseiki Evangelion: Typing Hokan Keikaku
+Shirotsumesouwa: Episode of the Clovers
+Shutokou Battle 2 Taikenban
+Silent Scope
+Silver
+Simple 2000 Series DC Vol.01: Bitter Sweet Fools: The Renai Adventure
+Simple 2000 Series DC Vol.02: Natsuiro Celebration: The Renai Simulation
+Simple 2000 Series DC Vol.03: Fureai: The Renai Simulation
+Simple 2000 Series DC Vol.04: Okaeritsu!: The Renai Adventure
+Sister Princess Premium Edition
+Skies of Arcadia
+Slave Zero
+Sno-Cross Championship Racing
+Snow
+Soccer Tsuku Tokudaigou 2: J.League Pro Soccer Club o Tsukurou!
+Soccer Tsuku Tokudaigou: J.League Pro Soccer Club o Tsukurou!
+Soldier of Fortune
 Sonic Adventure (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. FPS ±30; some glitches (e.g. select a character).
-Sonic Adventure 2 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
+Sonic Adventure 2 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.Sonic Shuffle
+Sorcerian: Shichisei Mahou no Shito
+Soukou no Kihei: Space Griffon
+Soul Fighter
 Soul Calibur (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches in menus. Almost playable.
+South Park Rally
+South Park: Chef's Luv Shack
 Space Channel 5 (PAL) | In game.
+Space Channel 5: Part 2
+Spawn: In the Demon's Hand
+Spec Ops II: Omega Squad
+Speed Devils
+Speed Devils Online Racing
 Spider-Man | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Appears to be in a playable state, but randomly crashes ; bug [#105](https://github.com/inolen/redream/issues/105)
 Street Fighter Alpha 3 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
+Spirit of Speed 1937
+Sports Jam
+Star Wars Demolition
+Star Wars: Episode I Jedi Power Battles
+Star Wars: Episode I Racer
+StarLancer
+Street Fighter Alpha 3
+Street Fighter III: 3rd Strike
+Street Fighter III: Double Impact
+Stunt GP
+Stupid Invaders
+Sturmwind
+Suigetsu: Mayoigokoro
+Suika
+Sunrise Eiyuutan
+Super Magnetic Neo
+Super Producers: Mezase Show Biz Kai
+Super Puzzle Fighter II Turbo
+Super Robot Taisen Alpha For Dreamcast
+Super RUNABOUT
+Super Runabout: San Francisco Edition
+Super Street Fighter II X for Matching Service
+Surf Rocket Racers
+Suzuki Alstare Extreme Racing
+Sweet Season
+Sword of the Berserk: Guts' Rage
+Sydney 2000
+
+###T
+Taisen Net Gimmick: Capcom & Psikyo All Stars
+Tako no Marine
+Tamakyuu
+Tanaka Torahiko no Uru Toraryuu Shogi: Ibisha Anaguma-hen
+Tanglewood
+Tantei Shinshi Dash!
+Taxi 2: Le Jeu
+Tech Romancer
+Tee Off
+Tenohira wo, Taiyou Ni
+Tentama: 1st Sunny Side
+Test Drive 6
+Tetris 4D
+Time Stalkers
+Tokusatsu Bouken Katsugeki Super Hero Retsuden
+Tokyo Bus Guide
+Tokyo Xtreme Racer
+Tokyo Xtreme Racer 2
+Tom Clancy's Rainbow Six
+Tom Clancy's Rainbow Six Rogue Spear
+Tomb Raider: Chronicles
+Tomb Raider: The Last Revelation
+Tony Hawk's Pro Skater
+Tony Hawk's Pro Skater 2
+Toy Commander
+Toy Racer
+Treasure Strike
+Trickstyle
+Tricolore Crise
+Trigger Heart Exelica
+Trizeal
+Tsukiha Higashini Hiha Nishini: Operation Sanctuary
+Tsuushin Taisen Logic Battle Daisessen
+Twinkle Star Sprites
+Typing of the Date
+The Typing of the Dead
+
+### U
+UEFA Striker
+Ultimate Fighting Championship
+Under Defeat
+UnderCover AD2025 Kei
+Unreal Tournament
+Urban Chaos
+Utau: Tumbling Dice
 
 ### V
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
