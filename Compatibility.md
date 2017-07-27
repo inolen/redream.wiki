@@ -97,7 +97,7 @@ Cardcaptor Sakura: Tomoyo no Video Daisakusen
 Carrier
 Castle Fantasia Seima Taisen
 Centipede
-Championship Surfer
+Championship Surfer | MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c. unhandled invalid instruction at 0x000067f0
 Chaos Field
 Charge 'N Blast
 Cherry Blossom
