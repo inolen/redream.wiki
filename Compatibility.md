@@ -97,7 +97,7 @@ Cardcaptor Sakura: Tomoyo no Video Daisakusen
 Carrier
 Castle Fantasia Seima Taisen
 Centipede
-Championship Surfer | MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c. unhandled invalid instruction at 0x000067f0
+Championship Surfer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c. unhandled invalid instruction at 0x000067f0
 Chaos Field
 Charge 'N Blast
 Cherry Blossom
@@ -114,7 +114,7 @@ Confidential Mission
 Conflict Zone
 Cool Cool Toon
 Cool Herders
-Cosmic Smash
+Cosmic Smash | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI
 Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger
 Crazy Taxi 2
