@@ -226,7 +226,7 @@ For Symphony: With All One's Heart
 Fragrance Tale
 Frame Gride
 Frogger 2: Swampy's Revenge
-Fur Fighters
+Fur Fighters | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) unhandled invalid instruction at 0x4822c2ab
 Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan!
 
 ### G
