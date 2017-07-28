@@ -87,7 +87,7 @@ Caesars Palace 2000: Millennium Gold Edition
 Cafe Little Wish
 Canary: Kono Omoi o Uta ni Nosete
 Candy Stripe: Minarai Tenshi
-Cannon Spike (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. [Video](https://www.youtube.com/watch?v=5zVdEiWsEWs)
+Cannon Spike (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [Video](https://www.youtube.com/watch?v=5zVdEiWsEWs)
 Canvas: Sepia Iro no Motif
 Capcom vs. SNK 2 Millionaire Fighting 2001
 Capcom vs. SNK Millennium Fight 2000 Pro
