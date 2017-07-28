@@ -175,7 +175,7 @@ Dynamite Cop | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable
 
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
-Ecco the Dolphin: Defender of the Future (PAL, NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, lots of glitches. Crashes : Check failed: res == 0 video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)| ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
+Ecco the Dolphin: Defender of the Future (PAL, NTSC) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game, lots of glitches.| ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
 ECW Anarchy Rulz
 ECW Hardcore Revolution
 Eisei Meijin III: Game Creator Yoshimura Nobuhiro no Zunou
