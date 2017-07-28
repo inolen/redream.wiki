@@ -98,7 +98,7 @@ Carrier
 Castle Fantasia Seima Taisen
 Centipede
 Championship Surfer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c. unhandled invalid instruction at 0x000067f0
-Chaos Field
+Chaos Field | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game
 Charge 'N Blast
 Cherry Blossom
 Chicken Run
