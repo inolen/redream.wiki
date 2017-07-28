@@ -91,7 +91,7 @@ Cannon Spike (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) P
 Canvas: Sepia Iro no Motif
 Capcom vs. SNK 2 Millionaire Fighting 2001
 Capcom vs. SNK Millennium Fight 2000 Pro
-Capcom vs. SNK: Millennium Fight 2000 (PAL)| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Check failed: res == 0. video_bind_context failed: Unable to make GL context current [#109](https://github.com/inolen/redream/issues/109)
+Capcom vs. SNK: Millennium Fight 2000 (PAL)| ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Card of Destiny: Hikari to Yami no Tougousha
 Cardcaptor Sakura: Tomoyo no Video Daisakusen
 Carrier
