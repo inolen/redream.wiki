@@ -192,7 +192,7 @@ Erde: Nezu no Kinoshitade
 Es
 ESPN International Track & Field
 ESPN NBA 2Night
-European Super League
+European Super League | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Eve Zero Kanzenban: Ark of the Matter
 Ever 17: the out of infinity
 Ever 17: the out of infinity: Premium Edition
