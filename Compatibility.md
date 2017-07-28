@@ -216,7 +216,7 @@ F1 World Grand Prix II (Europe) |![#DCAF1C](https://placehold.it/15/DCAF1C/00000
 F355 Challenge (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) sh4_mmu_utlb_sync memory mapping not supported. sh4_ccn_reset. TRAPA not implemented [#85](https://github.com/inolen/redream/issues/85)
 Fast Striker
 Fatal Fury: Mark of the Wolves
-Fighting Force 2
+Fighting Force 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Fighting Vipers 2
 Fire Pro Wrestling D
 First Kiss Monogatari II: Anata ga Irukara
