@@ -196,7 +196,7 @@ European Super League | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
 Eve Zero Kanzenban: Ark of the Matter
 Ever 17: the out of infinity
 Ever 17: the out of infinity: Premium Edition
-Evil Dead: Hail to the King
+Evil Dead: Hail to the King | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, some glitches
 Evil Twin: Cyprien's Chronicles
 Evolution 2: Far Off Promise
 Evolution: The World of Sacred Device
