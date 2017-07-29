@@ -176,7 +176,7 @@ Dynamite Cop | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Ecco the Dolphin: Defender of the Future (PAL, NTSC) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game, lots of glitches.| ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
-ECW Anarchy Rulz
+ECW Anarchy Rulz | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, many glitches
 ECW Hardcore Revolution
 Eisei Meijin III: Game Creator Yoshimura Nobuhiro no Zunou
 Eldorado Gate Vol. 1
