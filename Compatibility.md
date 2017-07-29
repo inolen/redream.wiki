@@ -784,6 +784,13 @@ Virtua Tennis (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  W
 Virtua Tennis 2 (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Glitches in menus. Micro-freezes in game. Almost playable. | ![Virtua Tennis 2](https://user-images.githubusercontent.com/14124836/28360648-5f796c62-6c76-11e7-9fa3-d2b0ecad8d4c.png)
 Visual Park
 
+### W
+[0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
+
+Game |  Comments | Screenshots
+------------ | ------------- | -------------
+Walt Disney World Quest: Magical Racing Tour |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
+
 ### X
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
