@@ -76,7 +76,7 @@ Bomber hehhe! (Japan) | In game.
 Bomberman Online
 Border Down
 Bounty Hunter Sarah: Holy Mountain no Teiou
-Buggy Heat (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable at 30 FPS.
+Buggy Heat (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) [Video.](https://www.youtube.com/watch?v=vqCVk6qDhjE)
 Bust-A-Move 4 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Crashes : MMU not currently supported.  [#85](https://github.com/inolen/redream/issues/85)
 
 ### C
