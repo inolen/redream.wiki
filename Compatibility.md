@@ -17,7 +17,7 @@ Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 4x4 Evolution |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c.unhandled invalid instruction at 0x000067f0
 4 Wheel Thunder (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.| ![4 Wheel Thunder](https://user-images.githubusercontent.com/14124836/27444630-3b8c20ba-5777-11e7-8e04-615eabf744d2.png) [Video.](https://www.youtube.com/watch?v=_PGZ-BnvaJ8)
-18 Wheeler: American Pro Trucker (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, playable, but some weird colors and very bad sound. | ![18 Wheeler](https://user-images.githubusercontent.com/14124836/28359995-614e527a-6c74-11e7-9d4f-7410c4b06d59.png)
+18 Wheeler: American Pro Trucker (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, playable, but some weird colors and very bad sound. | ![18 Wheeler](https://user-images.githubusercontent.com/14124836/28359995-614e527a-6c74-11e7-9d4f-7410c4b06d59.png) [Video.](https://www.youtube.com/watch?v=mSf89wO4DtI)
 21: Two One
 90 Minutes - Sega Championship Football (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
 
