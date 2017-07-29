@@ -64,7 +64,7 @@ Bangai-O (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Black s
 Bass Rush Dream: EcoGear PowerWorm Championship
 Battle Beaster
 Bikkuriman 2000 Viva! Festival!
-Biohazard Code: Veronica Kanzenban
+Biohazard Code: Veronica Kanzenban | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but controller problem. Unplayable.
 Black/Matrix Advanced
 Blue Stinger (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Starts, seems playable.
 Blue-Sky-Blue: Sora o Mau Tsubasa
