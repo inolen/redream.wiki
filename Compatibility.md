@@ -789,7 +789,7 @@ Visual Park
 
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
-Walt Disney World Quest: Magical Racing Tour |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
+Walt Disney World Quest: Magical Racing Tour |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, but very bad sound.
 
 ### X
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
