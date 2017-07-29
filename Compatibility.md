@@ -190,7 +190,7 @@ Elemental Gimmick Gear |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)
 Elysion: Eien no Sanctuary
 Erde: Nezu no Kinoshitade
 Es
-ESPN International Track & Field
+ESPN International Track & Field|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 ESPN NBA 2Night
 European Super League | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Eve Zero Kanzenban: Ark of the Matter
