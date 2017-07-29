@@ -186,7 +186,7 @@ Eldorado Gate Vol. 4
 Eldorado Gate Vol. 5
 Eldorado Gate Vol. 6
 Eldorado Gate Vol. 7
-Elemental Gimmick Gear
+Elemental Gimmick Gear |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Elysion: Eien no Sanctuary
 Erde: Nezu no Kinoshitade
 Es
