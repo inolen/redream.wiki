@@ -118,7 +118,7 @@ Cool Herders
 Cosmic Smash | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI
 Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger
-Crazy Taxi 2
+Crazy Taxi 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=oI730FQt8hk)
 Culdcept Second
 Cyber Troopers Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.4 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 
