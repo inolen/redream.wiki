@@ -100,7 +100,7 @@ Castle Fantasia Seima Taisen
 Centipede
 Championship Surfer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c. unhandled invalid instruction at 0x000067f0
 Chaos Field | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
-Charge 'N Blast | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playbale
+Charge 'N Blast | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Cherry Blossom
 Chicken Run |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, in game, controls problem.
 Chocolat: Maid Cafe "Curio"
@@ -237,7 +237,7 @@ Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Gaia Master Kessen! Seikiou Densetsu
 Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou!
-Gauntlet Legends | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)Playable, issues with broken effects and disappearing polys
+Gauntlet Legends | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, issues with broken effects and disappearing polys
 Generator Vol. 2
 Get!! Colonies
 Ghost Blade
@@ -560,7 +560,7 @@ Puyo Puyo~n
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Q*bert
-Quake III Arena
+Quake III Arena | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Quiz Aa! Megami-sama: Tatakau Tsubasa to Tomoni
 
 ### R
