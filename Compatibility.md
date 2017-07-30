@@ -694,7 +694,7 @@ Street Fighter III: 3rd Strike
 Street Fighter III: Double Impact
 Stunt GP
 Stupid Invaders
-Sturmwind | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, no sound.
+Sturmwind | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, no sound. | [Video.](https://www.youtube.com/watch?v=mRhmXlSLWTw)
 Suigetsu: Mayoigokoro
 Suika
 Sunrise Eiyuutan
