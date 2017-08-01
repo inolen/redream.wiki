@@ -262,7 +262,7 @@ Grauen no Torikago Kapitel 5: Shokuzai
 Grauen no Torikago Kapitel 6: Senritsu
 The Grinch
 Guilty Gear X
-Gunbird 2
+Gunbird 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game.
 Gundam Battle Online
 Gundam Side Story 0079: Rise from the Ashes
 Gundam Side Story 0079: Rise from the Ashes Premium Disc
