@@ -252,7 +252,7 @@ Golem no Maigo
 Golf Shiyouyo 2: Aratanaru Chousen
 Golf Shiyouyo Course Data Adventure-hen
 Golf Shiyouyo Kouryaku Pack
-Grand Theft Auto 2
+Grand Theft Auto 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, very bad sound.
 Grandia II
 Grauen no Torikago Kapitel 1: Keiyaku
 Grauen no Torikago Kapitel 2: Torikago
