@@ -111,7 +111,7 @@ Cleopatra Fortune
 Close to: Inori no Oka
 Coaster Works | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Comic Party
-Confidential Mission
+Confidential Mission | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, many glitches
 Conflict Zone
 Cool Cool Toon
 Cool Herders
