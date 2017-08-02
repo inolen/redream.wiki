@@ -138,7 +138,7 @@ Daytona USA 2001 (PAL) (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?
 Dead or Alive 2 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: ctx->size + size < (int)sizeof(ctx->params)
 Death Crimson 2: Meranito no Saidan
 Death Crimson OX
-Deep Fighter
+Deep Fighter | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Dejiko no Maibura
 Demolition Racer: No Exit
 Dengen Tenshi Taisen Mahjong Shangri-La
