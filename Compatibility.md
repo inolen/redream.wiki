@@ -700,7 +700,7 @@ Sturmwind | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in 
 Suigetsu: Mayoigokoro
 Suika
 Sunrise Eiyuutan
-Super Magnetic Neo
+Super Magnetic Neo | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game.
 Super Producers: Mezase Show Biz Kai
 Super Puzzle Fighter II Turbo
 Super Robot Taisen Alpha For Dreamcast
