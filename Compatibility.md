@@ -102,7 +102,7 @@ Championship Surfer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) M
 Chaos Field | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Charge 'N Blast | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Cherry Blossom
-Chicken Run |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, in game, controls problem.
+Chicken Run | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Starts, in game
 Chocolat: Maid Cafe "Curio"
 Chou Hatsumei Boy Kani Pan: Bousou Roboto no Nazo!?
 Christmas Seaman: Omoi o Tsutaeru Mou Hitotsu no Houhou
