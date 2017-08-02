@@ -109,7 +109,7 @@ Christmas Seaman: Omoi o Tsutaeru Mou Hitotsu no Houhou
 ChuChu Rocket! (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable
 Cleopatra Fortune
 Close to: Inori no Oka
-Coaster Works
+Coaster Works | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Comic Party
 Confidential Mission
 Conflict Zone
