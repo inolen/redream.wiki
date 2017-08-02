@@ -149,7 +149,7 @@ Derby Tsuku: Derby Ba wo Tsukurou!
 DeSpiria
 Di Gi Charat Fantasy
 Digital Keiba Shinbun: My Trackman
-Dino Crisis
+Dino Crisis | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Disney's 102 Dalmatians: Puppies to the Rescue (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, some flickering, sound not very good.
 Disney's Dinosaur
 Disney's Donald Duck Quack Attack
