@@ -40,6 +40,7 @@ Air
 Airforce Delta (NTSC)|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts
 Akihabara Dennou-gumi Pata Pies!
 Alabama Meets Will Vi
+Alice's Mom's Rescue
 Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, but unplayable due to a lot of glitches.
 Alone in the Dark - The New Nightmare (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Game starts. Images flickering short after the beginning. Unplayable.
 Angel Present
