@@ -815,6 +815,6 @@ Yuukyuu Gensoukyoku 3: Perpetual Blue
 
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
-Zero Gunner 2
+Zero Gunner 2 |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
 Zombie Revenge
 Zusar Vasar
