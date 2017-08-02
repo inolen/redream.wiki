@@ -140,7 +140,7 @@ Death Crimson 2: Meranito no Saidan
 Death Crimson OX
 Deep Fighter | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Dejiko no Maibura
-Demolition Racer: No Exit
+Demolition Racer: No Exit | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, but some slowdowns and lots of glitches.
 Dengen Tenshi Taisen Mahjong Shangri-La
 Denpa Shonenteki Kenshoseikatsu Soft Nasubi no Heya
 Densha de Go! 2: Kousoku-hen 3000 Bandai
