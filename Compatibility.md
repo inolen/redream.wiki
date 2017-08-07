@@ -75,7 +75,7 @@ Boku no Tennis Jinsei
 Boku to, Bokura no Natsu
 Bomber hehhe! (Japan) | In game.
 Bomberman Online
-Border Down
+Border Down | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Bounty Hunter Sarah: Holy Mountain no Teiou
 Buggy Heat (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)| [Video.](https://www.youtube.com/watch?v=vqCVk6qDhjE)
 Bust-A-Move 4 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Crashes : MMU not currently supported.  [#85](https://github.com/inolen/redream/issues/85)
