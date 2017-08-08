@@ -669,7 +669,7 @@ Snow
 Soccer Tsuku Tokudaigou 2: J.League Pro Soccer Club o Tsukurou!
 Soccer Tsuku Tokudaigou: J.League Pro Soccer Club o Tsukurou!
 Soldier of Fortune
-Sonic Adventure (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. FPS ±30; some glitches (e.g. select a character).
+Sonic Adventure (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable; some glitches (e.g. select a character).
 Sonic Adventure 2 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.Sonic Shuffle
 Sorcerian: Shichisei Mahou no Shito
 Soukou no Kihei: Space Griffon
