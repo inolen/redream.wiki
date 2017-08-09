@@ -793,6 +793,24 @@ Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Wacky Races |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable.
 Walt Disney World Quest: Magical Racing Tour |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, but very bad sound.
+Weakness Hero Torauman DC
+Web Mystery: Yochimu Wo Miru Neko
+Wetrix+
+What's Shenmue
+Who Wants to Be a Millionaire?
+Who Wants to Beat Up a Millionaire
+Wild Metal
+Wind and Water: Puzzle Battles
+Wind: A Breath of Heart
+Winning Post 4 Program 2000
+World Neverland 2 Plus: Pluto Kyouwakoku Monogatari
+World Neverland Plus: Orurudo Oukoku Monogatari
+World Series Baseball 2K1
+World Series Baseball 2K2
+Worms Armageddon
+Worms World Party
+WWF Attitude
+WWF Royal Rumble
 
 ### X
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
