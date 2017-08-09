@@ -305,7 +305,7 @@ Hydro Thunder (PAL) | Playable, but glitches and bad sound.
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Illbleed
-Ikaruga (JAP) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable, many audio effects missing.
+Ikaruga (JAP) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable, many audio effects missing. | [Video.](https://www.youtube.com/watch?v=Udl9WD6PkdA)
 Idol Janshi wo Tsukucchaou
 Imakoso!! Dreamcast with SPECIAL GD!!
 Incoming
@@ -791,7 +791,7 @@ Visual Park
 
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
-Wacky Races |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable.
+Wacky Races |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. | [Video.](https://www.youtube.com/watch?v=j1uHQLvQ_4A)
 Walt Disney World Quest: Magical Racing Tour |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, but very bad sound.
 Weakness Hero Torauman DC
 Web Mystery: Yochimu Wo Miru Neko
