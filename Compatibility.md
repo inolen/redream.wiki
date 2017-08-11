@@ -38,7 +38,7 @@ After...: Wasureenu Kizuna
 Aikagi: Hidamari to Kanojo no Heyagi
 Air
 Airforce Delta (NTSC)|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts
-Akihabara Dennou-gumi Pata Pies!
+Akihabara Dennou-gumi Pata Pies! | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts.
 Alabama Meets Will Vi
 Alice's Mom's Rescue
 Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, but unplayable due to a lot of glitches.
