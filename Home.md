@@ -5,7 +5,6 @@ http://redream.io/docs/
 
 ## Running redream
 
-* Put `boot.ini` in $HOME/.redream/
 * Open a terminal in the redream binary folder.
 * `./redream 'path/to/your/cdi, gdi or bin file'`
 
