@@ -26,7 +26,7 @@ Game |  Comments | Screenshots
 
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
-Advanced Daisenryaku 2001
+Advanced Daisenryaku 2001 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game (a translation exists).
 Advanced Daisenryaku: Sturm über Europa - Der deutsche Blitzkrieg
 Aero Dancing F: Todoroki Tsubasa no Hatsu Hikou
 Aero Dancing i
