@@ -203,7 +203,7 @@ Evil Dead: Hail to the King | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?t
 Evil Twin: Cyprien's Chronicles
 Evolution 2: Far Off Promise
 Evolution: The World of Sacred Device
-Exhibition of Speed | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
+Exhibition of Speed | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Starts, in game
 Exodus Guilty Neos
 Expendable
 Extra Cawaii!
