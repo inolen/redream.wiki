@@ -34,7 +34,7 @@ Aero Dancing i Jikai Saku Made Matemasen | ![#c5f015](https://placehold.it/15/c5
 Aero Dancing Todoroki Taichou no Himitsu Disc
 AeroWings 1 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. Glitches in menu. | 
 AeroWings 2 (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Playable, menus are now ok. [#53](https://github.com/inolen/redream/issues/53)  | ![capture du 2017-06-25 08-31-58](https://user-images.githubusercontent.com/14124836/27514113-dde66a9a-5980-11e7-9726-78a98e3d8863.png)
-After...: Wasureenu Kizuna
+After...: Wasureenu Kizuna | Crashes : MACW not implemented
 Aikagi: Hidamari to Kanojo no Heyagi
 Air
 Airforce Delta (NTSC)|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts
