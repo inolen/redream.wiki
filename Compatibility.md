@@ -425,7 +425,7 @@ Mizu Iro
 Moekan
 Moero! Justice Gakuen Tentou Taikenban
 MoHo
-Monaco Grand Prix
+Monaco Grand Prix | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts but returns to Dreamcast's menu.
 Morita no Saikyou Reversi
 Morita no Saikyou Shogi
 Mortal Kombat Gold
