@@ -268,7 +268,7 @@ Gunbird 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in 
 Gundam Battle Online
 Gundam Side Story 0079: Rise from the Ashes
 Gundam Side Story 0079: Rise from the Ashes Premium Disc
-GunLord | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) | Blank screen
+GunLord | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Blank screen
 Gunspike Tentou Taikenban
 Guru Guru Onsen 2
 Guru Guru Onsen 3
@@ -689,7 +689,7 @@ Spirit of Speed 1937
 Sports Jam
 Star Wars Demolition
 Star Wars: Episode I Jedi Power Battles
-Star Wars: Episode I Racer
+Star Wars: Episode I Racer | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, playable but very bad sound.
 StarLancer
 Street Fighter Alpha 3
 Street Fighter III: 3rd Strike
