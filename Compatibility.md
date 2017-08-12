@@ -171,7 +171,7 @@ DreamParaPara
 Dreamstudio
 Ducati World Racing Challenge |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c. unhandled invalid instruction at 0x000067f0
 DUX
-Dynamite Cop | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable, small graphical glitches, crashes when paused.
+Dynamite Cop | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable, small graphical glitches, crashes when paused. | [Video.](https://www.youtube.com/watch?v=XfZpRIgJ6JA)
 
 ### E
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
