@@ -29,8 +29,8 @@ Game |  Comments | Screenshots
 [Advanced Daisenryaku 2001](https://segaretro.org/Advanced_Daisenryaku_2001) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game (a translation exists).
 [Advanced Daisenryaku: Sturm über Europa - Der deutsche Blitzkrieg](https://segaretro.org/Advanced_Daisenryaku:_Sturm_%C3%BCber_Europa_-_Der_deutsche_Blitzkrieg)
 [Aero Dancing F: Todoroki Tsubasa no Hatsu Hikou](https://segaretro.org/Aero_Dancing_F:_Todoroki_Tsubasa_no_Hatsu_Hikou)
-Aero Dancing i
-Aero Dancing i Jikai Saku Made Matemasen | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Starts, in game | ![Aero Dancing](https://user-images.githubusercontent.com/14124836/28361069-c8f746fe-6c77-11e7-8840-a596ae1f5390.png)
+[Aero Dancing i](https://segaretro.org/Aero_Dancing_i)
+[Aero Dancing i Jikai Saku Made Matemasen](https://segaretro.org/Aero_Dancing_i_Jikai_Saku_Made_Matemasen) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Starts, in game | ![Aero Dancing](https://user-images.githubusercontent.com/14124836/28361069-c8f746fe-6c77-11e7-8840-a596ae1f5390.png)
 Aero Dancing Todoroki Taichou no Himitsu Disc
 AeroWings 1 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. Glitches in menu. | 
 AeroWings 2 (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Playable, menus are now ok. [#53](https://github.com/inolen/redream/issues/53)  | ![capture du 2017-06-25 08-31-58](https://user-images.githubusercontent.com/14124836/27514113-dde66a9a-5980-11e7-9726-78a98e3d8863.png)
