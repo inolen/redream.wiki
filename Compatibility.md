@@ -155,7 +155,7 @@ Dino Crisis | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, i
 Disney's 102 Dalmatians: Puppies to the Rescue (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, some flickering, sound not very good.
 Disney's Dinosaur
 Disney's Donald Duck Quack Attack | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) unsupported bg_isp.texture
-Disney/Pixar's Buzz Lightyear of Star Command (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
+[Disney/Pixar's Buzz Lightyear of Star Command](https://segaretro.org/Disney/Pixar%27s_Buzz_Lightyear_of_Star_Command) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [Videos.](https://www.youtube.com/watch?v=X2jsktdV3NQ)
 Disney/Pixar's Toy Story 2: Buzz Lightyear to the Rescue!
 Doguu Senki: Haou
 Doki Doki Idol Star Seeker Remix
