@@ -792,7 +792,7 @@ Visual Park
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Wacky Races |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. | [Video.](https://www.youtube.com/watch?v=j1uHQLvQ_4A)
-[Walt Disney World Quest: Magical Racing Tour](https://segaretro.org/Walt_Disney_World_Quest:_Magical_Racing_Tour) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, but very bad sound. | [Videos.]()
+[Walt Disney World Quest: Magical Racing Tour](https://segaretro.org/Walt_Disney_World_Quest:_Magical_Racing_Tour) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, but very bad sound. | [Video.](https://www.youtube.com/watch?v=Ra0lwR0mi8M)
 Weakness Hero Torauman DC
 Web Mystery: Yochimu Wo Miru Neko
 Wetrix+
