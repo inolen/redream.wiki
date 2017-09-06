@@ -5,7 +5,7 @@
 
 ## Games lists
 * [redump](http://redump.org/discs/system/dc/)
-* Sega Retro : [Dreamcast games](https://segaretro.org/Category:Dreamcast_games)
+* Sega Retro : [Dreamcast games](https://segaretro.org/Category:Dreamcast_games) // [Dreamcast game ratings](https://segaretro.org/Dreamcast_game_ratings)
 
 ## TOC
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -239,14 +239,14 @@ Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Gaia Master Kessen! Seikiou Densetsu
 Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou!
-Gauntlet Legends | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, issues with broken effects and disappearing polys
+[Gauntlet Legends](https://segaretro.org/Gauntlet_Legends) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, issues with broken effects and disappearing polys
 Generator Vol. 2
 Get!! Colonies
-Ghost Blade | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
+[Ghost Blade](https://segaretro.org/Ghost_Blade) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
 Giant Gram 2000: Zen Nihon Pro Wres 3 Eikou no Yuushatachi
 Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan
-Giant Killers | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
-Giga Wing |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts
+[Giant Killers](https://segaretro.org/Giant_Killers) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
+[Giga Wing](https://segaretro.org/Giga_Wing) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Giga Wing 2
 Godzilla Generations
 Godzilla Generations Maximum Impact
@@ -254,7 +254,7 @@ Golem no Maigo
 Golf Shiyouyo 2: Aratanaru Chousen
 Golf Shiyouyo Course Data Adventure-hen
 Golf Shiyouyo Kouryaku Pack
-Grand Theft Auto 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, very bad sound.
+[Grand Theft Auto 2](https://segaretro.org/Grand_Theft_Auto_2) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, very bad sound.
 Grandia II
 Grauen no Torikago Kapitel 1: Keiyaku
 Grauen no Torikago Kapitel 2: Torikago
