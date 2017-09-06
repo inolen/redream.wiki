@@ -245,7 +245,7 @@ Get!! Colonies
 Ghost Blade | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
 Giant Gram 2000: Zen Nihon Pro Wres 3 Eikou no Yuushatachi
 Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan
-Giant Killers
+Giant Killers | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
 Giga Wing |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts
 Giga Wing 2
 Godzilla Generations
