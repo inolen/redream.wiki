@@ -255,7 +255,7 @@ Golf Shiyouyo 2: Aratanaru Chousen
 Golf Shiyouyo Course Data Adventure-hen
 Golf Shiyouyo Kouryaku Pack
 [Grand Theft Auto 2](https://segaretro.org/Grand_Theft_Auto_2) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, very bad sound.
-Grandia II
+[Grandia II](https://segaretro.org/Grandia_II) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Grauen no Torikago Kapitel 1: Keiyaku
 Grauen no Torikago Kapitel 2: Torikago
 Grauen no Torikago Kapitel 3: Kansei
