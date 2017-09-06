@@ -242,7 +242,7 @@ Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou!
 Gauntlet Legends | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, issues with broken effects and disappearing polys
 Generator Vol. 2
 Get!! Colonies
-Ghost Blade
+Ghost Blade | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
 Giant Gram 2000: Zen Nihon Pro Wres 3 Eikou no Yuushatachi
 Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan
 Giant Killers
