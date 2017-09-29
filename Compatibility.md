@@ -93,7 +93,7 @@ Cannon Spike (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) P
 Canvas: Sepia Iro no Motif
 Capcom vs. SNK 2 Millionaire Fighting 2001
 Capcom vs. SNK Millennium Fight 2000 Pro
-Capcom vs. SNK: Millennium Fight 2000 (PAL)| ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
+Capcom vs. SNK: Millennium Fight 2000 (PAL)| ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Sd56h_6xqks)
 Card of Destiny: Hikari to Yami no Tougousha
 Cardcaptor Sakura: Tomoyo no Video Daisakusen
 Carrier | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
@@ -151,7 +151,7 @@ Derby Tsuku: Derby Ba wo Tsukurou!
 DeSpiria
 Di Gi Charat Fantasy
 Digital Keiba Shinbun: My Trackman
-Dino Crisis | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
+Dino Crisis | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, runs too fast | [video](https://www.youtube.com/watch?v=YpcQW0VifCQ)
 Disney's 102 Dalmatians: Puppies to the Rescue (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, some flickering, sound not very good.
 Disney's Dinosaur
 Disney's Donald Duck Quack Attack | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) unsupported bg_isp.texture
@@ -202,7 +202,7 @@ Ever 17: the out of infinity: Premium Edition
 Evil Dead: Hail to the King | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, some glitches
 Evil Twin: Cyprien's Chronicles
 Evolution 2: Far Off Promise
-Evolution: The World of Sacred Device
+Evolution: The World of Sacred Device | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, black/invisible textures in the dungeons   | [video](https://www.youtube.com/watch?v=cjeJMwPmSYo)
 Exhibition of Speed | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Starts, in game
 Exodus Guilty Neos
 Expendable | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7Ok2RjDi82I)
@@ -246,7 +246,7 @@ Get!! Colonies
 Giant Gram 2000: Zen Nihon Pro Wres 3 Eikou no Yuushatachi
 Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan
 [Giant Killers](https://segaretro.org/Giant_Killers) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
-[Giga Wing](https://segaretro.org/Giga_Wing) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
+[Giga Wing](https://segaretro.org/Giga_Wing) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=dGMLZa4eNkg)
 Giga Wing 2
 Godzilla Generations
 Godzilla Generations Maximum Impact
@@ -264,7 +264,7 @@ Grauen no Torikago Kapitel 5: Shokuzai
 Grauen no Torikago Kapitel 6: Senritsu
 The Grinch
 Guilty Gear X
-Gunbird 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game.
+Gunbird 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=ua32TH62ic8)
 Gundam Battle Online
 Gundam Side Story 0079: Rise from the Ashes
 Gundam Side Story 0079: Rise from the Ashes Premium Disc
@@ -331,8 +331,7 @@ Jet Set Radio (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) P
 Jikkyou Powerful Pro Yakyuu Dreamcast Edition
 Jimmy White's 2: Cueball
 Jinsei Game for Dreamcast
-Jissen Pachi-Slot Hisshouhou! @VPACHI: Kongdom
-JoJo's Bizarre Adventure
+Jissen Pachi-Slot H://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=-u47plu6kA0)
 JRA PAT for Dreamcast
 July
 
@@ -519,7 +518,7 @@ Patisserie na Nyanko: Hatsukoi wa Ichigo Aji
 Pen Pen TriIceLon
 Pen Pen TriIceLon Tentou Taikenban
 Phantasy Star Online
-Phantasy Star Online Ver. 2
+Phantasy Star Online Ver. 2 | Reach the menus, but when trying to enter a serial the emulator hangs [Related issue #173](https://github.com/inolen/redream/issues/173)
 Pia Carrot e Youkoso!! 2
 Pia Carrot e Youkoso!! 2.5
 Pia Carrot e Youkoso!! 3
@@ -536,7 +535,7 @@ Pop'n Music 3 Append Disc
 Pop'n Music 4 Append Disc
 Power Jet Racing 2001
 Power Stone (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
-Power Stone 2
+Power Stone 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=ppihTTIhKv0)
 Power Stone Tentou Taikenban
 Prince of Persia: Arabian Nights
 Princess Holiday: Korogaru Ringotei Senyaichiya
@@ -587,7 +586,7 @@ Renai Chu! Happy Perfect
 Rent A Hero No.1
 Resident Evil 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported.
 Resident Evil 3: Nemesis (J) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable.
-Resident Evil Code: Veronica | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Bad sound | [Video.](https://www.youtube.com/watch?v=vBkDRd_SCI4)
+Resident Evil Code: Veronica | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Bad sound, game runs too fast | [Video.](https://www.youtube.com/watch?v=vBkDRd_SCI4)
 Revive...: Sosei
 Rez
 The Ring: Terror's Realm
@@ -684,7 +683,7 @@ Spec Ops II: Omega Squad
 Speed Devils
 Speed Devils Online Racing
 Spider-Man | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Appears to be in a playable state, but randomly crashes ; bug [#105](https://github.com/inolen/redream/issues/105)
-Street Fighter Alpha 3 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
+Street Fighter Alpha 3 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable |[video](https://www.youtube.com/watch?v=GYKGt6v2JCY)
 Spirit of Speed 1937
 Sports Jam
 Star Wars Demolition
@@ -692,7 +691,7 @@ Star Wars: Episode I Jedi Power Battles
 Star Wars: Episode I Racer | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, playable but very bad sound.
 StarLancer
 Street Fighter Alpha 3
-Street Fighter III: 3rd Strike
+Street Fighter III: 3rd Strike | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable  | [video](https://www.youtube.com/watch?v=YcxZYcs0iNU)
 Street Fighter III: Double Impact
 Stunt GP
 Stupid Invaders
@@ -700,7 +699,7 @@ Sturmwind | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in 
 Suigetsu: Mayoigokoro
 Suika
 Sunrise Eiyuutan
-Super Magnetic Neo | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game.
+Super Magnetic Neo | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=GSkDvJOpN_s)
 Super Producers: Mezase Show Biz Kai
 Super Puzzle Fighter II Turbo
 Super Robot Taisen Alpha For Dreamcast
@@ -773,7 +772,7 @@ Utau: Tumbling Dice
 
 Game |  Comments | Screenshots
 ------------ | ------------- | -------------
-V-Rally 2: Expert Edition
+V-Rally 2: Expert Edition | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7anhRQB41Xo)
 Vampire Chronicle for Matching Service
 Vanishing Point
 Vermilion Desert
