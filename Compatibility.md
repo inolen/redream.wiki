@@ -205,7 +205,7 @@ Evolution 2: Far Off Promise
 Evolution: The World of Sacred Device
 Exhibition of Speed | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Starts, in game
 Exodus Guilty Neos
-Expendable
+Expendable | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7Ok2RjDi82I)
 Extra Cawaii!
 
 ### F
@@ -549,7 +549,7 @@ Pro Yakyuu Team de Asobou!
 Pro Yakyuu Team o Tsukurou!
 Pro Yakyuu Team o Tsukurou! & Asobou!
 Pro-Pinball Trilogy
-Project Justice (PAL)|![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. There is no music playing the background but other than that, it plays.
+Project Justice (PAL)|![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. There is no music playing the background but other than that, it plays. |[video](https://www.youtube.com/watch?v=nL3lNgZnyC8)
 Psychic Force 2012
 Psyvariar 2: The Will To Fabricate
 Puyo Pop Fever
@@ -575,7 +575,7 @@ Railroad Tycoon II
 Rainbow Cotton
 Rayman 2 (PAL) | Crashes at the very beginning of the game : Unsupported tcw pixel format 4
 Razor Freestyle Scooter
-Re-Volt (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable.
+Re-Volt (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. |[video](https://www.youtube.com/watch?v=9tfEgRPUsj0)
 Ready 2 Rumble Boxing
 Ready 2 Rumble Boxing Round 2
 Real Sound: Kaze no Regret
