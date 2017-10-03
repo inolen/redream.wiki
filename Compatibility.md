@@ -67,7 +67,7 @@ Battle Beaster
 Bikkuriman 2000 Viva! Festival!
 Biohazard Code: Veronica Kanzenban | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but controller problem. Unplayable.
 Black/Matrix Advanced
-Blue Stinger (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Starts, seems playable.
+Blue Stinger (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Blue-Sky-Blue: Sora o Mau Tsubasa
 Bokomu no Tatsujin
 Boku Doraemon
@@ -239,7 +239,7 @@ Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 Gaia Master Kessen! Seikiou Densetsu
 Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou!
-[Gauntlet Legends](https://segaretro.org/Gauntlet_Legends) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, issues with broken effects and disappearing polys
+[Gauntlet Legends](https://segaretro.org/Gauntlet_Legends) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, issues with broken effects and disappearing polys | [video](https://www.youtube.com/watch?v=IUR-vczVifo)
 Generator Vol. 2
 Get!! Colonies
 [Ghost Blade](https://segaretro.org/Ghost_Blade) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
@@ -354,7 +354,7 @@ The King of Fighters 2000
 The King of Fighters 2001
 The King of Fighters 2002
 The King of Fighters: Dream Match 1999
-The King of Fighters: Evolution
+The King of Fighters: Evolution | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=NI75djc0xqE)
 KISS Psycho Circus: The Nightmare Child
 Kita e. Photo Memories
 Kita e. White Illumination
@@ -779,7 +779,7 @@ Vermilion Desert
 Vigilante 8: Second Offense
 Virtua Athlete 2K
 Virtua Cop 2
-Virtua Fighter 3TB (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
+Virtua Fighter 3TB (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [video](https://www.youtube.com/watch?v=PWMrli0T-r8)
 Virtua Striker 2 Ver. 2000.1
 Virtua Tennis (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Weird light on the players.
 Virtua Tennis 2 (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Glitches in menus. Micro-freezes in game. Almost playable. | ![Virtua Tennis 2](https://user-images.githubusercontent.com/14124836/28360648-5f796c62-6c76-11e7-9fa3-d2b0ecad8d4c.png) [Video.](https://www.youtube.com/watch?v=C5j48LZepI8)
