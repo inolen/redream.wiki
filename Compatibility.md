@@ -391,7 +391,7 @@ MagForce Racing
 Magic: The Gathering
 Mahjong Taikai II Special
 Majo no Ochakai
-Maken X
+Maken X | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Can reach in-game, however you can't move your character (you can only do some attacks) |
 Maqiupai
 Marie & Elie no Atelier: Zauruburugu no Renkinjutsushi 1-2
 Marionette Company
@@ -672,7 +672,7 @@ Sonic Adventure (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
 Sonic Adventure 2 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.Sonic Shuffle
 Sorcerian: Shichisei Mahou no Shito
 Soukou no Kihei: Space Griffon
-Soul Fighter
+Soul Fighter | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Closes the emulator before loading
 Soul Calibur (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches in menus. Almost playable.
 South Park Rally
 South Park: Chef's Luv Shack
