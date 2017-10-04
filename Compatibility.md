@@ -372,7 +372,7 @@ Game |  Comments | Screenshots
 L.O.L.
 Lake Masters Pro Dreamcast plus!
 Langrisser Millennium
-The Last Blade 2: Heart of the Samurai
+The Last Blade 2: Heart of the Samurai | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) After selecting your character, the emulator closes |
 Last Hope
 Le Mans 24 Hours
 Legacy of Kain: Soul Reaver
