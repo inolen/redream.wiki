@@ -707,7 +707,7 @@ Super RUNABOUT
 Super Runabout: San Francisco Edition
 Super Street Fighter II X for Matching Service
 Surf Rocket Racers
-Suzuki Alstare Extreme Racing
+Suzuki Alstare Extreme Racing | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) You can reach in-game, but can't turn left or right, only accelerate
 Sweet Season
 Sword of the Berserk: Guts' Rage | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches and some characters move weirdly.
 Sydney 2000
