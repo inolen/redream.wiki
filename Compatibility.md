@@ -654,7 +654,7 @@ Shinseiki Evangelion: Typing E-Keikaku
 Shinseiki Evangelion: Typing Hokan Keikaku
 Shirotsumesouwa: Episode of the Clovers
 Shutokou Battle 2 Taikenban
-Silent Scope
+Silent Scope | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In-game, screen flickering |
 Silver
 Simple 2000 Series DC Vol.01: Bitter Sweet Fools: The Renai Adventure
 Simple 2000 Series DC Vol.02: Natsuiro Celebration: The Renai Simulation
