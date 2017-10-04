@@ -375,7 +375,7 @@ Langrisser Millennium
 The Last Blade 2: Heart of the Samurai | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) After selecting your character, the emulator closes |
 Last Hope
 Le Mans 24 Hours
-Legacy of Kain: Soul Reaver
+Legacy of Kain: Soul Reaver | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) After the intro prerendered cutscene, the emulator closes |
 Looney Tunes: Space Race
 Love Hina: Smile Again
 Love Hina: Totsuzen no Engage Happening
