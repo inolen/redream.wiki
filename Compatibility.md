@@ -331,7 +331,8 @@ Jet Set Radio (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) P
 Jikkyou Powerful Pro Yakyuu Dreamcast Edition
 Jimmy White's 2: Cueball
 Jinsei Game for Dreamcast
-Jissen Pachi-Slot | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=-u47plu6kA0)
+Jissen Pachi-Slot Hisshouhou! @VPACHI: Kongdom
+JoJo's Bizarre Adventure | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=-u47plu6kA0)
 JRA PAT for Dreamcast
 July
 
