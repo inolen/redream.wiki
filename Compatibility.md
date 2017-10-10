@@ -731,7 +731,7 @@ Tenohira wo, Taiyou Ni
 Tentama: 1st Sunny Side
 Test Drive 6
 Tetris 4D
-Time Stalkers
+Time Stalkers | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) You can reach in-game, but can't move the character around | [video](https://www.youtube.com/watch?v=vpHPRQ8DbLY)
 Tokusatsu Bouken Katsugeki Super Hero Retsuden
 Tokyo Bus Guide
 Tokyo Xtreme Racer
@@ -762,7 +762,7 @@ Game |  Comments | Screenshots
 ------------ | ------------- | -------------
 UEFA Striker
 Ultimate Fighting Championship
-Under Defeat
+Under Defeat | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=tWOV-XV57kA)
 UnderCover AD2025 Kei
 Unreal Tournament
 Urban Chaos
@@ -777,7 +777,7 @@ V-Rally 2: Expert Edition | ![#c5f015](https://placehold.it/15/c5f015/000000?tex
 Vampire Chronicle for Matching Service
 Vanishing Point
 Vermilion Desert
-Vigilante 8: Second Offense
+Vigilante 8: Second Offense | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=n2hX5Lo4cs4)
 Virtua Athlete 2K
 Virtua Cop 2
 Virtua Fighter 3TB (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [video](https://www.youtube.com/watch?v=PWMrli0T-r8)
