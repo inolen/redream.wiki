@@ -34,7 +34,7 @@ Game |  Comments | Screenshots
 Aero Dancing Todoroki Taichou no Himitsu Disc
 AeroWings 1 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. Glitches in menu. | 
 AeroWings 2 (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Playable, menus are now ok. [#53](https://github.com/inolen/redream/issues/53)  | ![capture du 2017-06-25 08-31-58](https://user-images.githubusercontent.com/14124836/27514113-dde66a9a-5980-11e7-9726-78a98e3d8863.png)
-After...: Wasureenu Kizuna | Crashes : MACW not implemented
+After...: Wasureenu Kizuna | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) = Not playable, crashes : MACW not implemented
 Aikagi: Hidamari to Kanojo no Heyagi
 Air
 Airforce Delta (NTSC)|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts
@@ -519,7 +519,7 @@ Patisserie na Nyanko: Hatsukoi wa Ichigo Aji
 Pen Pen TriIceLon
 Pen Pen TriIceLon Tentou Taikenban
 Phantasy Star Online
-Phantasy Star Online Ver. 2 | Reach the menus, but when trying to enter a serial the emulator hangs [Related issue #173](https://github.com/inolen/redream/issues/173)
+Phantasy Star Online Ver. 2 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) = Not playable, reach the menus, but when trying to enter a serial the emulator hangs [Related issue #173](https://github.com/inolen/redream/issues/173)
 Pia Carrot e Youkoso!! 2
 Pia Carrot e Youkoso!! 2.5
 Pia Carrot e Youkoso!! 3
@@ -573,7 +573,7 @@ Game |  Comments | Screenshots
 Radirgy
 Railroad Tycoon II
 Rainbow Cotton
-Rayman 2 (PAL) | Crashes at the very beginning of the game : Unsupported tcw pixel format 4
+Rayman 2 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) = Not playable, crashes at the very beginning of the game : Unsupported tcw pixel format 4
 Razor Freestyle Scooter
 Re-Volt (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. |[video](https://www.youtube.com/watch?v=9tfEgRPUsj0)
 Ready 2 Rumble Boxing
