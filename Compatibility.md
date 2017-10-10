@@ -747,7 +747,7 @@ Toy Racer
 Treasure Strike
 Trickstyle
 Tricolore Crise
-Trigger Heart Exelica
+Trigger Heart Exelica | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=SxSdNOa_w9g)
 Trizeal
 Tsukiha Higashini Hiha Nishini: Operation Sanctuary
 Tsuushin Taisen Logic Battle Daisessen
