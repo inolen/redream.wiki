@@ -73,7 +73,7 @@ Bokomu no Tatsujin
 Boku Doraemon
 Boku no Tennis Jinsei
 Boku to, Bokura no Natsu
-Bomber hehhe! (Japan) | In game.
+Bomber hehhe! (Japan) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In-game.
 Bomberman Online
 Border Down | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=rGXQECaGtIY)
 Bounty Hunter Sarah: Holy Mountain no Teiou
