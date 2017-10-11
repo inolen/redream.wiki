@@ -734,7 +734,7 @@ Tetris 4D
 Time Stalkers | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) You can reach in-game, but can't move the character around | [video](https://www.youtube.com/watch?v=vpHPRQ8DbLY)
 Tokusatsu Bouken Katsugeki Super Hero Retsuden
 Tokyo Bus Guide
-Tokyo Xtreme Racer
+Tokyo Xtreme Racer | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) You can reach in-game, but can only accelerate, it's impossible to turn your car left/right
 Tokyo Xtreme Racer 2
 Tom Clancy's Rainbow Six
 Tom Clancy's Rainbow Six Rogue Spear
