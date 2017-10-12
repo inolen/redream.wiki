@@ -765,7 +765,7 @@ Ultimate Fighting Championship
 Under Defeat | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=tWOV-XV57kA)
 UnderCover AD2025 Kei
 Unreal Tournament
-Urban Chaos
+Urban Chaos | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) = Not playable
 Utau: Tumbling Dice
 
 ### V
