@@ -13,8 +13,8 @@
 ## Compatibility list
 
 ### 0-9
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 [4x4 Evolution](https://segaretro.org/4x4_Evolution) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c.unhandled invalid instruction at 0x000067f0
 [4 Wheel Thunder](https://segaretro.org/4_Wheel_Thunder) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.| ![4 Wheel Thunder](https://user-images.githubusercontent.com/14124836/27444630-3b8c20ba-5777-11e7-8e04-615eabf744d2.png) [Video.](https://www.youtube.com/watch?v=_PGZ-BnvaJ8)
 [18 Wheeler: American Pro Trucker](https://segaretro.org/18_Wheeler:_American_Pro_Trucker) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, playable, but some weird colors and very bad sound. | ![18 Wheeler](https://user-images.githubusercontent.com/14124836/28359995-614e527a-6c74-11e7-9d4f-7410c4b06d59.png) [Video.](https://www.youtube.com/watch?v=mSf89wO4DtI)
@@ -24,8 +24,8 @@ Game |  Comments | Screenshots
 ### A
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 [Advanced Daisenryaku 2001](https://segaretro.org/Advanced_Daisenryaku_2001) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game (a translation exists).
 [Advanced Daisenryaku: Sturm über Europa - Der deutsche Blitzkrieg](https://segaretro.org/Advanced_Daisenryaku:_Sturm_%C3%BCber_Europa_-_Der_deutsche_Blitzkrieg)
 [Aero Dancing F: Todoroki Tsubasa no Hatsu Hikou](https://segaretro.org/Aero_Dancing_F:_Todoroki_Tsubasa_no_Hatsu_Hikou)
@@ -57,8 +57,8 @@ Atsumare! Guru Guru Onsen BB
 ### B
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Baldr Force EXE
 Bang! Gunship Elite (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c. Unhandled invalid instruction at 0x000067ec
 Bangai-O (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable |
@@ -83,8 +83,8 @@ Bust-A-Move 4 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) M
 ### C
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Caesars Palace 2000: Millennium Gold Edition
 Cafe Little Wish
 Canary: Kono Omoi o Uta ni Nosete
@@ -127,15 +127,15 @@ Cyber Troopers Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.4 | ![#DCAF1C](https
 ### D
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 D+Vine (Luv)
 D-2
 Dance Dance Revolution 2nd Mix Dreamcast Edition
 Dance Dance Revolution Club Version Dreamcast Edition
 Dancing Blade Katte ni Momotenshi II: Tears of Eden Kanzenban
 Dancing Blade: Katte ni Momotenshi! Kanzenban
-Dave Mirra Freestyle BMX | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sector_fmt == GD_SECTOR_ANY || sector_fmt == track->sector_fmt
+Dave Mirra Freestyle BMX | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sector_fmt == GD_SECTOR_ANY sector_fmt == track->sector_fmt
 Daytona USA 2001 (PAL) (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes (bug : [#101](https://github.com/inolen/redream/issues/101)) |  ![Daytona USA 2001](https://user-images.githubusercontent.com/733707/27398817-f1206886-5688-11e7-9a24-0be0a49a7ebb.png)
 Dead or Alive 2 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: ctx->size + size < (int)sizeof(ctx->params)
 Death Crimson 2: Meranito no Saidan
@@ -176,8 +176,8 @@ Dynamite Cop | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable
 ### E
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Ecco the Dolphin: Defender of the Future (PAL, NTSC) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game, lots of glitches.| ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
 ECW Anarchy Rulz | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, many glitches
 ECW Hardcore Revolution
@@ -211,8 +211,8 @@ Extra Cawaii!
 ### F
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 F1 Racing Championship | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MACL not implemented
 F1 World Grand Prix (Europe) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but 'invalid interrupt type. core dumped' when pushing A at the beginning of a race.
 F1 World Grand Prix II (Europe) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches in menu and in game. Bad sound.
@@ -235,8 +235,8 @@ Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan!
 ### G
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Gaia Master Kessen! Seikiou Densetsu
 Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou!
 [Gauntlet Legends](https://segaretro.org/Gauntlet_Legends) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, issues with broken effects and disappearing polys | [video](https://www.youtube.com/watch?v=IUR-vczVifo)
@@ -276,8 +276,8 @@ Guru Guru Onsen 3
 ### H
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Hanagumi Taisen Columns 2
 Happy Breeding
 Happy Lesson
@@ -302,8 +302,8 @@ Hydro Thunder (PAL) | Playable, but glitches and bad sound.
 ### I
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Illbleed
 Ikaruga (JAP) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable, many audio effects missing. | [Video.](https://www.youtube.com/watch?v=Udl9WD6PkdA)
 Idol Janshi wo Tsukucchaou
@@ -321,8 +321,8 @@ Izumo
 ### J
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 J.League Pro Soccer Club o Tsukurou! (Dreamcast)
 Jahmong
 Jeremy McGrath Supercross 2000
@@ -339,8 +339,8 @@ July
 ### K
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Kaenseibo: The Virgin on Megiddo
 Kaitou Apricot
 Kanon
@@ -368,8 +368,8 @@ Kuon no Kizuna: Sairinshou
 ### L
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 L.O.L.
 Lake Masters Pro Dreamcast plus!
 Langrisser Millennium
@@ -384,8 +384,8 @@ Love Hina: Totsuzen no Engage Happening
 ### M
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Maboroshi Tsukiyo
 Macross M3
 MagForce Racing
@@ -441,8 +441,8 @@ My Merry Maybe
 ### N
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Nakoruru: Anohito Kara no Okurimono
 Namco Museum
 Nanatsu no Hikan: Senritsu no Bishou
@@ -494,8 +494,8 @@ Nomura Home Trade
 ### O
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 O.to.i.Re: Dreamcast Sequencer
 Ogami Ichiro Funtouki: Sakura Taisen Kayou Show "Benitokage" Yori
 Omikron: The Nomad Soul
@@ -508,8 +508,8 @@ Outtrigger (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU 
 ### P
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Pachi-Slot Teiou Dream Slot: Heiwa SP
 Pachi-Slot Teiou Dream Slot: Olympia SP
 Pachinko no Dendou CR Nanashi
@@ -559,8 +559,8 @@ Puyo Puyo~n
 ### Q
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Q*bert
 Quake III Arena | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Quiz Aa! Megami-sama: Tatakau Tsubasa to Tomoni
@@ -568,8 +568,8 @@ Quiz Aa! Megami-sama: Tatakau Tsubasa to Tomoni
 ### R
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Radirgy
 Railroad Tycoon II
 Rainbow Cotton
@@ -604,8 +604,8 @@ Rush Rush Rally Racing
 ### S
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Sakura Momoko Gekijou: Coji Coji
 Sakura Taisen
 Sakura Taisen 2: Kimi, Shinitamou Koto Nakare
@@ -716,8 +716,8 @@ Sydney 2000
 ### T
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Taisen Net Gimmick: Capcom & Psikyo All Stars
 Tako no Marine
 Tamakyuu
@@ -758,8 +758,8 @@ The Typing of the Dead
 ### U
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 UEFA Striker
 Ultimate Fighting Championship
 Under Defeat | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=tWOV-XV57kA)
@@ -771,8 +771,8 @@ Utau: Tumbling Dice
 ### V
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 V-Rally 2: Expert Edition | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7anhRQB41Xo)
 Vampire Chronicle for Matching Service
 Vanishing Point
@@ -789,8 +789,8 @@ Visual Park
 ### W
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Wacky Races |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. | [Video.](https://www.youtube.com/watch?v=j1uHQLvQ_4A)
 [Walt Disney World Quest: Magical Racing Tour](https://segaretro.org/Walt_Disney_World_Quest:_Magical_Racing_Tour) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, but very bad sound. | [Video.](https://www.youtube.com/watch?v=Ra0lwR0mi8M)
 Weakness Hero Torauman DC
@@ -815,14 +815,14 @@ WWF Royal Rumble
 ### X
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 
 ### Y
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Yoshia no Oka de Nekoronde...
 Yu Suzuki Game Works Vol. 1
 Yukawa Motosenmu no Otakara Sagashi
@@ -834,8 +834,8 @@ Yuukyuu Gensoukyoku 3: Perpetual Blue
 ### Z
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
 
-Game |  Comments | Screenshots
------------- | ------------- | -------------
+Game |  Comments | Screenshots/Videos | Date/Build | 
+------------ | ------------- | ------------- | -------------
 Zero Gunner 2 |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [Video.](https://www.youtube.com/watch?v=o60v_4tN3tA)
 Zombie Revenge |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
 Zusar Vasar
