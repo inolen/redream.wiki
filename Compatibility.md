@@ -674,7 +674,7 @@ Sonic Adventure 2 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text
 Sorcerian: Shichisei Mahou no Shito
 Soukou no Kihei: Space Griffon
 Soul Fighter | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Closes the emulator before loading
-Soul Calibur (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches in menus. Almost playable.
+Soul Calibur (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=bYjFcGkgAZw) | 10/13/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
 South Park Rally
 South Park: Chef's Luv Shack
 Space Channel 5 (PAL) | In game.
