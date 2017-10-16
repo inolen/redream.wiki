@@ -137,7 +137,7 @@ Dancing Blade Katte ni Momotenshi II: Tears of Eden Kanzenban
 Dancing Blade: Katte ni Momotenshi! Kanzenban
 Dave Mirra Freestyle BMX | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sector_fmt == GD_SECTOR_ANY sector_fmt == track->sector_fmt
 Daytona USA 2001 (PAL) (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes (bug : [#101](https://github.com/inolen/redream/issues/101)) |  ![Daytona USA 2001](https://user-images.githubusercontent.com/733707/27398817-f1206886-5688-11e7-9a24-0be0a49a7ebb.png)
-Dead or Alive 2 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: ctx->size + size < (int)sizeof(ctx->params)
+Dead or Alive 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=SJf0-4VTQE0) | 10/16/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
 Death Crimson 2: Meranito no Saidan
 Death Crimson OX
 Deep Fighter | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
