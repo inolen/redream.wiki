@@ -223,7 +223,7 @@ Fighting Force 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Star
 Fighting Vipers 2
 Fire Pro Wrestling D
 First Kiss Monogatari II: Anata ga Irukara
-Flag to Flag | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) in-game, can't control the car, screen flickering 
+Flag to Flag | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, screen flickering | | 10/19/2017-[Build](https://github.com/inolen/redream/commit/f6dbdbcd0286298884e7f8502facd77358561d55)
 Floigan Bros. Episode 1
 For Symphony: With All One's Heart
 Fragrance Tale
