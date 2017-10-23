@@ -392,7 +392,7 @@ MagForce Racing
 Magic: The Gathering
 Mahjong Taikai II Special
 Majo no Ochakai
-Maken X | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Can reach in-game, however you can't move your character (you can only do some attacks) |
+Maken X | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=jGhq4VIdJyE) | 10/23/2017-[Build](https://github.com/inolen/redream/commit/1aa0dbf980620dddea95f5791030a10c60e3fd34)
 Maqiupai
 Marie & Elie no Atelier: Zauruburugu no Renkinjutsushi 1-2
 Marionette Company
