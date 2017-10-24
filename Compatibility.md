@@ -283,7 +283,7 @@ Happy Breeding
 Happy Lesson
 Happy Lesson: First Lesson
 Harusame Youbi
-Headhunter | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=a-EdONdA2Nk) | 10/24/2017-[Build](https://github.com/inolen/redream/commit/e06ce8fa7177a007d45c5c203d73f14e7451cc83)
+Headhunter | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Related issues:[#202](https://github.com/inolen/redream/issues/202) | [video](https://www.youtube.com/watch?v=a-EdONdA2Nk) | 10/24/2017-[Build](https://github.com/inolen/redream/commit/e06ce8fa7177a007d45c5c203d73f14e7451cc83)
 Heavy Metal Geomatrix
 Heisei Mahjong Sou
 Hello Kitty no 'Otonaru' Mail
