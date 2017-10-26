@@ -642,7 +642,7 @@ Sentimental Graffiti 2
 Sentimental Graffiti: Yakusoku
 Seventh Cross Evolution
 Seventh Cross F.I.D.
-Shadow Man
+Shadow Man | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RjZvTa1yajo) | 10/26/2017-[Build](https://github.com/inolen/redream/commit/1ce904f5a9104b1fedf67c8ee46410925d130457)
 Shanghai Dynasty
 Shenmue (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes during intro. [#82](https://github.com/inolen/redream/issues/82)
 Shenmue II
