@@ -227,7 +227,7 @@ Flag to Flag | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Floigan Bros. Episode 1
 For Symphony: With All One's Heart
 Fragrance Tale
-Frame Gride
+Frame Gride | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Frogger 2: Swampy's Revenge
 Fur Fighters | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) unhandled invalid instruction at 0x4822c2ab
 Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan!
@@ -248,7 +248,7 @@ Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan
 [Giant Killers](https://segaretro.org/Giant_Killers) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
 [Giga Wing](https://segaretro.org/Giga_Wing) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=dGMLZa4eNkg)
 Giga Wing 2
-Godzilla Generations
+Godzilla Generations | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Godzilla Generations Maximum Impact
 Golem no Maigo
 Golf Shiyouyo 2: Aratanaru Chousen
@@ -400,7 +400,7 @@ Marionette Company 2
 Marionette Handler
 Marionette Handler 2
 Mars Matrix
-Marvel vs. Capcom 2: New Age of Heroes|Playable until the 2nd stage [#81](https://github.com/inolen/redream/issues/81)
+Marvel vs. Capcom 2: New Age of Heroes| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable until the 2nd stage [#81](https://github.com/inolen/redream/issues/81)
 Marvel vs. Capcom: Clash of Super Heroes
 Mat Hoffman's Pro BMX
 Max Steel Covert Missions
@@ -446,7 +446,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Nakoruru: Anohito Kara no Okurimono
 Namco Museum
 Nanatsu no Hikan: Senritsu no Bishou
-Napple Tale: Arsia in Daydream (Japan) | In game.
+Napple Tale: Arsia in Daydream (Japan) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game.
 NBA 2K
 NBA 2K1
 NBA 2K2 |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: ctx must be non-NULL
@@ -624,7 +624,7 @@ Seaman: Kindan no Pet: 2001 Nen Taiouban
 Sega Bass Fishing
 Sega Bass Fishing 2
 Sega Extreme Sports
-Sega GT (PAL) | Some glitches in menu. In game.
+Sega GT (PAL) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Some glitches in menu. In game.
 Sega Kara
 Sega Marine Fishing
 Sega Rally 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes : MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. [#85](https://github.com/inolen/redream/issues/85)
@@ -677,7 +677,7 @@ Soul Fighter | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Closes t
 Soul Calibur (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=bYjFcGkgAZw) | 10/13/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
 South Park Rally
 South Park: Chef's Luv Shack
-Space Channel 5 (PAL) | In game.
+Space Channel 5 (PAL) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game.
 Space Channel 5: Part 2
 Spawn: In the Demon's Hand
 Spec Ops II: Omega Squad
