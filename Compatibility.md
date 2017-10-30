@@ -579,7 +579,7 @@ Re-Volt (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playabl
 Ready 2 Rumble Boxing
 Ready 2 Rumble Boxing Round 2
 Real Sound: Kaze no Regret
-Record of Lodoss War
+Record of Lodoss War | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 10/30/2017-[Build](https://github.com/inolen/redream/commit/3ebfbe47cc8f59befc199312f77d75ae526e1985)
 Red Dog: Superior Firepower
 Redux: Dark Matters
 Reel Fishing: Wild
