@@ -779,7 +779,7 @@ Vanishing Point
 Vermilion Desert
 Vigilante 8: Second Offense | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=n2hX5Lo4cs4)
 Virtua Athlete 2K
-Virtua Cop 2
+Virtua Cop 2 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85)
 Virtua Fighter 3TB (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [video](https://www.youtube.com/watch?v=PWMrli0T-r8)
 Virtua Striker 2 Ver. 2000.1
 Virtua Tennis (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Weird light on the players.
