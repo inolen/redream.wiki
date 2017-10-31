@@ -345,7 +345,7 @@ Kaenseibo: The Virgin on Megiddo
 Kaitou Apricot
 Kanon
 Kao the Kangaroo
-Karous | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
+Karous | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=0TiFWj2F-fE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Kaze no Uta
 Kidou Senkan Nadesico: Nadesico the Mission
 Kidou Senshi Gundam: Giren no Yabou - Zeon no Keifu
