@@ -227,7 +227,7 @@ Flag to Flag | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Floigan Bros. Episode 1
 For Symphony: With All One's Heart
 Fragrance Tale
-Frame Gride | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
+Frame Gride | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=vtnc_VCXZzE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Frogger 2: Swampy's Revenge
 Fur Fighters | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) unhandled invalid instruction at 0x4822c2ab
 Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan!
@@ -377,7 +377,7 @@ The Last Blade 2: Heart of the Samurai | ![#f03c15](https://placehold.it/15/f03c
 Last Hope
 Le Mans 24 Hours
 Legacy of Kain: Soul Reaver | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) After the intro prerendered cutscene, the emulator closes |
-Looney Tunes: Space Race | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
+Looney Tunes: Space Race | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=1uEYIyXfOs8) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Love Hina: Smile Again
 Love Hina: Totsuzen no Engage Happening
 
