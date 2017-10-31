@@ -122,7 +122,7 @@ CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI
 Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger
 Crazy Taxi 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=oI730FQt8hk)
 Culdcept Second
-Cyber Troopers Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.4 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
+Cyber Troopers Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.4 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Xnmf90-NcAA) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
 
 ### D
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
