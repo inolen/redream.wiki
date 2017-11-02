@@ -254,7 +254,7 @@ Golem no Maigo
 Golf Shiyouyo 2: Aratanaru Chousen
 Golf Shiyouyo Course Data Adventure-hen
 Golf Shiyouyo Kouryaku Pack
-[Grand Theft Auto 2](https://segaretro.org/Grand_Theft_Auto_2) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, very bad sound.
+[Grand Theft Auto 2](https://segaretro.org/Grand_Theft_Auto_2) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 [Grandia II](https://segaretro.org/Grandia_II) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Grauen no Torikago Kapitel 1: Keiyaku
 Grauen no Torikago Kapitel 2: Torikago
@@ -729,7 +729,7 @@ Tech Romancer
 Tee Off
 Tenohira wo, Taiyou Ni
 Tentama: 1st Sunny Side
-Test Drive 6
+Test Drive 6 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Tetris 4D
 Time Stalkers | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=eSKW_dqq_UE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Tokusatsu Bouken Katsugeki Super Hero Retsuden
@@ -748,7 +748,7 @@ Treasure Strike
 Trickstyle
 Tricolore Crise
 Trigger Heart Exelica | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=SxSdNOa_w9g)
-Trizeal
+Trizeal | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Tsukiha Higashini Hiha Nishini: Operation Sanctuary
 Tsuushin Taisen Logic Battle Daisessen
 Twinkle Star Sprites
