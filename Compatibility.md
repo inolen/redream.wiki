@@ -304,7 +304,7 @@ Hydro Thunder | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playabl
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Illbleed | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
+Illbleed | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=TVlf7hDYCBw) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
 Ikaruga (JAP) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable, many audio effects missing. | [Video.](https://www.youtube.com/watch?v=Udl9WD6PkdA)
 Idol Janshi wo Tsukucchaou
 Imakoso!! Dreamcast with SPECIAL GD!!
