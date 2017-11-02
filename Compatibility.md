@@ -570,7 +570,7 @@ Quiz Aa! Megami-sama: Tatakau Tsubasa to Tomoni
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Radirgy
+Radirgy | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Railroad Tycoon II
 Rainbow Cotton
 Rayman 2 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable, crashes at the very beginning of the game : Unsupported tcw pixel format 4
