@@ -526,7 +526,7 @@ Pia Carrot e Youkoso!! 3
 Pier Solar and the Great Architects
 Pizzicato Polka: Ensa Genya
 Planet Ring
-Plasma Sword: Nightmare of Bilstein | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 10/30/2017-[Build](https://github.com/inolen/redream/commit/5e35a2649fc626378e3336f542fe7152925cdf15)
+Plasma Sword: Nightmare of Bilstein | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, unstable (can crash on loading new stages) | [video](https://www.youtube.com/watch?v=IXtewz_A2zw) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/5e35a2649fc626378e3336f542fe7152925cdf15)
 Plus Plum
 Pocke-Kano: Yumi-Shizuka-Fumio
 POD 2
