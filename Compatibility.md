@@ -627,7 +627,7 @@ Sega Extreme Sports
 Sega GT (PAL) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Some glitches in menu. In game.
 Sega Kara
 Sega Marine Fishing
-Sega Rally 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes : MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. [#85](https://github.com/inolen/redream/issues/85)
+Sega Rally 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/04/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Sega Smash Pack Volume 1
 Sega Swirl
 Sega Tetris
