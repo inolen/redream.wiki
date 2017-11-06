@@ -220,7 +220,7 @@ F355 Challenge (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) s
 Fast Striker
 Fatal Fury: Mark of the Wolves
 Fighting Force 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
-Fighting Vipers 2
+Fighting Vipers 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, wrong geometry on the characters | [video](https://www.youtube.com/watch?v=D3OKwwwzkmQ) | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Fire Pro Wrestling D
 First Kiss Monogatari II: Anata ga Irukara
 Flag to Flag | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, screen flickering | | 10/19/2017-[Build](https://github.com/inolen/redream/commit/f6dbdbcd0286298884e7f8502facd77358561d55)
@@ -254,7 +254,7 @@ Golem no Maigo
 Golf Shiyouyo 2: Aratanaru Chousen
 Golf Shiyouyo Course Data Adventure-hen
 Golf Shiyouyo Kouryaku Pack
-[Grand Theft Auto 2](https://segaretro.org/Grand_Theft_Auto_2) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+[Grand Theft Auto 2](https://segaretro.org/Grand_Theft_Auto_2) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=16x8IRLC3lA) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 [Grandia II](https://segaretro.org/Grandia_II) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Grauen no Torikago Kapitel 1: Keiyaku
 Grauen no Torikago Kapitel 2: Torikago
@@ -570,7 +570,7 @@ Quiz Aa! Megami-sama: Tatakau Tsubasa to Tomoni
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Radirgy | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Radirgy | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=lNloqqN8_NA) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Railroad Tycoon II
 Rainbow Cotton
 Rayman 2 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable, crashes at the very beginning of the game : Unsupported tcw pixel format 4
@@ -729,7 +729,7 @@ Tech Romancer
 Tee Off
 Tenohira wo, Taiyou Ni
 Tentama: 1st Sunny Side
-Test Drive 6 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Test Drive 6 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=0WpMenzfcA8) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Tetris 4D
 Time Stalkers | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=eSKW_dqq_UE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Tokusatsu Bouken Katsugeki Super Hero Retsuden
@@ -748,7 +748,7 @@ Treasure Strike
 Trickstyle
 Tricolore Crise
 Trigger Heart Exelica | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=SxSdNOa_w9g)
-Trizeal | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Trizeal | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=CiyxWoWqUpw) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Tsukiha Higashini Hiha Nishini: Operation Sanctuary
 Tsuushin Taisen Logic Battle Daisessen
 Twinkle Star Sprites
