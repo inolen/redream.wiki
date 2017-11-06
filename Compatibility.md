@@ -99,7 +99,7 @@ Cardcaptor Sakura: Tomoyo no Video Daisakusen
 Carrier | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Castle Fantasia Seima Taisen
 Cave Story 
-Centipede
+Centipede | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, crashes when loading level 2 | | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Championship Surfer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c. unhandled invalid instruction at 0x000067f0
 Chaos Field | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Charge 'N Blast | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
@@ -775,7 +775,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 V-Rally 2: Expert Edition | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7anhRQB41Xo)
 Vampire Chronicle for Matching Service
-Vanishing Point
+Vanishing Point | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, heavy visual corruption on some parts | | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Vermilion Desert
 Vigilante 8: Second Offense | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=n2hX5Lo4cs4)
 Virtua Athlete 2K
