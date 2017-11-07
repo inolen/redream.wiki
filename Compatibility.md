@@ -405,7 +405,7 @@ Marvel vs. Capcom: Clash of Super Heroes
 Mat Hoffman's Pro BMX
 Max Steel Covert Missions
 Maximum Pool
-MDK 2
+MDK 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Mei ☆ Puru
 Memories Off 2nd
 Memories Off Complete
