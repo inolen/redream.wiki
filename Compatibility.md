@@ -644,7 +644,7 @@ Seventh Cross Evolution
 Seventh Cross F.I.D.
 Shadow Man | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RjZvTa1yajo) | 10/26/2017-[Build](https://github.com/inolen/redream/commit/1ce904f5a9104b1fedf67c8ee46410925d130457)
 Shanghai Dynasty
-Shenmue (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes during intro. [#82](https://github.com/inolen/redream/issues/82)
+Shenmue |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Crashes during intro. Related issue: [#118](https://github.com/inolen/redream/issues/118) | | 11/07/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Shenmue II
 Shikigami no Shiro II
 Shin Honkaku Hanafuda
