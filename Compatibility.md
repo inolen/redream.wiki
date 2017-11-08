@@ -590,7 +590,7 @@ Resident Evil 3: Nemesis (J) | ![#c5f015](https://placehold.it/15/c5f015/000000?
 Resident Evil Code: Veronica | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Bad sound, game runs too fast | [Video.](https://www.youtube.com/watch?v=vBkDRd_SCI4)
 Revive...: Sosei
 Rez
-The Ring: Terror's Realm
+The Ring: Terror's Realm | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Texture corruption after opening some rooms (random) | | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Rippin' Riders
 Roadsters
 Roommania 203
