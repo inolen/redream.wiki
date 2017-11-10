@@ -572,7 +572,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Radirgy | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=lNloqqN8_NA) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Railroad Tycoon II
-Rainbow Cotton
+Rainbow Cotton | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Rayman 2 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable, crashes at the very beginning of the game : Unsupported tcw pixel format 4
 Razor Freestyle Scooter
 Re-Volt (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. |[video](https://www.youtube.com/watch?v=9tfEgRPUsj0)
