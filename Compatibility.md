@@ -514,7 +514,7 @@ Pachi-Slot Teiou Dream Slot: Heiwa SP
 Pachi-Slot Teiou Dream Slot: Olympia SP
 Pachinko no Dendou CR Nanashi
 Pandora no Yume
-Panzer Front
+Panzer Front | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a) 
 Patisserie na Nyanko: Hatsukoi wa Ichigo Aji
 Pen Pen TriIceLon
 Pen Pen TriIceLon Tentou Taikenban
