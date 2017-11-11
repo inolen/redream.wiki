@@ -751,7 +751,7 @@ Trigger Heart Exelica | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
 Trizeal | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=CiyxWoWqUpw) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Tsukiha Higashini Hiha Nishini: Operation Sanctuary
 Tsuushin Taisen Logic Battle Daisessen
-Twinkle Star Sprites
+Twinkle Star Sprites | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#209](https://github.com/inolen/redream/issues/209) | | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Typing of the Date
 The Typing of the Dead
 
