@@ -765,7 +765,7 @@ Ultimate Fighting Championship
 Under Defeat | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=tWOV-XV57kA)
 UnderCover AD2025 Kei
 Unreal Tournament
-Urban Chaos | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable
+Urban Chaos | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Utau: Tumbling Dice
 
 ### V
