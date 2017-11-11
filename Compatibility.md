@@ -200,7 +200,7 @@ Eve Zero Kanzenban: Ark of the Matter
 Ever 17: the out of infinity
 Ever 17: the out of infinity: Premium Edition
 Evil Dead: Hail to the King | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, some glitches
-Evil Twin: Cyprien's Chronicles
+Evil Twin: Cyprien's Chronicles | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Evolution 2: Far Off Promise
 Evolution: The World of Sacred Device | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, black/invisible textures in the dungeons   | [video](https://www.youtube.com/watch?v=cjeJMwPmSYo)
 Exhibition of Speed | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Starts, in game
