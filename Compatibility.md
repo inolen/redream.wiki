@@ -482,7 +482,7 @@ NFL QB Club 2001
 NFL Quarterback Club 2000
 NHL 2K
 NHL 2K2
-Nightmare Creatures II | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Emulator closes when trying to open the game, not a single frame is rendered before this
+Nightmare Creatures II | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related Issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Nihon Pro Mahjong Renmei Kounin: Tetsuman Menkyokaiden
 Nijuuei
 Nishikaze no Rhapsody
