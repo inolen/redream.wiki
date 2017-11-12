@@ -663,7 +663,7 @@ Simple 2000 Series DC Vol.03: Fureai: The Renai Simulation
 Simple 2000 Series DC Vol.04: Okaeritsu!: The Renai Adventure
 Sister Princess Premium Edition
 Skies of Arcadia
-Slave Zero
+Slave Zero | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Reset back to bios after booting | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Sno-Cross Championship Racing
 Snow
 Soccer Tsuku Tokudaigou 2: J.League Pro Soccer Club o Tsukurou!
