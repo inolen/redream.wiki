@@ -513,7 +513,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Pachi-Slot Teiou Dream Slot: Heiwa SP
 Pachi-Slot Teiou Dream Slot: Olympia SP
 Pachinko no Dendou CR Nanashi
-Pandora no Yume
+Pandora no Yume | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Panzer Front | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a) 
 Patisserie na Nyanko: Hatsukoi wa Ichigo Aji
 Pen Pen TriIceLon
