@@ -838,4 +838,4 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Zero Gunner 2 |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [Video.](https://www.youtube.com/watch?v=o60v_4tN3tA)
 Zombie Revenge |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
-Zusar Vasar
+Zusar Vasar | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
