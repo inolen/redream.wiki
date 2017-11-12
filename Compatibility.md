@@ -703,7 +703,7 @@ Sunrise Eiyuutan
 Super Magnetic Neo | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=GSkDvJOpN_s)
 Super Producers: Mezase Show Biz Kai
 Super Puzzle Fighter II Turbo
-Super Robot Taisen Alpha For Dreamcast
+Super Robot Taisen Alpha For Dreamcast | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Super RUNABOUT
 Super Runabout: San Francisco Edition
 Super Street Fighter II X for Matching Service
