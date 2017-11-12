@@ -561,7 +561,7 @@ Puyo Puyo~n
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Q*bert
+Q*bert | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Quake III Arena | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Quiz Aa! Megami-sama: Tatakau Tsubasa to Tomoni
 
