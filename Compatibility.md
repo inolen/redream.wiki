@@ -204,7 +204,7 @@ Evil Twin: Cyprien's Chronicles | ![#c5f015](https://placehold.it/15/c5f015/0000
 Evolution 2: Far Off Promise
 Evolution: The World of Sacred Device | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, black/invisible textures in the dungeons   | [video](https://www.youtube.com/watch?v=cjeJMwPmSYo)
 Exhibition of Speed | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Starts, in game
-Exodus Guilty Neos
+Exodus Guilty Neos | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Expendable | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7Ok2RjDi82I)
 Extra Cawaii!
 
