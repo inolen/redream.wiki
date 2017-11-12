@@ -428,7 +428,7 @@ MoHo
 Monaco Grand Prix | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts but returns to Dreamcast's menu.
 Morita no Saikyou Reversi
 Morita no Saikyou Shogi
-Mortal Kombat Gold
+Mortal Kombat Gold | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (impossible to see anything due to heavy graphic corruption). Related issue: [#215](https://github.com/inolen/redream/issues/215) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Motto Pro Yakyuu Team o Tsukurou!
 Mr. Driller
 Ms. Pac-Man Maze Madness
