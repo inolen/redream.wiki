@@ -18,7 +18,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 [4x4 Evolution](https://segaretro.org/4x4_Evolution) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
 [4 Wheel Thunder](https://segaretro.org/4_Wheel_Thunder) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.| ![4 Wheel Thunder](https://user-images.githubusercontent.com/14124836/27444630-3b8c20ba-5777-11e7-8e04-615eabf744d2.png) [Video.](https://www.youtube.com/watch?v=_PGZ-BnvaJ8)
 [18 Wheeler: American Pro Trucker](https://segaretro.org/18_Wheeler:_American_Pro_Trucker) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, playable, but some weird colors and very bad sound. | ![18 Wheeler](https://user-images.githubusercontent.com/14124836/28359995-614e527a-6c74-11e7-9d4f-7410c4b06d59.png) [Video.](https://www.youtube.com/watch?v=mSf89wO4DtI)
-[21: Two One](https://segaretro.org/21:_Two_One) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Blank screen.
+[21: Two One](https://segaretro.org/21:_Two_One) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable
 [90 Minutes - Sega Championship Football](https://segaretro.org/90_Minutes:_Sega_Championship_Football) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts slowly, playable, but some glitches, bad sound. | ![90 minutes - sega championship football](https://user-images.githubusercontent.com/14124836/29220097-580cd206-7eba-11e7-8bee-d1415acd96bb.png)[Video.](https://www.youtube.com/watch?v=O5-NTEnK-hk)
 
 ### A
