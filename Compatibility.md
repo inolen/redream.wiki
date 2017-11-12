@@ -43,7 +43,7 @@ Alabama Meets Will Vi
 Alice's Mom's Rescue |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
 Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, but unplayable due to a lot of glitches.
 Alone in the Dark - The New Nightmare (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Game starts. Images flickering short after the beginning. Unplayable.
-Angel Present
+Angel Present | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Angel Wish: Kimi no Egao ni Chu!
 Animastar
 Ao no 6-go Saigetsufutai Hito: Time and Tide
