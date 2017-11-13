@@ -36,7 +36,7 @@ AeroWings 1 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Pla
 AeroWings 2 (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Playable, menus are now ok. [#53](https://github.com/inolen/redream/issues/53)  | ![capture du 2017-06-25 08-31-58](https://user-images.githubusercontent.com/14124836/27514113-dde66a9a-5980-11e7-9726-78a98e3d8863.png)
 After...: Wasureenu Kizuna | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable, crashes : MACW not implemented
 Aikagi: Hidamari to Kanojo no Heyagi | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
-Air
+Air | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Airforce Delta (NTSC)|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts
 Akihabara Dennou-gumi Pata Pies! | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts.
 Alabama Meets Will Vi
@@ -779,7 +779,7 @@ Vanishing Point | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More 
 Vermilion Desert
 Vigilante 8: Second Offense | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=n2hX5Lo4cs4)
 Virtua Athlete 2K
-Virtua Cop 2 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85)
+Virtua Cop 2 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Virtua Fighter 3TB (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [video](https://www.youtube.com/watch?v=PWMrli0T-r8)
 Virtua Striker 2 Ver. 2000.1
 Virtua Tennis (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Weird light on the players.
