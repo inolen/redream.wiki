@@ -696,7 +696,7 @@ Street Fighter III: 3rd Strike | ![#c5f015](https://placehold.it/15/c5f015/00000
 Street Fighter III: Double Impact
 Stunt GP | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Stupid Invaders
-Sturmwind | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable | |
+Sturmwind | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Suigetsu: Mayoigokoro
 Suika
 Sunrise Eiyuutan
