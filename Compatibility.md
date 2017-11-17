@@ -26,7 +26,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-[Advanced Daisenryaku 2001](https://segaretro.org/Advanced_Daisenryaku_2001) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game (a translation exists).
+[Advanced Daisenryaku 2001](https://segaretro.org/Advanced_Daisenryaku_2001) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 [Advanced Daisenryaku: Sturm über Europa - Der deutsche Blitzkrieg](https://segaretro.org/Advanced_Daisenryaku:_Sturm_%C3%BCber_Europa_-_Der_deutsche_Blitzkrieg)
 [Aero Dancing F: Todoroki Tsubasa no Hatsu Hikou](https://segaretro.org/Aero_Dancing_F:_Todoroki_Tsubasa_no_Hatsu_Hikou)
 [Aero Dancing i](https://segaretro.org/Aero_Dancing_i)
@@ -108,7 +108,7 @@ Chicken Run | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Starts, i
 Chocolat: Maid Cafe "Curio"
 Chou Hatsumei Boy Kani Pan: Bousou Roboto no Nazo!?
 Christmas Seaman: Omoi o Tsutaeru Mou Hitotsu no Houhou
-ChuChu Rocket! (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable, annoying noises.
+ChuChu Rocket! (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Cleopatra Fortune | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Close to: Inori no Oka
 Coaster Works | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
@@ -688,7 +688,7 @@ Street Fighter Alpha 3 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000
 Spirit of Speed 1937
 Sports Jam
 Star Wars Demolition
-Star Wars: Episode I Jedi Power Battles
+Star Wars: Episode I Jedi Power Battles | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Star Wars: Episode I Racer | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, playable but very bad sound.
 StarLancer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Street Fighter Alpha 3
@@ -836,6 +836,6 @@ Yuukyuu Gensoukyoku 3: Perpetual Blue
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Zero Gunner 2 |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [Video.](https://www.youtube.com/watch?v=o60v_4tN3tA)
-Zombie Revenge |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
+Zero Gunner 2 |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=o60v_4tN3tA) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
+Zombie Revenge |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Zusar Vasar | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
