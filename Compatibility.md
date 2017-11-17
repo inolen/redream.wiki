@@ -129,7 +129,7 @@ Cyber Troopers Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.4 | ![#c5f015](https
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-D+Vine (Luv)
+D+Vine (Luv) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 D-2
 Dance Dance Revolution 2nd Mix Dreamcast Edition
 Dance Dance Revolution Club Version Dreamcast Edition
