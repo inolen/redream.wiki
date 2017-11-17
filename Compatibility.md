@@ -115,7 +115,7 @@ Coaster Works | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts,
 Comic Party
 Confidential Mission | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, many glitches
 Conflict Zone | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes
-Cool Cool Toon | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue [#190](https://github.com/inolen/redream/issues/190) | |10/12/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
+Cool Cool Toon | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | |11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Cool Herders
 Cosmic Smash | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI
