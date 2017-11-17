@@ -690,7 +690,7 @@ Sports Jam
 Star Wars Demolition
 Star Wars: Episode I Jedi Power Battles
 Star Wars: Episode I Racer | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, playable but very bad sound.
-StarLancer
+StarLancer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Street Fighter Alpha 3
 Street Fighter III: 3rd Strike | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable  | [video](https://www.youtube.com/watch?v=YcxZYcs0iNU)
 Street Fighter III: Double Impact
