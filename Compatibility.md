@@ -200,7 +200,7 @@ Eve Zero Kanzenban: Ark of the Matter
 Ever 17: the out of infinity
 Ever 17: the out of infinity: Premium Edition
 Evil Dead: Hail to the King | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, some glitches
-Evil Twin: Cyprien's Chronicles | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Evil Twin: Cyprien's Chronicles | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Q5g2w3-HiAs) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Evolution 2: Far Off Promise
 Evolution: The World of Sacred Device | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, black/invisible textures in the dungeons   | [video](https://www.youtube.com/watch?v=cjeJMwPmSYo)
 Exhibition of Speed | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Starts, in game
@@ -428,7 +428,7 @@ MoHo
 Monaco Grand Prix | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts but returns to Dreamcast's menu.
 Morita no Saikyou Reversi
 Morita no Saikyou Shogi
-Mortal Kombat Gold | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (impossible to see anything due to heavy graphic corruption). Related issue: [#215](https://github.com/inolen/redream/issues/215) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
+Mortal Kombat Gold | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=DLexvNHmg2Y) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Motto Pro Yakyuu Team o Tsukurou!
 Mr. Driller
 Ms. Pac-Man Maze Madness
@@ -616,7 +616,7 @@ Sakura Taisen Kinematron Hanagumi Mail
 Sakura Taisen Online
 Samba de Amigo
 Samba de Amigo Ver.2000
-San Francisco Rush 2049
+San Francisco Rush 2049 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=3CRen3kUXhA) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Sangokushi VI
 Sangokushi VI with Power-Up Kit
 Seaman
