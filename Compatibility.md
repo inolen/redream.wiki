@@ -16,7 +16,7 @@
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 [4x4 Evolution](https://segaretro.org/4x4_Evolution) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
-[4 Wheel Thunder](https://segaretro.org/4_Wheel_Thunder) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.| ![4 Wheel Thunder](https://user-images.githubusercontent.com/14124836/27444630-3b8c20ba-5777-11e7-8e04-615eabf744d2.png) [Video.](https://www.youtube.com/watch?v=_PGZ-BnvaJ8) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
+[4 Wheel Thunder](https://segaretro.org/4_Wheel_Thunder) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.| ![4 Wheel Thunder](https://user-images.githubusercontent.com/14124836/27444630-3b8c20ba-5777-11e7-8e04-615eabf744d2.png) [video](https://www.youtube.com/watch?v=synTIuG3WYk) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 [18 Wheeler: American Pro Trucker](https://segaretro.org/18_Wheeler:_American_Pro_Trucker) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, playable, but some weird colors and very bad sound. | ![18 Wheeler](https://user-images.githubusercontent.com/14124836/28359995-614e527a-6c74-11e7-9d4f-7410c4b06d59.png) [Video.](https://www.youtube.com/watch?v=mSf89wO4DtI)
 [21: Two One](https://segaretro.org/21:_Two_One) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 [90 Minutes - Sega Championship Football](https://segaretro.org/90_Minutes:_Sega_Championship_Football) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts slowly, playable, but some glitches, bad sound. | ![90 minutes - sega championship football](https://user-images.githubusercontent.com/14124836/29220097-580cd206-7eba-11e7-8bee-d1415acd96bb.png)[Video.](https://www.youtube.com/watch?v=O5-NTEnK-hk)
@@ -326,8 +326,8 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 J.League Pro Soccer Club o Tsukurou! (Dreamcast)
 Jahmong
 Jeremy McGrath Supercross 2000
-Jet Coaster Dream 2
-Jet Set Radio (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.
+Jet Coaster Dream 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
+Jet Set Radio (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Jikkyou Powerful Pro Yakyuu Dreamcast Edition
 Jimmy White's 2: Cueball
 Jinsei Game for Dreamcast
@@ -513,8 +513,8 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Pachi-Slot Teiou Dream Slot: Heiwa SP
 Pachi-Slot Teiou Dream Slot: Olympia SP
 Pachinko no Dendou CR Nanashi
-Pandora no Yume | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
-Panzer Front | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a) 
+Pandora no Yume | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=irKz5kv5tis) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
+Panzer Front | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=qn2dNrn0ey4) | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a) 
 Patisserie na Nyanko: Hatsukoi wa Ichigo Aji
 Pen Pen TriIceLon
 Pen Pen TriIceLon Tentou Taikenban
@@ -552,7 +552,7 @@ Pro-Pinball Trilogy
 Project Justice (PAL)|![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. There is no music playing the background but other than that, it plays. |[video](https://www.youtube.com/watch?v=nL3lNgZnyC8)
 Psychic Force 2012
 Psyvariar 2: The Will To Fabricate
-Puyo Pop Fever
+Puyo Pop Fever | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=AUYqsG4xxpI) | 11/14/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Puyo Puyo Da! Featuring Ellena System
 Puyo Puyo~n
 
@@ -572,7 +572,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Radirgy | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=lNloqqN8_NA) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Railroad Tycoon II
-Rainbow Cotton | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Rainbow Cotton | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=ow1rb0op6Oc) | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Rayman 2 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable, crashes at the very beginning of the game : Unsupported tcw pixel format 4
 Razor Freestyle Scooter
 Re-Volt (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. |[video](https://www.youtube.com/watch?v=9tfEgRPUsj0)
@@ -694,7 +694,7 @@ StarLancer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playab
 Street Fighter Alpha 3
 Street Fighter III: 3rd Strike | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable  | [video](https://www.youtube.com/watch?v=YcxZYcs0iNU)
 Street Fighter III: Double Impact
-Stunt GP | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Stunt GP | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RpbQE9IrrJI) | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Stupid Invaders
 Sturmwind | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Suigetsu: Mayoigokoro
