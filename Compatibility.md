@@ -284,7 +284,7 @@ Happy Lesson
 Happy Lesson: First Lesson
 Harusame Youbi
 Headhunter | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Related issues:[#202](https://github.com/inolen/redream/issues/202) | [video](https://www.youtube.com/watch?v=a-EdONdA2Nk) | 10/24/2017-[Build](https://github.com/inolen/redream/commit/e06ce8fa7177a007d45c5c203d73f14e7451cc83)
-Heavy Metal Geomatrix
+Heavy Metal Geomatrix |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#227](https://github.com/inolen/redream/issues/227) | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Heisei Mahjong Sou
 Hello Kitty no 'Otonaru' Mail
 Hello Kitty no Garden Panic
