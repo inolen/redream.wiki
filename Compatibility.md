@@ -41,7 +41,7 @@ Airforce Delta (NTSC)|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) S
 Akihabara Dennou-gumi Pata Pies! | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts.
 Alabama Meets Will Vi
 Alice's Mom's Rescue |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
-Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, but unplayable due to a lot of glitches.
+Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, but unplayable due to a lot of glitches | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Alone in the Dark - The New Nightmare (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Game starts. Images flickering short after the beginning. Unplayable.
 Angel Present | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Angel Wish: Kimi no Egao ni Chu!
@@ -308,7 +308,7 @@ Illbleed | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [
 Ikaruga (JAP) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable, many audio effects missing. | [Video.](https://www.youtube.com/watch?v=Udl9WD6PkdA)
 Idol Janshi wo Tsukucchaou
 Imakoso!! Dreamcast with SPECIAL GD!!
-Incoming
+Incoming | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Industrial Spy: Operation Espionage
 Inoue Ryouko: Last Scene
 Inoue Ryouko: Roommate
