@@ -109,7 +109,7 @@ Chocolat: Maid Cafe "Curio"
 Chou Hatsumei Boy Kani Pan: Bousou Roboto no Nazo!?
 Christmas Seaman: Omoi o Tsutaeru Mou Hitotsu no Houhou
 ChuChu Rocket! (NTSC) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
-Cleopatra Fortune | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
+Cleopatra Fortune |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Close to: Inori no Oka
 Coaster Works | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Comic Party
