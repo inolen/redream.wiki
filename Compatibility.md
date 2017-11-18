@@ -374,7 +374,7 @@ L.O.L.
 Lake Masters Pro Dreamcast plus!
 Langrisser Millennium
 The Last Blade 2: Heart of the Samurai | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) After selecting your character, the emulator closes |
-Last Hope | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
+Last Hope | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#228](https://github.com/inolen/redream/issues/228) | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Le Mans 24 Hours
 Legacy of Kain: Soul Reaver | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) After the intro prerendered cutscene, the emulator closes |
 Looney Tunes: Space Race | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=1uEYIyXfOs8) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
