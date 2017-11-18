@@ -684,14 +684,13 @@ Spec Ops II: Omega Squad
 Speed Devils
 Speed Devils Online Racing
 Spider-Man | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Appears to be in a playable state, but randomly crashes ; bug [#105](https://github.com/inolen/redream/issues/105)
-Street Fighter Alpha 3 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable |[video](https://www.youtube.com/watch?v=GYKGt6v2JCY)
 Spirit of Speed 1937
 Sports Jam
 Star Wars Demolition
 Star Wars: Episode I Jedi Power Battles | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Star Wars: Episode I Racer | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, playable but very bad sound.
 StarLancer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
-Street Fighter Alpha 3
+Street Fighter Alpha 3 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable |[video](https://www.youtube.com/watch?v=GYKGt6v2JCY) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Street Fighter III: 3rd Strike | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable  | [video](https://www.youtube.com/watch?v=YcxZYcs0iNU)
 Street Fighter III: Double Impact
 Stunt GP | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RpbQE9IrrJI) | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
@@ -782,7 +781,7 @@ Virtua Athlete 2K
 Virtua Cop 2 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Virtua Fighter 3TB (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [video](https://www.youtube.com/watch?v=PWMrli0T-r8)
 Virtua Striker 2 Ver. 2000.1
-Virtua Tennis (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Weird light on the players.
+Virtua Tennis | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Virtua Tennis 2 (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Glitches in menus. Micro-freezes in game. Almost playable. | ![Virtua Tennis 2](https://user-images.githubusercontent.com/14124836/28360648-5f796c62-6c76-11e7-9fa3-d2b0ecad8d4c.png) [Video.](https://www.youtube.com/watch?v=C5j48LZepI8)
 Visual Park
 
