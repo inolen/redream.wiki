@@ -279,7 +279,7 @@ Guru Guru Onsen 3
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 Hanagumi Taisen Columns 2
-Happy Breeding
+Happy Breeding |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Happy Lesson
 Happy Lesson: First Lesson
 Harusame Youbi
