@@ -115,7 +115,7 @@ Coaster Works | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts,
 Comic Party
 Confidential Mission | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, many glitches
 Conflict Zone | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes
-Cool Cool Toon | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | |11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
+Cool Cool Toon | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nraehACEihk) |11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Cool Herders
 Cosmic Smash | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI
@@ -305,7 +305,7 @@ Hydro Thunder | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playabl
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 Illbleed | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=TVlf7hDYCBw) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
-Ikaruga (JAP) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable, many audio effects missing. | [Video.](https://www.youtube.com/watch?v=Udl9WD6PkdA)
+Ikaruga | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=N_EU8zd4wXo) | 11/19/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Idol Janshi wo Tsukucchaou
 Imakoso!! Dreamcast with SPECIAL GD!!
 Incoming | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
@@ -586,7 +586,7 @@ Reel Fishing: Wild
 Renai Chu! Happy Perfect
 Rent A Hero No.1
 Resident Evil 2 (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  MMU not currently supported.
-Resident Evil 3: Nemesis (J) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable.
+Resident Evil 3: Nemesis | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=1ltzr3fZ_bI) | 11/19/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Resident Evil Code: Veronica | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Bad sound, game runs too fast | [Video.](https://www.youtube.com/watch?v=vBkDRd_SCI4)
 Revive...: Sosei
 Rez
@@ -695,7 +695,7 @@ Street Fighter III: 3rd Strike | ![#c5f015](https://placehold.it/15/c5f015/00000
 Street Fighter III: Double Impact
 Stunt GP | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RpbQE9IrrJI) | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Stupid Invaders
-Sturmwind | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
+Sturmwind | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=y9g0ZOz3ZIQ) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Suigetsu: Mayoigokoro
 Suika
 Sunrise Eiyuutan
@@ -835,6 +835,6 @@ Yuukyuu Gensoukyoku 3: Perpetual Blue
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Zero Gunner 2 |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=o60v_4tN3tA) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
-Zombie Revenge |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
+Zero Gunner 2 |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nOw0iZNJ_iU) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
+Zombie Revenge |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nOw0iZNJ_iU) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Zusar Vasar | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
