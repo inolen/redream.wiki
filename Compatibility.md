@@ -719,7 +719,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Taisen Net Gimmick: Capcom & Psikyo All Stars
 Tako no Marine
-Tamakyuu
+Tamakyuu |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Tanaka Torahiko no Uru Toraryuu Shogi: Ibisha Anaguma-hen
 Tanglewood
 Tantei Shinshi Dash!
