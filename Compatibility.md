@@ -664,7 +664,7 @@ Simple 2000 Series DC Vol.04: Okaeritsu!: The Renai Adventure
 Sister Princess Premium Edition
 Skies of Arcadia
 Slave Zero | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#226](https://github.com/inolen/redream/issues/226) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
-Sno-Cross Championship Racing
+Sno-Cross Championship Racing | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Snow
 Soccer Tsuku Tokudaigou 2: J.League Pro Soccer Club o Tsukurou!
 Soccer Tsuku Tokudaigou: J.League Pro Soccer Club o Tsukurou!
