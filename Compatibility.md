@@ -34,7 +34,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Aero Dancing Todoroki Taichou no Himitsu Disc
 AeroWings 1 (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable. Glitches in menu. | 
 AeroWings 2 (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Playable, menus are now ok. [#53](https://github.com/inolen/redream/issues/53)  | ![capture du 2017-06-25 08-31-58](https://user-images.githubusercontent.com/14124836/27514113-dde66a9a-5980-11e7-9726-78a98e3d8863.png)
-After...: Wasureenu Kizuna | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable, crashes : MACW not implemented
+After...: Wasureenu Kizuna | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#154](https://github.com/inolen/redream/issues/154) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Aikagi: Hidamari to Kanojo no Heyagi | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Air | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Airforce Delta (NTSC)|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts
@@ -86,7 +86,7 @@ Bust-A-Move 4 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) M
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 Caesars Palace 2000: Millennium Gold Edition
-Cafe Little Wish
+Cafe Little Wish |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Canary: Kono Omoi o Uta ni Nosete
 Candy Stripe: Minarai Tenshi
 Cannon Spike (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [Video](https://www.youtube.com/watch?v=5zVdEiWsEWs)
@@ -103,7 +103,7 @@ Centipede | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or les
 Championship Surfer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c. unhandled invalid instruction at 0x000067f0
 Chaos Field | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Charge 'N Blast | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
-Cherry Blossom
+Cherry Blossom | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Chicken Run | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Starts, in game
 Chocolat: Maid Cafe "Curio"
 Chou Hatsumei Boy Kani Pan: Bousou Roboto no Nazo!?
@@ -116,7 +116,7 @@ Comic Party
 Confidential Mission | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, many glitches
 Conflict Zone | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes
 Cool Cool Toon | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nraehACEihk) |11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
-Cool Herders
+Cool Herders | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Cosmic Smash | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI
 Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger
