@@ -518,8 +518,8 @@ Panzer Front | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
 Patisserie na Nyanko: Hatsukoi wa Ichigo Aji
 Pen Pen TriIceLon
 Pen Pen TriIceLon Tentou Taikenban
-Phantasy Star Online
-Phantasy Star Online Ver. 2 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable, reach the menus, but when trying to enter a serial the emulator hangs. Related issue [#173](https://github.com/inolen/redream/issues/173)
+Phantasy Star Online |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
+Phantasy Star Online Ver. 2
 Pia Carrot e Youkoso!! 2
 Pia Carrot e Youkoso!! 2.5
 Pia Carrot e Youkoso!! 3
@@ -744,7 +744,7 @@ Tony Hawk's Pro Skater 2
 Toy Commander
 Toy Racer
 Treasure Strike
-Trickstyle
+Trickstyle | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable  | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Tricolore Crise
 Trigger Heart Exelica | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=SxSdNOa_w9g)
 Trizeal | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=CiyxWoWqUpw) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
