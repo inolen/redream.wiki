@@ -341,7 +341,7 @@ July
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Kaenseibo: The Virgin on Megiddo
+Kaen Seibo: The Virgin on Megiddo |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/21/2017-[Build](https://github.com/inolen/redream/commit/4ad4fafb5497e6db4581cbeecc677fc1503b706c)
 Kaitou Apricot
 Kanon
 Kao the Kangaroo | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=To7TABut45g) | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
