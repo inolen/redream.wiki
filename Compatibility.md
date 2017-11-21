@@ -40,7 +40,7 @@ Air | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/1
 Airforce Delta (NTSC)|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts
 Akihabara Dennou-gumi Pata Pies! | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts.
 Alabama Meets Will Vi
-Alice's Mom's Rescue |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
+Alice's Mom's Rescue | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, but unplayable due to a lot of glitches | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Alone in the Dark - The New Nightmare (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Game starts. Images flickering short after the beginning. Unplayable.
 Angel Present | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=i-_YHKvkpb4) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
