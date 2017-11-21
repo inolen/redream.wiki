@@ -43,7 +43,7 @@ Alabama Meets Will Vi
 Alice's Mom's Rescue |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
 Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, but unplayable due to a lot of glitches | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Alone in the Dark - The New Nightmare (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Game starts. Images flickering short after the beginning. Unplayable.
-Angel Present | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
+Angel Present | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=i-_YHKvkpb4) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Angel Wish: Kimi no Egao ni Chu!
 Animastar
 Ao no 6-go Saigetsufutai Hito: Time and Tide
@@ -308,7 +308,7 @@ Illbleed | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [
 Ikaruga | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=N_EU8zd4wXo) | 11/19/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Idol Janshi wo Tsukucchaou
 Imakoso!! Dreamcast with SPECIAL GD!!
-Incoming | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
+Incoming | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=6X-PgbwHaG8) | 11/18/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Industrial Spy: Operation Espionage
 Inoue Ryouko: Last Scene
 Inoue Ryouko: Roommate
@@ -418,9 +418,9 @@ Midway's Greatest Arcade Hits Volume 1
 Midway's Greatest Arcade Hits Volume 2
 Milky Season
 Miss Moonlight
+Missing Parts: The Tantei Stories
 Missing Parts 2: The Tantei Stories
 Missing Parts 3: The Tantei Stories
-Missing Parts: The Tantei Stories
 Mizu Iro
 Moekan
 Moero! Justice Gakuen Tentou Taikenban
@@ -449,7 +449,7 @@ Nanatsu no Hikan: Senritsu no Bishou
 Napple Tale: Arsia in Daydream (Japan) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game.
 NBA 2K
 NBA 2K1
-NBA 2K2 |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: ctx must be non-NULL
+NBA 2K2 |
 NBA Hoopz
 NBA Showtime: NBA on NBC
 NCAA College Football 2K2
@@ -838,4 +838,4 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Zero Gunner 2 |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nOw0iZNJ_iU) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Zombie Revenge |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nOw0iZNJ_iU) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
-Zusar Vasar | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
+Zusar Vasar | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=HK21bN6rDDQ) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
