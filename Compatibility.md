@@ -823,7 +823,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Yoshia no Oka de Nekoronde...
+Yoshia no Oka de Nekoronde...|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/4ad4fafb5497e6db4581cbeecc677fc1503b706c)
 Yu Suzuki Game Works Vol. 1
 Yukawa Motosenmu no Otakara Sagashi
 Yuki Gatari |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/4ad4fafb5497e6db4581cbeecc677fc1503b706c)
