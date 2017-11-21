@@ -15,7 +15,7 @@
 ### 0-9
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-[4x4 Evolution](https://segaretro.org/4x4_Evolution) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
+[4x4 Evolution](https://segaretro.org/4x4_Evolution) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
 [4 Wheel Thunder](https://segaretro.org/4_Wheel_Thunder) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.| ![4 Wheel Thunder](https://user-images.githubusercontent.com/14124836/27444630-3b8c20ba-5777-11e7-8e04-615eabf744d2.png) [video](https://www.youtube.com/watch?v=synTIuG3WYk) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 [18 Wheeler: American Pro Trucker](https://segaretro.org/18_Wheeler:_American_Pro_Trucker) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, playable, but some weird colors and very bad sound. | ![18 Wheeler](https://user-images.githubusercontent.com/14124836/28359995-614e527a-6c74-11e7-9d4f-7410c4b06d59.png) [Video.](https://www.youtube.com/watch?v=mSf89wO4DtI)
 [21: Two One](https://segaretro.org/21:_Two_One) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
@@ -826,7 +826,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Yoshia no Oka de Nekoronde...
 Yu Suzuki Game Works Vol. 1
 Yukawa Motosenmu no Otakara Sagashi
-Yuki Gatari
+Yuki Gatari |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/4ad4fafb5497e6db4581cbeecc677fc1503b706c)
 Yume Baken '99 Internet
 Yume no Tsubasa: Fate of Heart
 Yuukyuu Gensoukyoku 3: Perpetual Blue
