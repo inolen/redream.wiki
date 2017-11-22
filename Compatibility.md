@@ -378,7 +378,7 @@ Last Hope | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playabl
 Le Mans 24 Hours
 Legacy of Kain: Soul Reaver | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) After the intro prerendered cutscene, the emulator closes |
 Looney Tunes: Space Race | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=1uEYIyXfOs8) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
-Love Hina: Smile Again
+Love Hina: Smile Again | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/a8a130ebfa89468320472f50162376fdb034fbe0)
 Love Hina: Totsuzen no Engage Happening
 
 ### M
@@ -386,7 +386,7 @@ Love Hina: Totsuzen no Engage Happening
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Maboroshi Tsukiyo
+Maboroshi Tsukiyo |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/a8a130ebfa89468320472f50162376fdb034fbe0)
 Macross M3
 MagForce Racing
 Magic: The Gathering
