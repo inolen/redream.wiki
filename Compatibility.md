@@ -49,7 +49,7 @@ Animastar
 Ao no 6-go Saigetsufutai Hito: Time and Tide
 Aqua GT (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable, some glitches in menus. | [Video.](https://www.youtube.com/watch?v=doqKX1BZQGs)
 Armada | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue [#85](https://github.com/inolen/redream/issues/85) 
-Army Men - Sarge's Heroes (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Unsupported bg_isp.texture.
+Army Men - Sarge's Heroes |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Unsupported bg_isp.texture.
 Atari Anniversary Edition
 Atsumare! Guru Guru Onsen
 Atsumare! Guru Guru Onsen BB
@@ -694,7 +694,7 @@ Street Fighter Alpha 3 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+
 Street Fighter III: 3rd Strike | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable  | [video](https://www.youtube.com/watch?v=YcxZYcs0iNU)
 Street Fighter III: Double Impact
 Stunt GP | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RpbQE9IrrJI) | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
-Stupid Invaders
+Stupid Invaders |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#238](https://github.com/inolen/redream/issues/238) | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/0e2a9b563d24dbf054ab4ded2a6994d28c6baac0)
 Sturmwind | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=y9g0ZOz3ZIQ) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Suigetsu: Mayoigokoro
 Suika
@@ -750,7 +750,7 @@ Trigger Heart Exelica | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
 Trizeal | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=CiyxWoWqUpw) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Tsukiha Higashini Hiha Nishini: Operation Sanctuary
 Tsuushin Taisen Logic Battle Daisessen
-Twinkle Star Sprites | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#209](https://github.com/inolen/redream/issues/209) | | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Twinkle Star Sprites | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#243](https://github.com/inolen/redream/issues/243) | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Typing of the Date
 The Typing of the Dead
 
