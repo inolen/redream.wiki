@@ -673,7 +673,7 @@ Sonic Adventure (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
 Sonic Adventure 2 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.Sonic Shuffle
 Sorcerian: Shichisei Mahou no Shito
 Soukou no Kihei: Space Griffon
-Soul Fighter | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#233](https://github.com/inolen/redream/issues/233) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
+Soul Fighter |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/a8a130ebfa89468320472f50162376fdb034fbe0)
 Soul Calibur (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=bYjFcGkgAZw) | 10/13/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
 South Park Rally
 South Park: Chef's Luv Shack
