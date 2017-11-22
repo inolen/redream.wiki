@@ -679,7 +679,7 @@ South Park Rally | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Play
 South Park: Chef's Luv Shack
 Space Channel 5 (PAL) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game.
 Space Channel 5: Part 2
-Spawn: In the Demon's Hand
+Spawn: In the Demon's Hand | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Spec Ops II: Omega Squad
 Speed Devils
 Speed Devils Online Racing
