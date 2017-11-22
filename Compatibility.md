@@ -69,7 +69,7 @@ Biohazard Code: Veronica Kanzenban | ![#f03c15](https://placehold.it/15/f03c15/0
 Black/Matrix Advanced
 Blue Stinger (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=81cxMyIg8nM)
 Blue-Sky-Blue: Sora o Mau Tsubasa
-Bokomu no Tatsujin
+Boko Yume no Tatsujin
 Boku Doraemon
 Boku no Tennis Jinsei
 Boku to, Bokura no Natsu
