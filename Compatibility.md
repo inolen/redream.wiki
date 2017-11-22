@@ -73,7 +73,7 @@ Bokomu no Tatsujin
 Boku Doraemon
 Boku no Tennis Jinsei
 Boku to, Bokura no Natsu
-Bomber hehhe! (Japan) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In-game.
+Bomber hehhe! | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/ff7f103ffbc1b41fb074c2ba7e9bbdaf1de260f3)
 Bomberman Online | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Border Down | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=rGXQECaGtIY)
 Bounty Hunter Sarah: Holy Mountain no Teiou | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, but with lots of visual corruption | [video](https://www.youtube.com/watch?v=tVxh0QMZxEc) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
@@ -135,7 +135,7 @@ Dance Dance Revolution 2nd Mix Dreamcast Edition
 Dance Dance Revolution Club Version Dreamcast Edition
 Dancing Blade Katte ni Momotenshi II: Tears of Eden Kanzenban
 Dancing Blade: Katte ni Momotenshi! Kanzenban
-Dave Mirra Freestyle BMX | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sector_fmt == GD_SECTOR_ANY sector_fmt == track->sector_fmt
+Dave Mirra Freestyle BMX | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/ff7f103ffbc1b41fb074c2ba7e9bbdaf1de260f3)
 Daytona USA 2001 (PAL) (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes (bug : [#101](https://github.com/inolen/redream/issues/101)) |  ![Daytona USA 2001](https://user-images.githubusercontent.com/733707/27398817-f1206886-5688-11e7-9a24-0be0a49a7ebb.png)
 Dead or Alive 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=SJf0-4VTQE0) | 10/16/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
 Death Crimson 2: Meranito no Saidan
