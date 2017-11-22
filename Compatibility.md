@@ -745,7 +745,7 @@ Toy Commander
 Toy Racer
 Treasure Strike
 Trickstyle | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable  | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
-Tricolore Crise
+Tricolore Crise |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Trigger Heart Exelica | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=SxSdNOa_w9g)
 Trizeal | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=CiyxWoWqUpw) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Tsukiha Higashini Hiha Nishini: Operation Sanctuary
