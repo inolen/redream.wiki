@@ -154,7 +154,7 @@ Digital Keiba Shinbun: My Trackman
 Dino Crisis | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, runs too fast | [video](https://www.youtube.com/watch?v=YpcQW0VifCQ)
 Disney's 102 Dalmatians: Puppies to the Rescue (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, some flickering, sound not very good.
 Disney's Dinosaur
-Disney's Donald Duck Quack Attack | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) unsupported bg_isp.texture
+Disney's Donald Duck: Goin' Quackers | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 [Disney/Pixar's Buzz Lightyear of Star Command](https://segaretro.org/Disney/Pixar%27s_Buzz_Lightyear_of_Star_Command) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [Videos.](https://www.youtube.com/watch?v=X2jsktdV3NQ)
 Disney/Pixar's Toy Story 2: Buzz Lightyear to the Rescue!
 Doguu Senki: Haou
@@ -199,7 +199,7 @@ European Super League | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)
 Eve Zero Kanzenban: Ark of the Matter
 Ever 17: the out of infinity
 Ever 17: the out of infinity: Premium Edition
-Evil Dead: Hail to the King | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, some glitches
+Evil Dead: Hail to the King |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, white glitches covering the screen on some scenes| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Evil Twin: Cyprien's Chronicles | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Q5g2w3-HiAs) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Evolution 2: Far Off Promise
 Evolution: The World of Sacred Device | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, black/invisible textures in the dungeons   | [video](https://www.youtube.com/watch?v=cjeJMwPmSYo)
@@ -280,7 +280,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Hanagumi Taisen Columns 2
 Happy Breeding |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
-Happy Lesson
+Happy Lesson |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Happy Lesson: First Lesson
 Harusame Youbi
 Headhunter | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Related issues:[#202](https://github.com/inolen/redream/issues/202) | [video](https://www.youtube.com/watch?v=a-EdONdA2Nk) | 10/24/2017-[Build](https://github.com/inolen/redream/commit/e06ce8fa7177a007d45c5c203d73f14e7451cc83)
