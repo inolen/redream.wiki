@@ -27,7 +27,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 [Advanced Daisenryaku 2001](https://segaretro.org/Advanced_Daisenryaku_2001) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=57To5sZxUNs) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
-[Advanced Daisenryaku: Sturm über Europa - Der deutsche Blitzkrieg](https://segaretro.org/Advanced_Daisenryaku:_Sturm_%C3%BCber_Europa_-_Der_deutsche_Blitzkrieg)
+[Advanced Daisenryaku: Sturm über Europa - Der deutsche Blitzkrieg](https://segaretro.org/Advanced_Daisenryaku:_Sturm_%C3%BCber_Europa_-_Der_deutsche_Blitzkrieg)|![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/23/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 [Aero Dancing F: Todoroki Tsubasa no Hatsu Hikou](https://segaretro.org/Aero_Dancing_F:_Todoroki_Tsubasa_no_Hatsu_Hikou)
 [Aero Dancing i](https://segaretro.org/Aero_Dancing_i)
 [Aero Dancing i Jikai Saku Made Matemasen](https://segaretro.org/Aero_Dancing_i_Jikai_Saku_Made_Matemasen) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Starts, in game | ![Aero Dancing](https://user-images.githubusercontent.com/14124836/28361069-c8f746fe-6c77-11e7-8840-a596ae1f5390.png)
