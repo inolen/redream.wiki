@@ -827,7 +827,7 @@ Yoshia no Oka de Nekoronde...|![#f03c15](https://placehold.it/15/f03c15/000000?t
 Yu Suzuki Game Works Vol. 1
 Yukawa Motosenmu no Otakara Sagashi
 Yuki Gatari |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/4ad4fafb5497e6db4581cbeecc677fc1503b706c)
-Yume Baken '99 Internet
+Yume Baken '99 Internet |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)More or less playable. Graphics flickering in-game || 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Yume no Tsubasa: Fate of Heart
 Yuukyuu Gensoukyoku 3: Perpetual Blue
 
