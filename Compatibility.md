@@ -647,7 +647,7 @@ Shanghai Dynasty
 Shenmue |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Crashes during intro. Related issue: [#118](https://github.com/inolen/redream/issues/118) | | 11/07/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Shenmue II
 Shikigami no Shiro II
-Shin Honkaku Hanafuda |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#251](https://github.com/inolen/redream/issues/251) | | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
+Shin Honkaku Hanafuda |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Shin Nihon Pro Wrestling Toukon Retsuden 4
 The Shinri Game
 Shinseiki Evangelion: Ayanami Ikusei Keikaku
