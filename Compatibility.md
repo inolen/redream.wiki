@@ -430,7 +430,7 @@ Morita no Saikyou Reversi
 Morita no Saikyou Shogi
 Mortal Kombat Gold | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=DLexvNHmg2Y) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Motto Pro Yakyuu Team o Tsukurou!
-Mr. Driller
+Mr. Driller |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Ms. Pac-Man Maze Madness
 MTV Sports: Skateboarding Featuring Andy McDonald
 Musapey no Choco Marker
