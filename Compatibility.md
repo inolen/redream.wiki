@@ -51,7 +51,7 @@ Aqua GT (PAL) |![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playabl
 Armada | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue [#85](https://github.com/inolen/redream/issues/85) 
 Army Men - Sarge's Heroes |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Unsupported bg_isp.texture.
 Atari Anniversary Edition
-Atsumare! Guru Guru Onsen
+Atsumare! Guru Guru Onsen |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Atsumare! Guru Guru Onsen BB
 
 ### B
