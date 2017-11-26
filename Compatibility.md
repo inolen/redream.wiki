@@ -87,7 +87,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Caesars Palace 2000: Millennium Gold Edition
 Cafe Little Wish |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
-Canary: Kono Omoi o Uta ni Nosete
+Canary: Kono Omoi o Uta ni Nosete|![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Candy Stripe: Minarai Tenshi
 Cannon Spike (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [Video](https://www.youtube.com/watch?v=5zVdEiWsEWs)
 Canvas: Sepia Iro no Motif
@@ -163,7 +163,7 @@ Doricatch Series: Celsior
 Doricatch Series: Estima
 Doricatch Series: FunCargo
 Doricatch Series: Gaia
-Doricatch Series: Land Cruiser 100/Cygnus
+Doricatch Series: Land Cruiser 100/Cygnus | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Dousoukai 2 Again & Refrain
 Draconus Cult of the Wyrm | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=dIOy8eEeqOE) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
 Dragon Riders: Chronicles of Pern
@@ -263,7 +263,7 @@ Grauen no Torikago Kapitel 4: Kaikou
 Grauen no Torikago Kapitel 5: Shokuzai
 Grauen no Torikago Kapitel 6: Senritsu
 The Grinch
-Guilty Gear X
+Guilty Gear X| ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Gunbird 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=ua32TH62ic8)
 Gundam Battle Online
 Gundam Side Story 0079: Rise from the Ashes
