@@ -88,7 +88,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Caesars Palace 2000: Millennium Gold Edition
 Cafe Little Wish |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Canary: Kono Omoi o Uta ni Nosete|![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
-Candy Stripe: Minarai Tenshi
+Candy Stripe: Minarai Tenshi|![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Cannon Spike (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable. | [Video](https://www.youtube.com/watch?v=5zVdEiWsEWs)
 Canvas: Sepia Iro no Motif
 Capcom vs. SNK 2 Millionaire Fighting 2001
@@ -391,7 +391,7 @@ Macross M3
 MagForce Racing
 Magic: The Gathering
 Mahjong Taikai II Special
-Majo no Ochakai
+Majo no Ochakai |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Maken X | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=jGhq4VIdJyE) | 10/23/2017-[Build](https://github.com/inolen/redream/commit/1aa0dbf980620dddea95f5791030a10c60e3fd34)
 Maqiupai
 Marie & Elie no Atelier: Zauruburugu no Renkinjutsushi 1-2
