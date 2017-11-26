@@ -445,7 +445,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Nakoruru: Anohito Kara no Okurimono
 Namco Museum
-Nanatsu no Hikan: Senritsu no Bishou
+Nanatsu no Hikan: Senritsu no Bishou| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Related issue: [#220](https://github.com/inolen/redream/issues/220)| | 11/25/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Napple Tale: Arsia in Daydream (Japan) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game.
 NBA 2K
 NBA 2K1
