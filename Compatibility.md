@@ -247,7 +247,7 @@ Giant Gram 2000: Zen Nihon Pro Wres 3 Eikou no Yuushatachi
 Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan
 [Giant Killers](https://segaretro.org/Giant_Killers) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
 [Giga Wing](https://segaretro.org/Giga_Wing) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=dGMLZa4eNkg)
-Giga Wing 2
+Giga Wing 2|![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Godzilla Generations | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Godzilla Generations Maximum Impact
 Golem no Maigo
