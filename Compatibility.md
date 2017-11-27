@@ -725,7 +725,7 @@ Tanglewood
 Tantei Shinshi Dash!
 Taxi 2: Le Jeu
 Tech Romancer
-Tee Off
+Tee Off |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Tenohira wo, Taiyou Ni
 Tentama: 1st Sunny Side
 Test Drive 6 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=0WpMenzfcA8) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
