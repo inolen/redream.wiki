@@ -606,7 +606,7 @@ Rush Rush Rally Racing
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Sakura Momoko Gekijou: Coji Coji
+Sakura Momoko Gekijou: Coji Coji |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#255](https://github.com/inolen/redream/issues/255)| | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Sakura Taisen
 Sakura Taisen 2: Kimi, Shinitamou Koto Nakare
 Sakura Taisen 3: Paris wa Moeteiru ka
@@ -698,7 +698,7 @@ Stupid Invaders |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not pl
 Sturmwind | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=y9g0ZOz3ZIQ) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Suigetsu: Mayoigokoro
 Suika |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Randomly reset back to the system menu | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-Sunrise Eiyuutan
+Sunrise Eiyuutan |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Super Magnetic Neo | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=GSkDvJOpN_s)
 Super Producers: Mezase Show Biz Kai
 Super Puzzle Fighter II Turbo |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
