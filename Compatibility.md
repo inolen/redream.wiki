@@ -287,9 +287,9 @@ Headhunter | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable |
 Heavy Metal Geomatrix |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#227](https://github.com/inolen/redream/issues/227) | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Heisei Mahjong Sou
 Hello Kitty no 'Otonaru' Mail
-Hello Kitty no Garden Panic
-Hello Kitty no Lovely Fruit Park
-Hello Kitty no Magical Block
+Hello Kitty no Garden Panic |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
+Hello Kitty no Lovely Fruit Park |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
+Hello Kitty no Magical Block| ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Hello Kitty no Waku Waku Cookies
 Hidden & Dangerous
 Himitsu: Yui ga Ita Natsu
