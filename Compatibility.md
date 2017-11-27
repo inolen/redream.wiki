@@ -358,7 +358,7 @@ The King of Fighters: Dream Match 1999
 The King of Fighters: Evolution | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=NI75djc0xqE)
 KISS Psycho Circus: The Nightmare Child
 Kita e. Photo Memories
-Kita e. White Illumination
+Kita e. White Illumination|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 10/31/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Kitahei Gold
 Kiteretsu Boy's Gangagan
 Konohana 2: Todokanai Requiem
@@ -374,7 +374,7 @@ L.O.L.
 Lake Masters Pro Dreamcast plus!
 Langrisser Millennium
 The Last Blade 2: Heart of the Samurai | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) After selecting your character, the emulator closes |
-Last Hope | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#228](https://github.com/inolen/redream/issues/228) | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
+Last Hope | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In-Game | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Le Mans 24 Hours
 Legacy of Kain: Soul Reaver | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) After the intro prerendered cutscene, the emulator closes |
 Looney Tunes: Space Race | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=1uEYIyXfOs8) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
