@@ -737,7 +737,7 @@ Tokyo Xtreme Racer | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Pl
 Tokyo Xtreme Racer 2
 Tom Clancy's Rainbow Six
 Tom Clancy's Rainbow Six Rogue Spear
-Tomb Raider: Chronicles
+Tomb Raider: Chronicles |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Tomb Raider: The Last Revelation
 Tony Hawk's Pro Skater
 Tony Hawk's Pro Skater 2
