@@ -760,7 +760,7 @@ The Typing of the Dead
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 UEFA Dream Soccer |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
-UEFA Striker
+UEFA Striker |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Ultimate Fighting Championship
 Under Defeat | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=tWOV-XV57kA)
 UnderCover AD2025 Kei
