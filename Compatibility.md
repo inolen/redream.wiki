@@ -190,8 +190,8 @@ Eldorado Gate Vol. 5
 Eldorado Gate Vol. 6
 Eldorado Gate Vol. 7
 Elemental Gimmick Gear |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, crashes on the second screen after being able to control your character | | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
-Elysion: Eien no Sanctuary
-Erde: Nezu no Kinoshitade
+Elysion: Eien no Sanctuary |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
+Erde: Nezu no Kinoshitade |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Es
 ESPN International Track & Field|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 ESPN NBA 2Night
