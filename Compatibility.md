@@ -217,7 +217,7 @@ F1 Racing Championship | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+
 F1 World Grand Prix (Europe) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but 'invalid interrupt type. core dumped' when pushing A at the beginning of a race.
 F1 World Grand Prix II (Europe) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches in menu and in game. Bad sound.
 F355 Challenge (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) sh4_mmu_utlb_sync memory mapping not supported. sh4_ccn_reset. TRAPA not implemented [#85](https://github.com/inolen/redream/issues/85)
-Fast Striker
+Fast Striker |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Related Issue: [#259](https://github.com/inolen/redream/issues/259)| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Fatal Fury: Mark of the Wolves
 Fighting Force 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Fighting Vipers 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, wrong geometry on the characters | [video](https://www.youtube.com/watch?v=D3OKwwwzkmQ) | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
@@ -327,7 +327,7 @@ J.League Pro Soccer Club o Tsukurou! (Dreamcast)
 Jahmong
 Jeremy McGrath Supercross 2000
 Jet Coaster Dream 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
-Jet Set Radio (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable
+Jet Set Radio| ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Jikkyou Powerful Pro Yakyuu Dreamcast Edition
 Jimmy White's 2: Cueball
 Jinsei Game for Dreamcast
