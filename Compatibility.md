@@ -229,7 +229,7 @@ For Symphony: With All One's Heart
 Fragrance Tale
 Frame Gride | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=vtnc_VCXZzE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Frogger 2: Swampy's Revenge
-Fur Fighters | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) unhandled invalid instruction at 0x4822c2ab
+Fur Fighters | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (hangs before in-game)| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan!
 
 ### G
