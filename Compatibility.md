@@ -461,15 +461,15 @@ Neppachi IV @VPACHI: CR Ah! Hanano Ouendan 3
 Neppachi V @VPACHI: CR Monster House
 Neppachi VI @VPACHI: CR Otakara Tankentai
 Neppachi: 10-ren Chan de Las Vegas Ryokou
-Net de Para: Nekosogi Paradise
-Net Versus Chess
-Net Versus Gomoku Narabe to Renju
-Net Versus Hanafuda
-Net Versus Igo
-Net Versus Mahjong
-Net Versus Reversi
-Net Versus Shogi
-Netto de Tennis
+Net de Para: Nekosogi Paradise |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Net Versus Chess |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Net Versus Gomoku Narabe to Renju | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Net Versus Hanafuda | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Net Versus Igo| ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Net Versus Mahjong | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Net Versus Reversi | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Net Versus Shogi | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Netto de Tennis | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Nettou Golf
 Never 7: The End of Infinity
 The Next Tetris: On-Line Edition
