@@ -221,7 +221,7 @@ F355 Challenge (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) s
 Fast Striker |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fatal Fury: Mark of the Wolves
 Fighting Force 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Fighting Vipers 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, wrong geometry on the characters | [video](https://www.youtube.com/watch?v=D3OKwwwzkmQ) | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Fighting Vipers 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fire Pro Wrestling D
 First Kiss Monogatari II: Anata ga Irukara
 Flag to Flag | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, screen flickering | | 10/19/2017-[Build](https://github.com/inolen/redream/commit/f6dbdbcd0286298884e7f8502facd77358561d55)
