@@ -808,7 +808,7 @@ World Neverland Plus: Orurudo Oukoku Monogatari
 World Series Baseball 2K1
 World Series Baseball 2K2
 Worms Armageddon |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
-Worms World Party
+Worms World Party |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 WWF Attitude
 WWF Royal Rumble
 
