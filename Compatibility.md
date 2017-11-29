@@ -412,7 +412,7 @@ Memories Off Complete
 Mercurius Pretty: End of the Century
 Merge: Marginal
 Metal Wolf |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
-Metropolis Street Racer (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+)  Crashes. Erreur de segmentation (core dumped).
+Metropolis Street Racer | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Metropolis Street Racer Opel Challenge
 Midway's Greatest Arcade Hits Volume 1
 Midway's Greatest Arcade Hits Volume 2
