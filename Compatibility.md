@@ -220,7 +220,7 @@ F1 World Grand Prix II (Europe) |![#DCAF1C](https://placehold.it/15/DCAF1C/00000
 F355 Challenge (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) sh4_mmu_utlb_sync memory mapping not supported. sh4_ccn_reset. TRAPA not implemented [#85](https://github.com/inolen/redream/issues/85)
 Fast Striker |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fatal Fury: Mark of the Wolves
-Fighting Force 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
+Fighting Force 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fighting Vipers 2 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, wrong geometry on the characters | [video](https://www.youtube.com/watch?v=D3OKwwwzkmQ) | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Fire Pro Wrestling D
 First Kiss Monogatari II: Anata ga Irukara
@@ -594,7 +594,7 @@ Rez
 The Ring: Terror's Realm | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Texture corruption after opening some rooms (random) | | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Rippin' Riders
 Roadsters |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-Roommania 203
+Roommania 203 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Roommate Asami: Okusama ha Joshikousei - Director's Edition
 Roommate Novel: Satou Yuka
 Run=Dim as Black Soul
