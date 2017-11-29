@@ -471,7 +471,7 @@ Net Versus Reversi | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Pl
 Net Versus Shogi | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Netto de Tennis | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Nettou Golf
-Never 7: The End of Infinity
+Never 7: The End of Infinity | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| |11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 The Next Tetris: On-Line Edition
 NFL 2K
 NFL 2K1
@@ -527,10 +527,10 @@ Pier Solar and the Great Architects
 Pizzicato Polka: Ensa Genya
 Planet Ring
 Plasma Sword: Nightmare of Bilstein | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, unstable (can crash on loading new stages) | [video](https://www.youtube.com/watch?v=IXtewz_A2zw) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/5e35a2649fc626378e3336f542fe7152925cdf15)
-Plus Plum
+Plus Plum | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Pocke-Kano: Yumi-Shizuka-Fumio
 POD 2
-Pop'n Music
+Pop'n Music | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Pop'n Music 2
 Pop'n Music 3 Append Disc
 Pop'n Music 4 Append Disc
