@@ -550,7 +550,7 @@ Pro Yakyuu Team o Tsukurou!
 Pro Yakyuu Team o Tsukurou! & Asobou!
 Pro-Pinball Trilogy
 Project Justice |![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable|[video](https://www.youtube.com/watch?v=nL3lNgZnyC8)
-Psychic Force 2012
+Psychic Force 2012 | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Psyvariar 2: The Will To Fabricate
 Puyo Pop Fever | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=AUYqsG4xxpI) | 11/14/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Puyo Puyo Da! Featuring Ellena System
