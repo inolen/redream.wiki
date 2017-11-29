@@ -98,7 +98,7 @@ Card of Destiny: Hikari to Yami no Tougousha
 Cardcaptor Sakura: Tomoyo no Video Daisakusen
 Carrier | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Castle Fantasia Seima Taisen
-Cave Story 
+Cave Story | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, bad performance | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Centipede | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, crashes when loading level 2 | | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Championship Surfer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not fully supported. sh4_mmu_utlb_sync memory mapping not supported. unexpected write to 0x0000000c. unhandled invalid instruction at 0x000067f0
 Chaos Field | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
@@ -286,11 +286,11 @@ Harusame Youbi
 Headhunter | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable |[video](https://www.youtube.com/watch?v=a-EdONdA2Nk) | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Heavy Metal Geomatrix |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#227](https://github.com/inolen/redream/issues/227) | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Heisei Mahjong Sou
-Hello Kitty no 'Otonaru' Mail
+Hello Kitty no 'Otonaru' Mail |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable, hangs after booting|| 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Hello Kitty no Garden Panic |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Hello Kitty no Lovely Fruit Park |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Hello Kitty no Magical Block| ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
-Hello Kitty no Waku Waku Cookies
+Hello Kitty no Waku Waku Cookies |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Hidden & Dangerous
 Himitsu: Yui ga Ita Natsu
 Hitachi SH-4 Demo Disc
