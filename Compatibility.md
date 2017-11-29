@@ -669,7 +669,7 @@ Snow
 Soccer Tsuku Tokudaigou 2: J.League Pro Soccer Club o Tsukurou!
 Soccer Tsuku Tokudaigou: J.League Pro Soccer Club o Tsukurou!
 Soldier of Fortune
-Sonic Adventure (PAL) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable; some glitches (e.g. select a character). | [Video.](https://www.youtube.com/watch?v=NcSa2B3pCR8)
+Sonic Adventure | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Sonic Adventure 2 (NTSC) | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable.Sonic Shuffle
 Sorcerian: Shichisei Mahou no Shito |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#220](https://github.com/inolen/redream/issues/220)|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Soukou no Kihei: Space Griffon
