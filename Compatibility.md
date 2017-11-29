@@ -96,7 +96,7 @@ Capcom vs. SNK Millennium Fight 2000 Pro
 Capcom vs. SNK: Millennium Fight 2000 (PAL)| ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Sd56h_6xqks)
 Card of Destiny: Hikari to Yami no Tougousha
 Cardcaptor Sakura: Tomoyo no Video Daisakusen
-Carrier | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
+Carrier | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#261](https://github.com/inolen/redream/issues/261)| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Castle Fantasia Seima Taisen
 Cave Story | ![#c5f015](https://placehold.it/15/c5f015/000000?text=+) Playable, bad performance | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Centipede | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, crashes when loading level 2 | | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
