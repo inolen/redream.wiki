@@ -100,8 +100,8 @@ Card of Destiny: Hikari to Yami no Tougousha | ![#000000](https://placehold.it/1
 Cardcaptor Sakura: Tomoyo no Video Daisakusen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Carrier | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#261](https://github.com/inolen/redream/issues/261)| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Castle Fantasia Seima Taisen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Cave Story | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, bad performance | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Centipede | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, crashes when loading level 2 | | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Cave Story | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Centipede | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Championship Surfer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Chaos Field | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Charge 'N Blast | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
@@ -115,7 +115,7 @@ Cleopatra Fortune |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Play
 Close to: Inori no Oka |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/ff7f103ffbc1b41fb074c2ba7e9bbdaf1de260f3)
 Coaster Works | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 Comic Party | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Confidential Mission | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, many glitches
+Confidential Mission | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Conflict Zone | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes
 Cool Cool Toon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nraehACEihk) |11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Cool Herders | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
@@ -191,7 +191,7 @@ Eldorado Gate Vol. 4 | ![#000000](https://placehold.it/15/000000/000000?text=+) 
 Eldorado Gate Vol. 5 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Eldorado Gate Vol. 6 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Eldorado Gate Vol. 7 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Elemental Gimmick Gear |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, crashes on the second screen after being able to control your character | | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Elemental Gimmick Gear |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Elysion: Eien no Sanctuary |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Erde: Nezu no Kinoshitade |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Es | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -201,7 +201,7 @@ European Super League | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)
 Eve Zero Kanzenban: Ark of the Matter | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Ever 17: the out of infinity | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Ever 17: the out of infinity: Premium Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Evil Dead: Hail to the King |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, white glitches covering the screen on some scenes| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
+Evil Dead: Hail to the King |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Evil Twin: Cyprien's Chronicles | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Q5g2w3-HiAs) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Evolution 2: Far Off Promise | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Evolution: The World of Sacred Device | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, black/invisible textures in the dungeons   | [video](https://www.youtube.com/watch?v=cjeJMwPmSYo)
@@ -231,7 +231,7 @@ For Symphony: With All One's Heart |![#f03c15](https://placehold.it/15/f03c15/00
 Fragrance Tale |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Frame Gride | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=vtnc_VCXZzE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Frogger 2: Swampy's Revenge | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Fur Fighters | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (hangs before in-game)| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Fur Fighters | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 
 ### G
@@ -257,7 +257,7 @@ Golf Shiyouyo 2: Aratanaru Chousen | ![#000000](https://placehold.it/15/000000/0
 Golf Shiyouyo Course Data Adventure-hen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Golf Shiyouyo Kouryaku Pack | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 [Grand Theft Auto 2](https://segaretro.org/Grand_Theft_Auto_2) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=16x8IRLC3lA) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
-[Grandia II](https://segaretro.org/Grandia_II) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
+[Grandia II](https://segaretro.org/Grandia_II) | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts
 Grauen no Torikago Kapitel 1: Keiyaku | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Grauen no Torikago Kapitel 2: Torikago | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Grauen no Torikago Kapitel 3: Kansei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -270,7 +270,7 @@ Gunbird 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable |
 Gundam Battle Online | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Gundam Side Story 0079: Rise from the Ashes | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Gundam Side Story 0079: Rise from the Ashes Premium Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-GunLord | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Blank screen
+GunLord | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken
 Gunspike Tentou Taikenban | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Guru Guru Onsen 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Guru Guru Onsen 3 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -296,7 +296,7 @@ Hello Kitty no Waku Waku Cookies |![#f03c15](https://placehold.it/15/f03c15/0000
 Hidden & Dangerous |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Himitsu: Yui ga Ita Natsu | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Hitachi SH-4 Demo Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-House of the Dead 2 |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable. | ![capture du 2017-06-24 11-09-50](https://user-images.githubusercontent.com/14124836/27507359-ba01e7fc-58cd-11e7-85c8-be9935086db6.png)
+House of the Dead 2 |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | ![capture du 2017-06-24 11-09-50](https://user-images.githubusercontent.com/14124836/27507359-ba01e7fc-58cd-11e7-85c8-be9935086db6.png)
 Hoyle Casino |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Hundred Swords |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Hydro Thunder | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=EtYqntXuIvU) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
@@ -528,7 +528,7 @@ Pia Carrot e Youkoso!! 3 | ![#000000](https://placehold.it/15/000000/000000?text
 Pier Solar and the Great Architects | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pizzicato Polka: Ensa Genya | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Planet Ring | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Plasma Sword: Nightmare of Bilstein | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, unstable (can crash on loading new stages) | [video](https://www.youtube.com/watch?v=IXtewz_A2zw) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/5e35a2649fc626378e3336f542fe7152925cdf15)
+Plasma Sword: Nightmare of Bilstein |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| [video](https://www.youtube.com/watch?v=IXtewz_A2zw) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/5e35a2649fc626378e3336f542fe7152925cdf15)
 Plus Plum | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Pocke-Kano: Yumi-Shizuka-Fumio | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 POD 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -589,10 +589,10 @@ Renai Chu! Happy Perfect | ![#000000](https://placehold.it/15/000000/000000?text
 Rent A Hero No.1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Resident Evil 2 |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Resident Evil 3: Nemesis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=1ltzr3fZ_bI) | 11/19/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
-Resident Evil Code: Veronica | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Bad sound, game runs too fast | [Video.](https://www.youtube.com/watch?v=vBkDRd_SCI4)
+Resident Evil Code: Veronica | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |
 Revive...: Sosei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Rez | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-The Ring: Terror's Realm | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Texture corruption after opening some rooms (random) | | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+The Ring: Terror's Realm | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Rippin' Riders | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Roadsters |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Roommania 203 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -646,7 +646,7 @@ Seventh Cross Evolution | ![#000000](https://placehold.it/15/000000/000000?text=
 Seventh Cross F.I.D. | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Shadow Man | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RjZvTa1yajo) | 10/26/2017-[Build](https://github.com/inolen/redream/commit/1ce904f5a9104b1fedf67c8ee46410925d130457)
 Shanghai Dynasty | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Shenmue |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Crashes during intro. Related issue: [#118](https://github.com/inolen/redream/issues/118) | | 11/07/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Shenmue |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts. Related issue: [#118](https://github.com/inolen/redream/issues/118) | | 11/07/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Shenmue II | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Shikigami no Shiro II | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Shin Honkaku Hanafuda |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
@@ -657,7 +657,7 @@ Shinseiki Evangelion: Typing E-Keikaku | ![#f03c15](https://placehold.it/15/f03c
 Shinseiki Evangelion: Typing Hokan Keikaku | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Shirotsumesouwa: Episode of the Clovers | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Shutokou Battle 2 Taikenban | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Silent Scope | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In-game, screen flickering |
+Silent Scope | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |
 Silver | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Simple 2000 Series DC Vol.01: Bitter Sweet Fools: The Renai Adventure | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Simple 2000 Series DC Vol.02: Natsuiro Celebration: The Renai Simulation | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -672,7 +672,7 @@ Soccer Tsuku Tokudaigou 2: J.League Pro Soccer Club o Tsukurou! | ![#000000](htt
 Soccer Tsuku Tokudaigou: J.League Pro Soccer Club o Tsukurou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Soldier of Fortune | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sonic Adventure | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Sonic Adventure 2 (NTSC) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable.Sonic Shuffle
+Sonic Adventure 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 Sorcerian: Shichisei Mahou no Shito |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#220](https://github.com/inolen/redream/issues/220)|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Soukou no Kihei: Space Griffon |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Soul Fighter |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/a8a130ebfa89468320472f50162376fdb034fbe0)
@@ -690,16 +690,16 @@ Spirit of Speed 1937 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) 
 Sports Jam | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Star Wars Demolition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Star Wars: Episode I Jedi Power Battles | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
-Star Wars: Episode I Racer | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, playable but very bad sound.
+Star Wars: Episode I Racer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 StarLancer | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Street Fighter Alpha 3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable |[video](https://www.youtube.com/watch?v=GYKGt6v2JCY) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Street Fighter III: 3rd Strike | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable  | [video](https://www.youtube.com/watch?v=YcxZYcs0iNU)
-Street Fighter III: Double Impact | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Street Fighter III: Double Impact | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts||
 Stunt GP | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RpbQE9IrrJI) | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Stupid Invaders |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#238](https://github.com/inolen/redream/issues/238) | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/0e2a9b563d24dbf054ab4ded2a6994d28c6baac0)
 Sturmwind | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=y9g0ZOz3ZIQ) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Suigetsu: Mayoigokoro | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Suika |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Randomly reset back to the system menu | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
+Suika | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Sunrise Eiyuutan |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Super Magnetic Neo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=GSkDvJOpN_s)
 Super Producers: Mezase Show Biz Kai | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -707,11 +707,11 @@ Super Puzzle Fighter II Turbo |![#3fef2f](https://placehold.it/15/3fef2f/000000?
 Super Robot Taisen Alpha For Dreamcast | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Super Runabout|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/23/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Super Runabout: San Francisco Edition| ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
-Super Street Fighter II X for Matching Service |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. After the main menu it's very slow| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Super Street Fighter II X for Matching Service |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Surf Rocket Racers | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Suzuki Alstare Extreme Racing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=BBvjbAthb7c) | 10/23/2017-[Build](https://github.com/inolen/redream/commit/1aa0dbf980620dddea95f5791030a10c60e3fd34)
 Sweet Season | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sword of the Berserk: Guts' Rage | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches and some characters move weirdly.
+Sword of the Berserk: Guts' Rage | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts
 Sydney 2000 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 
 ### T
@@ -829,7 +829,7 @@ Yoshia no Oka de Nekoronde...|![#f03c15](https://placehold.it/15/f03c15/000000?t
 Yu Suzuki Game Works Vol. 1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Yukawa Motosenmu no Otakara Sagashi| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Yuki Gatari |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/4ad4fafb5497e6db4581cbeecc677fc1503b706c)
-Yume Baken '99 Internet |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)More or less playable. Graphics flickering in-game || 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
+Yume Baken '99 Internet |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts|| 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Yume no Tsubasa: Fate of Heart | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Yuukyuu Gensoukyoku 3: Perpetual Blue | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 
