@@ -1,8 +1,9 @@
-![#1589F0](https://placehold.it/15/1589F0/000000?text=+) = Fully tested.  
-![#c5f015](https://placehold.it/15/c5f015/000000?text=+) = Playable so far, bugs still possible (please report).  
-![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) = More or less playable.  
-![#f03c15](https://placehold.it/15/f03c15/000000?text=+) = Not playable.  
-![#f03c15](https://placehold.it/15/000000/000000?text=+) = Broken.
+![#1589F0](https://placehold.it/15/1589F0/000000?text=+) = Perfect (no issues at all)  
+![#c5f015](https://placehold.it/15/3fef2f/000000?text=+) = Playable (runs well, minor glitches, able to be completed)   
+![#DCAF1C](https://placehold.it/15/ebf442/000000?text=+) = Starts (gets in game, but with major glitches)   
+![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) = Menus (gets to main menu, but fails to get in game)  
+![#f03c15](https://placehold.it/15/ff0000/000000?text=+) = Broken (fails to get to main menu)  
+![#f03c15](https://placehold.it/15/000000/000000?text=+) = Unknown (yet to be tested)
 
 ## Games lists
 * [redump](http://redump.org/discs/system/dc/)
