@@ -766,7 +766,7 @@ UEFA Striker |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable 
 Ultimate Fighting Championship | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus [#242](https://github.com/inolen/redream/issues/242)
 Under Defeat | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=tWOV-XV57kA)
 UnderCover AD2025 Kei | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Unreal Tournament | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Unreal Tournament | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Urban Chaos | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Utau: Tumbling Dice | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 
