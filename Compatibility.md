@@ -30,7 +30,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 [Advanced Daisenryaku 2001](https://segaretro.org/Advanced_Daisenryaku_2001) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=57To5sZxUNs) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 [Advanced Daisenryaku: Sturm über Europa - Der deutsche Blitzkrieg](https://segaretro.org/Advanced_Daisenryaku:_Sturm_%C3%BCber_Europa_-_Der_deutsche_Blitzkrieg)|![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/23/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-[Aero Dancing F: Todoroki Tsubasa no Hatsu Hikou](https://segaretro.org/Aero_Dancing_F:_Todoroki_Tsubasa_no_Hatsu_Hikou) | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+[Aero Dancing F: Todoroki Tsubasa no Hatsu Hikou](https://segaretro.org/Aero_Dancing_F:_Todoroki_Tsubasa_no_Hatsu_Hikou) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 [Aero Dancing i](https://segaretro.org/Aero_Dancing_i) | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 [Aero Dancing i Jikai Saku Made Matemasen](https://segaretro.org/Aero_Dancing_i_Jikai_Saku_Made_Matemasen) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Starts, in game | ![Aero Dancing](https://user-images.githubusercontent.com/14124836/28361069-c8f746fe-6c77-11e7-8840-a596ae1f5390.png)
 Aero Dancing Todoroki Taichou no Himitsu Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -578,7 +578,7 @@ Rainbow Cotton | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playab
 Rayman 2 (PAL) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable, crashes at the very beginning of the game : Unsupported tcw pixel format 4
 Razor Freestyle Scooter | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Re-Volt (PAL) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable. |[video](https://www.youtube.com/watch?v=9tfEgRPUsj0)
-Ready 2 Rumble Boxing | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Ready 2 Rumble Boxing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Ready 2 Rumble Boxing Round 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Real Sound: Kaze no Regret | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Record of Lodoss War | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=YaTlm49i04s) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/3ebfbe47cc8f59befc199312f77d75ae526e1985)
