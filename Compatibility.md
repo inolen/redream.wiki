@@ -540,7 +540,7 @@ Power Jet Racing 2001 | ![#000000](https://placehold.it/15/000000/000000?text=+)
 Power Stone (PAL) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Power Stone 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=ppihTTIhKv0)
 Power Stone Tentou Taikenban | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Prince of Persia: Arabian Nights | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Prince of Persia: Arabian Nights | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Princess Holiday: Korogaru Ringotei Senyaichiya
 Princess Maker Collection | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Prism Heart | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
