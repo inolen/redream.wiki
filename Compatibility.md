@@ -92,7 +92,7 @@ Cafe Little Wish |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playa
 Canary: Kono Omoi o Uta ni Nosete|![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Candy Stripe: Minarai Tenshi|![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Cannon Spike (NTSC) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable. | [Video](https://www.youtube.com/watch?v=5zVdEiWsEWs)
-Canvas: Sepia Iro no Motif | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Canvas: Sepia Iro no Motif | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Capcom vs. SNK 2 Millionaire Fighting 2001 | ![000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Capcom vs. SNK Millennium Fight 2000 Pro | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Capcom vs. SNK: Millennium Fight 2000 (PAL)| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Sd56h_6xqks)
@@ -120,7 +120,7 @@ Conflict Zone | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes
 Cool Cool Toon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nraehACEihk) |11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Cool Herders | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Cosmic Smash | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
-CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger
 Crazy Taxi 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=oI730FQt8hk)
 Culdcept Second | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
