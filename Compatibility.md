@@ -54,7 +54,7 @@ Armada | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (
 Army Men - Sarge's Heroes |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Unsupported bg_isp.texture.
 Atari Anniversary Edition |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705) 
 Atsumare! Guru Guru Onsen |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
-Atsumare! Guru Guru Onsen BB | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Atsumare! Guru Guru Onsen BB | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 
 ### B
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
