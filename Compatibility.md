@@ -74,7 +74,7 @@ Blue-Sky-Blue: Sora o Mau Tsubasa | ![#000000](https://placehold.it/15/000000/00
 Boko Yume no Tatsujin | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Boku Doraemon | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Boku no Tennis Jinsei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Boku to, Bokura no Natsu | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Boku to, Bokura no Natsu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Bomber hehhe! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/ff7f103ffbc1b41fb074c2ba7e9bbdaf1de260f3)
 Bomberman Online | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Border Down | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=rGXQECaGtIY)
@@ -97,7 +97,7 @@ Capcom vs. SNK 2 Millionaire Fighting 2001 | ![000000](https://placehold.it/15/0
 Capcom vs. SNK Millennium Fight 2000 Pro | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Capcom vs. SNK: Millennium Fight 2000 (PAL)| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Sd56h_6xqks)
 Card of Destiny: Hikari to Yami no Tougousha | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Cardcaptor Sakura: Tomoyo no Video Daisakusen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Cardcaptor Sakura: Tomoyo no Video Daisakusen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Carrier | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#261](https://github.com/inolen/redream/issues/261)| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Castle Fantasia Seima Taisen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Cave Story | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -138,7 +138,7 @@ Dance Dance Revolution Club Version Dreamcast Edition | ![#000000](https://place
 Dancing Blade Katte ni Momotenshi II: Tears of Eden Kanzenban | ![#f03c15](https://placehold.it/15/000000/000000?text=+) Unknown
 Dancing Blade: Katte ni Momotenshi! Kanzenban | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Dave Mirra Freestyle BMX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/ff7f103ffbc1b41fb074c2ba7e9bbdaf1de260f3)
-Daytona USA 2001 (PAL) (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes (bug : [#101](https://github.com/inolen/redream/issues/101)) |  ![Daytona USA 2001](https://user-images.githubusercontent.com/733707/27398817-f1206886-5688-11e7-9a24-0be0a49a7ebb.png)
+Daytona USA 2001 |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Dead or Alive 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=SJf0-4VTQE0) | 10/16/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
 Death Crimson 2: Meranito no Saidan | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Death Crimson OX | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
