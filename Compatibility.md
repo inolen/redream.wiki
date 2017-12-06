@@ -316,7 +316,7 @@ Inoue Ryouko: Last Scene | ![#000000](https://placehold.it/15/000000/000000?text
 Inoue Ryouko: Roommate | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Interlude | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Irides: Master of Blocks | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Iris | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Iris | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Iron Aces | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Izumo | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 
@@ -518,7 +518,7 @@ Pachinko no Dendou CR Nanashi | ![#000000](https://placehold.it/15/000000/000000
 Pandora no Yume | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=irKz5kv5tis) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Panzer Front | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=qn2dNrn0ey4) | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a) 
 Patisserie na Nyanko: Hatsukoi wa Ichigo Aji | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Pen Pen TriIceLon | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pen Pen TriIceLon | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Pen Pen TriIceLon Tentou Taikenban | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Phantasy Star Online |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Phantasy Star Online Ver. 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
