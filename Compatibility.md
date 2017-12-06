@@ -777,7 +777,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 V-Rally 2: Expert Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7anhRQB41Xo)
 Vampire Chronicle for Matching Service | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Vanishing Point | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable, heavy visual corruption on some parts | | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Vanishing Point | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Vermilion Desert | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Vigilante 8: Second Offense | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=n2hX5Lo4cs4)
 Virtua Athlete 2K | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
