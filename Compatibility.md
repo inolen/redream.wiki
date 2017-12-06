@@ -31,16 +31,16 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 [Advanced Daisenryaku 2001](https://segaretro.org/Advanced_Daisenryaku_2001) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=57To5sZxUNs) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 [Advanced Daisenryaku: Sturm über Europa - Der deutsche Blitzkrieg](https://segaretro.org/Advanced_Daisenryaku:_Sturm_%C3%BCber_Europa_-_Der_deutsche_Blitzkrieg)|![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/23/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 [Aero Dancing F: Todoroki Tsubasa no Hatsu Hikou](https://segaretro.org/Aero_Dancing_F:_Todoroki_Tsubasa_no_Hatsu_Hikou) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
-[Aero Dancing i](https://segaretro.org/Aero_Dancing_i) | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-[Aero Dancing i Jikai Saku Made Matemasen](https://segaretro.org/Aero_Dancing_i_Jikai_Saku_Made_Matemasen) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Starts, in game | ![Aero Dancing](https://user-images.githubusercontent.com/14124836/28361069-c8f746fe-6c77-11e7-8840-a596ae1f5390.png)
-Aero Dancing Todoroki Taichou no Himitsu Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+[Aero Dancing i](https://segaretro.org/Aero_Dancing_i) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
+[Aero Dancing i Jikai Saku Made Matemasen](https://segaretro.org/Aero_Dancing_i_Jikai_Saku_Made_Matemasen) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
+Aero Dancing Todoroki Taichou no Himitsu Disc | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 AeroWings 1 (PAL) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable. Glitches in menu. | 
 AeroWings 2 (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Playable, menus are now ok. [#53](https://github.com/inolen/redream/issues/53)  | ![capture du 2017-06-25 08-31-58](https://user-images.githubusercontent.com/14124836/27514113-dde66a9a-5980-11e7-9726-78a98e3d8863.png)
 After...: Wasureenu Kizuna | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#154](https://github.com/inolen/redream/issues/154) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Aikagi: Hidamari to Kanojo no Heyagi | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Air | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Airforce Delta |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
-Akihabara Dennou-gumi Pata Pies! | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts.
+Akihabara Dennou-gumi Pata Pies! | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken. Related issue: [#263](https://github.com/inolen/redream/issues/263)| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Alabama Meets Will Vi | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Alice's Mom's Rescue | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, but unplayable due to a lot of glitches | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
@@ -194,7 +194,7 @@ Eldorado Gate Vol. 7 | ![#000000](https://placehold.it/15/000000/000000?text=+) 
 Elemental Gimmick Gear |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Elysion: Eien no Sanctuary |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Erde: Nezu no Kinoshitade |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
-Es | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Es | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 ESPN International Track & Field|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 ESPN NBA 2Night | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 European Super League | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
@@ -230,7 +230,7 @@ Floigan Bros. Episode 1 | ![#000000](https://placehold.it/15/000000/000000?text=
 For Symphony: With All One's Heart |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fragrance Tale |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Frame Gride | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=vtnc_VCXZzE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
-Frogger 2: Swampy's Revenge | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Frogger 2: Swampy's Revenge | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Fur Fighters | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 
