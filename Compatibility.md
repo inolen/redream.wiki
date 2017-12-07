@@ -736,7 +736,7 @@ Time Stalkers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playabl
 Tokusatsu Bouken Katsugeki Super Hero Retsuden | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Tokyo Bus Guide | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Tokyo Xtreme Racer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=uEacSejOagg) | 10/24/2017-[Build](https://github.com/inolen/redream/commit/e06ce8fa7177a007d45c5c203d73f14e7451cc83)
-Tokyo Xtreme Racer 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
+Tokyo Xtreme Racer 2 | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Tom Clancy's Rainbow Six | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Tom Clancy's Rainbow Six Rogue Spear | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Tomb Raider: Chronicles |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
