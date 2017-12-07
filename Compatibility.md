@@ -280,7 +280,7 @@ Guru Guru Onsen 3 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unk
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Hanagumi Taisen Columns 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Hanagumi Taisen Columns 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Happy Breeding |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Happy Lesson |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Happy Lesson: First Lesson | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
