@@ -498,7 +498,7 @@ Nomura Home Trade | ![#000000](https://placehold.it/15/000000/000000?text=+) Unk
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-O.to.i.Re: Dreamcast Sequencer | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+O.to.i.Re: Dreamcast Sequencer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Ogami Ichiro Funtouki: Sakura Taisen Kayou Show "Benitokage" Yori | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Omikron: The Nomad Soul | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Omoide ni Kawaru Kimi: Memories Off | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -768,7 +768,7 @@ Under Defeat | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 UnderCover AD2025 Kei | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Unreal Tournament | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Urban Chaos | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Utau: Tumbling Dice | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Utau: Tumbling Dice | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 
 ### V
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
