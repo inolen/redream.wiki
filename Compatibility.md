@@ -592,7 +592,7 @@ Resident Evil 3: Nemesis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text
 Resident Evil Code: Veronica | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |
 Revive...: Sosei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Rez | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-The Ring: Terror's Realm | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+The Ring: Terror's Realm | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Rippin' Riders | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Roadsters |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Roommania 203 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
