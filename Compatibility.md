@@ -336,7 +336,7 @@ Jinsei Game for Dreamcast | ![#000000](https://placehold.it/15/000000/000000?tex
 Jissen Pachi-Slot Hisshouhou! @VPACHI: Kongdom | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 JoJo's Bizarre Adventure | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=-u47plu6kA0)
 JRA PAT for Dreamcast | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-July | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+July | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 
 ### K
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
