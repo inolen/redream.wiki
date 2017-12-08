@@ -132,7 +132,7 @@ Cyber Troopers Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.4 | ![#3fef2f](https
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 D+Vine (Luv) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
-D-2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+D2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Dance Dance Revolution 2nd Mix Dreamcast Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Dance Dance Revolution Club Version Dreamcast Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Dancing Blade Katte ni Momotenshi II: Tears of Eden Kanzenban | ![#f03c15](https://placehold.it/15/000000/000000?text=+) Unknown
