@@ -166,7 +166,7 @@ Doricatch Series: Estima | ![#000000](https://placehold.it/15/000000/000000?text
 Doricatch Series: FunCargo | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Doricatch Series: Gaia | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Doricatch Series: Land Cruiser 100/Cygnus | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
-Dousoukai 2 Again & Refrain | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Dousoukai 2 Again & Refrain | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Draconus Cult of the Wyrm | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=dIOy8eEeqOE) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
 Dragon Riders: Chronicles of Pern | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 DreamParaPara | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
