@@ -108,7 +108,7 @@ Charge 'N Blast | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playa
 Cherry Blossom | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Chicken Run | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Starts, in game
 Chocolat: Maid Cafe "Curio" | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Chou Hatsumei Boy Kani Pan: Bousou Roboto no Nazo!? | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Chou Hatsumei Boy Kani Pan: Bousou Roboto no Nazo!? | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Christmas Seaman: Omoi o Tsutaeru Mou Hitotsu no Houhou | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 ChuChu Rocket! (NTSC) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Cleopatra Fortune |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=MYOlvICXTGw) | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
@@ -251,7 +251,7 @@ Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan | ![#000000](https://placehol
 [Giga Wing](https://segaretro.org/Giga_Wing) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=dGMLZa4eNkg)
 Giga Wing 2|![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Godzilla Generations | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
-Godzilla Generations Maximum Impact | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Godzilla Generations Maximum Impact | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Golem no Maigo | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Golf Shiyouyo 2: Aratanaru Chousen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Golf Shiyouyo Course Data Adventure-hen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -314,7 +314,7 @@ Incoming | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [
 Industrial Spy: Operation Espionage | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Inoue Ryouko: Last Scene | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Inoue Ryouko: Roommate | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Interlude | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Interlude | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Irides: Master of Blocks | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Iris | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Iron Aces | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -345,7 +345,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Kaen Seibo: The Virgin on Megiddo |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/21/2017-[Build](https://github.com/inolen/redream/commit/4ad4fafb5497e6db4581cbeecc677fc1503b706c)
 Kaitou Apricot | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Kanon | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Kanon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Kao the Kangaroo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=To7TABut45g) | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Karous | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=0TiFWj2F-fE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Kaze no Uta | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -609,7 +609,7 @@ Rush Rush Rally Racing | ![#000000](https://placehold.it/15/000000/000000?text=+
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 Sakura Momoko Gekijou: Coji Coji |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#255](https://github.com/inolen/redream/issues/255)| | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
-Sakura Taisen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sakura Taisen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Sakura Taisen 2: Kimi, Shinitamou Koto Nakare | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sakura Taisen 3: Paris wa Moeteiru ka | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sakura Taisen 4: Koi Seyo, Otome | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
