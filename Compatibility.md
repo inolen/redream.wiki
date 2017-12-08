@@ -252,7 +252,7 @@ Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan | ![#000000](https://placehol
 Giga Wing 2|![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Godzilla Generations | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Godzilla Generations Maximum Impact | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Golem no Maigo | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Golem no Maigo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Golf Shiyouyo 2: Aratanaru Chousen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Golf Shiyouyo Course Data Adventure-hen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Golf Shiyouyo Kouryaku Pack | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -267,7 +267,7 @@ Grauen no Torikago Kapitel 6: Senritsu | ![#000000](https://placehold.it/15/0000
 The Grinch | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Guilty Gear X| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Gunbird 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=ua32TH62ic8)
-Gundam Battle Online | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Gundam Battle Online | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Gundam Side Story 0079: Rise from the Ashes | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Gundam Side Story 0079: Rise from the Ashes Premium Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 GunLord | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken
@@ -294,7 +294,7 @@ Hello Kitty no Lovely Fruit Park |![#f03c15](https://placehold.it/15/f03c15/0000
 Hello Kitty no Magical Block| ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Hello Kitty no Waku Waku Cookies |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Hidden & Dangerous |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Himitsu: Yui ga Ita Natsu | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Himitsu: Yui ga Ita Natsu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Hitachi SH-4 Demo Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 House of the Dead 2 |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | ![capture du 2017-06-24 11-09-50](https://user-images.githubusercontent.com/14124836/27507359-ba01e7fc-58cd-11e7-85c8-be9935086db6.png)
 Hoyle Casino |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -317,7 +317,7 @@ Inoue Ryouko: Roommate | ![#000000](https://placehold.it/15/000000/000000?text=+
 Interlude | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Irides: Master of Blocks | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Iris | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Iron Aces | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Iron Aces | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Izumo | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 
 ### J
