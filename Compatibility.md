@@ -44,7 +44,7 @@ Akihabara Dennou-gumi Pata Pies! | ![#ff0000](https://placehold.it/15/ff0000/000
 Alabama Meets Will Vi | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Alice's Mom's Rescue | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) In game, but unplayable due to a lot of glitches | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
-Alone in the Dark - The New Nightmare (PAL) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Game starts. Images flickering short after the beginning. Unplayable.
+Alone in the Dark - The New Nightmare |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Angel Present | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=i-_YHKvkpb4) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Angel Wish: Kimi no Egao ni Chu! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Animastar | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
