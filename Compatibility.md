@@ -745,7 +745,7 @@ Tony Hawk's Pro Skater | ![#000000](https://placehold.it/15/000000/000000?text=+
 Tony Hawk's Pro Skater 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Toy Commander | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Toy Racer | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Treasure Strike | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Treasure Strike | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Trickstyle | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable  | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Tricolore Crise |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Trigger Heart Exelica | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=SxSdNOa_w9g)
