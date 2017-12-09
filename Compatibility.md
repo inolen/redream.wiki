@@ -142,7 +142,7 @@ Daytona USA 2001 |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Start
 Dead or Alive 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=SJf0-4VTQE0) | 10/16/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
 Death Crimson 2: Meranito no Saidan | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Death Crimson OX | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Deep Fighter | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
+Deep Fighter | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Dejiko no Maibura | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Demolition Racer: No Exit | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, but some slowdowns and lots of glitches. | [Video.](https://www.youtube.com/watch?v=IkO0CBGBBT8)
 Dengen Tenshi Taisen Mahjong Shangri-La | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -172,7 +172,7 @@ Dragon Riders: Chronicles of Pern | ![#000000](https://placehold.it/15/000000/00
 DreamParaPara | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Dreamstudio | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Ducati World Racing Challenge |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-DUX | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue [#191](https://github.com/inolen/redream/issues/191)
+DUX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Dynamite Cop | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable, small graphical glitches, crashes when paused. | [Video.](https://www.youtube.com/watch?v=XfZpRIgJ6JA)
 
 ### E
@@ -308,7 +308,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Illbleed | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=TVlf7hDYCBw) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
 Ikaruga | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=N_EU8zd4wXo) | 11/19/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
-Idol Janshi wo Tsukucchaou | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Idol Janshi wo Tsukucchaou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Imakoso!! Dreamcast with SPECIAL GD!! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Incoming | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=6X-PgbwHaG8) | 11/18/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Industrial Spy: Operation Espionage | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -318,7 +318,7 @@ Interlude | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 Irides: Master of Blocks | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Iris | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Iron Aces | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Izumo | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Izumo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 
 ### J
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -626,7 +626,7 @@ Seaman: Kindan no Pet: 2001 Nen Taiouban | ![#000000](https://placehold.it/15/00
 Sega Bass Fishing | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sega Bass Fishing 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sega Extreme Sports | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sega GT (PAL) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Some glitches in menu. In game.
+Sega GT | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Sega Kara | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sega Marine Fishing | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sega Rally 2 |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -645,10 +645,10 @@ Sentimental Graffiti: Yakusoku | ![#000000](https://placehold.it/15/000000/00000
 Seventh Cross Evolution | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Seventh Cross F.I.D. | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Shadow Man | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RjZvTa1yajo) | 10/26/2017-[Build](https://github.com/inolen/redream/commit/1ce904f5a9104b1fedf67c8ee46410925d130457)
-Shanghai Dynasty | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Shanghai Dynasty | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Shenmue |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts. Related issue: [#118](https://github.com/inolen/redream/issues/118) | | 11/07/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Shenmue II | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Shikigami no Shiro II | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Shikigami no Shiro II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Shin Honkaku Hanafuda |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Shin Nihon Pro Wrestling Toukon Retsuden 4 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The Shinri Game | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -679,7 +679,7 @@ Soul Fighter |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable 
 Soul Calibur (PAL) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=bYjFcGkgAZw) | 10/13/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
 South Park Rally | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 South Park: Chef's Luv Shack | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Space Channel 5 (PAL) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game.
+Space Channel 5 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Space Channel 5: Part 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Spawn: In the Demon's Hand | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Spec Ops II: Omega Squad | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -720,7 +720,7 @@ Sydney 2000 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 Taisen Net Gimmick: Capcom & Psikyo All Stars | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Tako no Marine | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Tako no Marine | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Tamakyuu |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Tanaka Torahiko no Uru Toraryuu Shogi: Ibisha Anaguma-hen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Tanglewood | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -776,7 +776,7 @@ Utau: Tumbling Dice | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) P
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 V-Rally 2: Expert Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7anhRQB41Xo)
-Vampire Chronicle for Matching Service | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Vampire Chronicle for Matching Service | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Vanishing Point | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Vermilion Desert | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Vigilante 8: Second Offense | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=n2hX5Lo4cs4)
