@@ -96,7 +96,7 @@ Canvas: Sepia Iro no Motif | ![#3fef2f](https://placehold.it/15/3fef2f/000000?te
 Capcom vs. SNK 2 Millionaire Fighting 2001 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Capcom vs. SNK Millennium Fight 2000 Pro | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Capcom vs. SNK: Millennium Fight 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Sd56h_6xqks)
-Card of Destiny: Hikari to Yami no Tougousha | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Card of Destiny: Hikari to Yami no Tougousha | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Cardcaptor Sakura: Tomoyo no Video Daisakusen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Carrier | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#261](https://github.com/inolen/redream/issues/261)| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Castle Fantasia Seima Taisen | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -123,7 +123,7 @@ Cosmic Smash | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger
 Crazy Taxi 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=oI730FQt8hk)
-Culdcept Second | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Culdcept Second | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Cyber Troopers Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.4 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Xnmf90-NcAA) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
 
 ### D
