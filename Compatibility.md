@@ -431,7 +431,7 @@ Monaco Grand Prix | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Sta
 Morita no Saikyou Reversi | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Morita no Saikyou Shogi | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Mortal Kombat Gold | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=DLexvNHmg2Y) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
-Motto Pro Yakyuu Team o Tsukurou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Motto Pro Yakyuu Team o Tsukurou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/10/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Mr. Driller |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Ms. Pac-Man Maze Madness |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 MTV Sports: Skateboarding Featuring Andy McDonald | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -448,14 +448,14 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Nakoruru: Anohito Kara no Okurimono | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Namco Museum | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Nanatsu no Hikan: Senritsu no Bishou| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Related issue: [#220](https://github.com/inolen/redream/issues/220)| | 11/25/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
-Napple Tale: Arsia in Daydream (Japan) | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game.
+Napple Tale: Arsia in Daydream (Japan) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/10/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 NBA 2K | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 NBA 2K1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 NBA 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 NBA Hoopz | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 NBA Showtime: NBA on NBC | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 NCAA College Football 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Neo Golden Logres | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Neo Golden Logres | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/10/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 NEO XYX |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Neppachi II @VPACHI: CR Harenchi Gauken | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Neppachi III @VPACHI: CR Dokonjou Gaeru 2 - CR Dokonjou Gaeru H | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
