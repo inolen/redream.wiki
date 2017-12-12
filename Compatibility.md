@@ -70,7 +70,7 @@ Bikkuriman 2000 Viva! Festival! | ![#3fef2f](https://placehold.it/15/3fef2f/0000
 Biohazard Code: Veronica Kanzenban | ![#000000](https://placehold.it/15/f03c15/000000?text=+) Starts, but controller problem. Unplayable.
 Black/Matrix Advanced | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Blue Stinger (PAL) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=81cxMyIg8nM)
-Blue-Sky-Blue: Sora o Mau Tsubasa | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Blue-Sky-Blue: Sora o Mau Tsubasa | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Boko Yume no Tatsujin | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Boku Doraemon | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Boku no Tennis Jinsei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -114,7 +114,7 @@ ChuChu Rocket! (NTSC) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) 
 Cleopatra Fortune |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=MYOlvICXTGw) | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Close to: Inori no Oka |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/ff7f103ffbc1b41fb074c2ba7e9bbdaf1de260f3)
 Coaster Works | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
-Comic Party | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Comic Party | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Confidential Mission | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Conflict Zone | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes
 Cool Cool Toon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nraehACEihk) |11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
@@ -145,10 +145,10 @@ Death Crimson OX | ![#000000](https://placehold.it/15/000000/000000?text=+) Unkn
 Deep Fighter | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Dejiko no Maibura | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Demolition Racer: No Exit | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, but some slowdowns and lots of glitches. | [Video.](https://www.youtube.com/watch?v=IkO0CBGBBT8)
-Dengen Tenshi Taisen Mahjong Shangri-La | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Dengen Tenshi Taisen Mahjong Shangri-La | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Denpa Shonenteki Kenshoseikatsu Soft Nasubi no Heya | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Densha de Go! 2: Kousoku-hen 3000 Bandai |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Derby Tsuku 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Derby Tsuku 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Derby Tsuku: Derby Ba wo Tsukurou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 DeSpiria | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Di Gi Charat Fantasy | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -687,7 +687,7 @@ Speed Devils | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| 
 Speed Devils Online Racing | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Spider-Man | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Appears to be in a playable state, but randomly crashes ; bug [#105](https://github.com/inolen/redream/issues/105)
 Spirit of Speed 1937 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Sports Jam | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sports Jam | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Star Wars Demolition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Star Wars: Episode I Jedi Power Battles | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Star Wars: Episode I Racer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
@@ -708,7 +708,7 @@ Super Robot Taisen Alpha For Dreamcast | ![#f03c15](https://placehold.it/15/f03c
 Super Runabout|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/23/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Super Runabout: San Francisco Edition| ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Super Street Fighter II X for Matching Service |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Surf Rocket Racers | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Surf Rocket Racers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Suzuki Alstare Extreme Racing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=BBvjbAthb7c) | 10/23/2017-[Build](https://github.com/inolen/redream/commit/1aa0dbf980620dddea95f5791030a10c60e3fd34)
 Sweet Season | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sword of the Berserk: Guts' Rage | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts
@@ -811,8 +811,8 @@ World Series Baseball 2K1 | ![#000000](https://placehold.it/15/000000/000000?tex
 World Series Baseball 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Worms Armageddon |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Worms World Party |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-WWF Attitude | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-WWF Royal Rumble | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+WWF Attitude | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
+WWF Royal Rumble | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 
 ### X
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -830,8 +830,8 @@ Yu Suzuki Game Works Vol. 1 | ![#000000](https://placehold.it/15/000000/000000?t
 Yukawa Motosenmu no Otakara Sagashi| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Yuki Gatari |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/4ad4fafb5497e6db4581cbeecc677fc1503b706c)
 Yume Baken '99 Internet |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts|| 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-Yume no Tsubasa: Fate of Heart | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Yuukyuu Gensoukyoku 3: Perpetual Blue | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Yume no Tsubasa: Fate of Heart | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
+Yuukyuu Gensoukyoku 3: Perpetual Blue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 
 ### Z
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
