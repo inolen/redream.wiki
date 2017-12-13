@@ -47,8 +47,8 @@ Alien Front Online (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text
 Alone in the Dark - The New Nightmare |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Angel Present | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=i-_YHKvkpb4) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Angel Wish: Kimi no Egao ni Chu! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Animastar | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Ao no 6-go Saigetsufutai Hito: Time and Tide | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Animastar | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
+Ao no 6-go Saigetsufutai Hito: Time and Tide | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Aqua GT (PAL) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable, some glitches in menus. | [Video.](https://www.youtube.com/watch?v=doqKX1BZQGs)
 Armada | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705) 
 Army Men - Sarge's Heroes |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Unsupported bg_isp.texture.
@@ -65,7 +65,7 @@ Baldr Force EXE | ![#000000](https://placehold.it/15/000000/000000?text=+) Unkno
 Bang! Gunship Elite |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Bangai-O (PAL) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=WQazNQUKTPA) | 10/13/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
 Bass Rush Dream: EcoGear PowerWorm Championship | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Battle Beaster | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Battle Beaster | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Bikkuriman 2000 Viva! Festival! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Biohazard Code: Veronica Kanzenban | ![#000000](https://placehold.it/15/f03c15/000000?text=+) Starts, but controller problem. Unplayable.
 Black/Matrix Advanced | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -802,9 +802,9 @@ What's Shenmue | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknow
 Who Wants to Be a Millionaire? | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Who Wants to Beat Up a Millionaire | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Wild Metal | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Wind and Water: Puzzle Battles | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Wind and Water: Puzzle Battles | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Wind: A Breath of Heart | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Winning Post 4 Program 2000 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Winning Post 4 Program 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 World Neverland 2 Plus: Pluto Kyouwakoku Monogatari | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 World Neverland Plus: Orurudo Oukoku Monogatari | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 World Series Baseball 2K1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
