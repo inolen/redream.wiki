@@ -73,7 +73,7 @@ Blue Stinger (PAL) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Pla
 Blue-Sky-Blue: Sora o Mau Tsubasa | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Boko Yume no Tatsujin | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Boku Doraemon | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Boku no Tennis Jinsei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Boku no Tennis Jinsei | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Boku to, Bokura no Natsu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Bomber hehhe! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/ff7f103ffbc1b41fb074c2ba7e9bbdaf1de260f3)
 Bomberman Online | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
@@ -586,11 +586,11 @@ Red Dog: Superior Firepower | ![#000000](https://placehold.it/15/000000/000000?t
 Redux: Dark Matters | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Reel Fishing: Wild | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Renai Chu! Happy Perfect | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Rent A Hero No.1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Rent A Hero No.1 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Resident Evil 2 |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Resident Evil 3: Nemesis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=1ltzr3fZ_bI) | 11/19/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Resident Evil Code: Veronica | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |
-Revive...: Sosei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Revive...: Sosei | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Rez | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The Ring: Terror's Realm | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Rippin' Riders | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -722,14 +722,14 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Taisen Net Gimmick: Capcom & Psikyo All Stars | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Tako no Marine | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Tamakyuu |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
-Tanaka Torahiko no Uru Toraryuu Shogi: Ibisha Anaguma-hen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Tanaka Torahiko no Uru Toraryuu Shogi: Ibisha Anaguma-hen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Tanglewood | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Tantei Shinshi Dash! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Tantei Shinshi Dash! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Taxi 2: Le Jeu | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Tech Romancer | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Tee Off |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Tenohira wo, Taiyou Ni | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Tentama: 1st Sunny Side | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Tentama: 1st Sunny Side | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Test Drive 6 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=0WpMenzfcA8) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Tetris 4D | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Time Stalkers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=eSKW_dqq_UE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
@@ -738,12 +738,12 @@ Tokyo Bus Guide | ![#000000](https://placehold.it/15/000000/000000?text=+) Unkno
 Tokyo Xtreme Racer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=uEacSejOagg) | 10/24/2017-[Build](https://github.com/inolen/redream/commit/e06ce8fa7177a007d45c5c203d73f14e7451cc83)
 Tokyo Xtreme Racer 2 | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Tom Clancy's Rainbow Six | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Tom Clancy's Rainbow Six Rogue Spear | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Tom Clancy's Rainbow Six Rogue Spear | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Tomb Raider: Chronicles |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Tomb Raider: The Last Revelation |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Tony Hawk's Pro Skater | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Tony Hawk's Pro Skater 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Toy Commander | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Toy Commander | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Toy Racer | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Treasure Strike | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Trickstyle | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable  | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
@@ -796,8 +796,8 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Wacky Races |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable. | [Video.](https://www.youtube.com/watch?v=j1uHQLvQ_4A)
 [Walt Disney World Quest: Magical Racing Tour](https://segaretro.org/Walt_Disney_World_Quest:_Magical_Racing_Tour) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, but very bad sound. | [Video.](https://www.youtube.com/watch?v=Ra0lwR0mi8M)
 Weakness Hero Torauman DC | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Web Mystery: Yochimu Wo Miru Neko | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Wetrix+ | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Web Mystery: Yochimu Wo Miru Neko | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
+Wetrix+ | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 What's Shenmue | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Who Wants to Be a Millionaire? | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Who Wants to Beat Up a Millionaire | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
