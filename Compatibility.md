@@ -107,7 +107,7 @@ Chaos Field | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, i
 Charge 'N Blast | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Cherry Blossom | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Chicken Run | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Starts, in game
-Chocolat: Maid Cafe "Curio" | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Chocolat: Maid Cafe "Curio" | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Chou Hatsumei Boy Kani Pan: Bousou Roboto no Nazo!? | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Christmas Seaman: Omoi o Tsutaeru Mou Hitotsu no Houhou | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 ChuChu Rocket! (NTSC) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
@@ -264,7 +264,7 @@ Grauen no Torikago Kapitel 3: Kansei | ![#000000](https://placehold.it/15/000000
 Grauen no Torikago Kapitel 4: Kaikou | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Grauen no Torikago Kapitel 5: Shokuzai | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Grauen no Torikago Kapitel 6: Senritsu | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-The Grinch | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+The Grinch | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Guilty Gear X| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Gunbird 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=ua32TH62ic8)
 Gundam Battle Online | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -390,7 +390,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Maboroshi Tsukiyo |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/a8a130ebfa89468320472f50162376fdb034fbe0)
 Macross M3 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-MagForce Racing | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+MagForce Racing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Magic: The Gathering | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Mahjong Taikai II Special | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Majo no Ochakai |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
@@ -475,7 +475,7 @@ Netto de Tennis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playa
 Nettou Golf | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Never 7: The End of Infinity | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 The Next Tetris: On-Line Edition | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-NFL 2K | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+NFL 2K | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 NFL 2K1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 NFL 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 NFL Blitz 2000 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -500,7 +500,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 O.to.i.Re: Dreamcast Sequencer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Ogami Ichiro Funtouki: Sakura Taisen Kayou Show "Benitokage" Yori | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Omikron: The Nomad Soul | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Omikron: The Nomad Soul | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Omoide ni Kawaru Kimi: Memories Off | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Ooga Booga (NTSC) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
 Orange Pocket: Cornet | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -533,7 +533,7 @@ Plus Plum | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Win
 Pocke-Kano: Yumi-Shizuka-Fumio | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 POD 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pop'n Music | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Pop'n Music 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pop'n Music 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Pop'n Music 3 Append Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pop'n Music 4 Append Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Power Jet Racing 2001 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -555,7 +555,7 @@ Project Justice |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playab
 Psychic Force 2012 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Psyvariar 2: The Will To Fabricate | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Puyo Pop Fever | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=AUYqsG4xxpI) | 11/14/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
-Puyo Puyo Da! Featuring Ellena System | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Puyo Puyo Da! Featuring Ellena System | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Puyo Puyo~n | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 
 ### Q
@@ -665,7 +665,7 @@ Simple 2000 Series DC Vol.03: Fureai: The Renai Simulation | ![#000000](https://
 Simple 2000 Series DC Vol.04: Okaeritsu!: The Renai Adventure | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sister Princess Premium Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Skies of Arcadia | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Slave Zero | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#226](https://github.com/inolen/redream/issues/226) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
+Slave Zero | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Sno-Cross Championship Racing |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Snow | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (close the emulator after the intro)| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Soccer Tsuku Tokudaigou 2: J.League Pro Soccer Club o Tsukurou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -712,7 +712,7 @@ Surf Rocket Racers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Pl
 Suzuki Alstare Extreme Racing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=BBvjbAthb7c) | 10/23/2017-[Build](https://github.com/inolen/redream/commit/1aa0dbf980620dddea95f5791030a10c60e3fd34)
 Sweet Season | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sword of the Berserk: Guts' Rage | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts
-Sydney 2000 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sydney 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 
 ### T
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
