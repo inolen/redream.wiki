@@ -150,15 +150,16 @@ Denpa Shonenteki Kenshoseikatsu Soft Nasubi no Heya | ![#000000](https://placeho
 Densha de Go! 2: Kousoku-hen 3000 Bandai |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Derby Tsuku 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Derby Tsuku: Derby Ba wo Tsukurou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-DeSpiria | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Di Gi Charat Fantasy | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+DeSpiria | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
+Di Gi Charat Fantasy | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Digital Keiba Shinbun: My Trackman | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Dino Crisis | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, runs too fast | [video](https://www.youtube.com/watch?v=YpcQW0VifCQ)
 Disney's 102 Dalmatians: Puppies to the Rescue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, some flickering, sound not very good.
-Disney's Dinosaur | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Disney's Dinosaur | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Disney's Donald Duck: Goin' Quackers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 [Disney/Pixar's Buzz Lightyear of Star Command](https://segaretro.org/Disney/Pixar%27s_Buzz_Lightyear_of_Star_Command) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable. | [Videos.](https://www.youtube.com/watch?v=X2jsktdV3NQ)
 Disney/Pixar's Toy Story 2: Buzz Lightyear to the Rescue! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Divi-Dead| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Doguu Senki: Haou | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Doki Doki Idol Star Seeker Remix | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Doricatch Series: Celsior | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -392,7 +393,7 @@ Maboroshi Tsukiyo |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Play
 Macross M3 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 MagForce Racing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Magic: The Gathering | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Mahjong Taikai II Special | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Mahjong Taikai II Special | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Majo no Ochakai |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Maken X | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=jGhq4VIdJyE) | 10/23/2017-[Build](https://github.com/inolen/redream/commit/1aa0dbf980620dddea95f5791030a10c60e3fd34)
 Maqiupai | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -445,7 +446,7 @@ My Merry Maybe | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknow
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Nakoruru: Anohito Kara no Okurimono | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Nakoruru: Anohito Kara no Okurimono | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Namco Museum | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Nanatsu no Hikan: Senritsu no Bishou| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Related issue: [#220](https://github.com/inolen/redream/issues/220)| | 11/25/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Napple Tale: Arsia in Daydream (Japan) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/10/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -523,7 +524,7 @@ Pen Pen TriIceLon Tentou Taikenban | ![#000000](https://placehold.it/15/000000/0
 Phantasy Star Online |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Phantasy Star Online Ver. 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pia Carrot e Youkoso!! 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Pia Carrot e Youkoso!! 2.5 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pia Carrot e Youkoso!! 2.5 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Pia Carrot e Youkoso!! 3 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pier Solar and the Great Architects | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pizzicato Polka: Ensa Genya | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -543,13 +544,13 @@ Power Stone Tentou Taikenban | ![#000000](https://placehold.it/15/000000/000000?
 Prince of Persia: Arabian Nights | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Princess Holiday: Korogaru Ringotei Senyaichiya
 Princess Maker Collection | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Prism Heart | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Prism Heart | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Prismaticallization | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pro Mahjong Kiwame D | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pro Yakyuu Team de Asobou Net! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pro Yakyuu Team de Asobou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pro Yakyuu Team o Tsukurou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Pro Yakyuu Team o Tsukurou! & Asobou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pro Yakyuu Team o Tsukurou! & Asobou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Pro-Pinball Trilogy | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Project Justice |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|[video](https://www.youtube.com/watch?v=nL3lNgZnyC8)
 Psychic Force 2012 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -786,7 +787,7 @@ Virtua Fighter 3TB (PAL) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text
 Virtua Striker 2 Ver. 2000.1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Virtua Tennis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Virtua Tennis 2 (PAL) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Glitches in menus. Micro-freezes in game. Almost playable. | ![Virtua Tennis 2](https://user-images.githubusercontent.com/14124836/28360648-5f796c62-6c76-11e7-9fa3-d2b0ecad8d4c.png) [Video.](https://www.youtube.com/watch?v=C5j48LZepI8)
-Visual Park | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Visual Park | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 
 ### W
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
