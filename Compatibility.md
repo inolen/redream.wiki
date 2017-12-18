@@ -551,7 +551,7 @@ Pro Yakyuu Team de Asobou Net! | ![#000000](https://placehold.it/15/000000/00000
 Pro Yakyuu Team de Asobou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pro Yakyuu Team o Tsukurou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pro Yakyuu Team o Tsukurou! & Asobou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
-Pro-Pinball Trilogy | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pro-Pinball Trilogy | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Project Justice |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|[video](https://www.youtube.com/watch?v=nL3lNgZnyC8)
 Psychic Force 2012 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Psyvariar 2: The Will To Fabricate | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -580,7 +580,7 @@ Rayman 2 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable
 Razor Freestyle Scooter | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Re-Volt |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable. |[video](https://www.youtube.com/watch?v=9tfEgRPUsj0)
 Ready 2 Rumble Boxing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
-Ready 2 Rumble Boxing Round 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Ready 2 Rumble Boxing Round 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Real Sound: Kaze no Regret | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Record of Lodoss War | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=YaTlm49i04s) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/3ebfbe47cc8f59befc199312f77d75ae526e1985)
 Red Dog: Superior Firepower | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
