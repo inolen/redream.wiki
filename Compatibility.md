@@ -316,7 +316,7 @@ Industrial Spy: Operation Espionage | ![#000000](https://placehold.it/15/000000/
 Inoue Ryouko: Last Scene | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Inoue Ryouko: Roommate | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Interlude | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Irides: Master of Blocks | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Irides: Master of Blocks | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Iris | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Iron Aces | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Izumo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -585,7 +585,7 @@ Real Sound: Kaze no Regret | ![#000000](https://placehold.it/15/000000/000000?te
 Record of Lodoss War | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=YaTlm49i04s) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/3ebfbe47cc8f59befc199312f77d75ae526e1985)
 Red Dog: Superior Firepower | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Redux: Dark Matters | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Reel Fishing: Wild | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Reel Fishing: Wild | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Renai Chu! Happy Perfect | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Rent A Hero No.1 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Resident Evil 2 |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -599,7 +599,7 @@ Roadsters |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | |
 Roommania 203 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Roommate Asami: Okusama ha Joshikousei - Director's Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Roommate Novel: Satou Yuka | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Run=Dim as Black Soul | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Run=Dim as Black Soul | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Rune Caster | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Rune Jade | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Rush Rush Rally Racing | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -652,7 +652,7 @@ Shenmue II | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Shikigami no Shiro II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Shin Honkaku Hanafuda |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Shin Nihon Pro Wrestling Toukon Retsuden 4 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-The Shinri Game | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+The Shinri Game | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Shinseiki Evangelion: Ayanami Ikusei Keikaku | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Shinseiki Evangelion: Typing E-Keikaku | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Shinseiki Evangelion: Typing Hokan Keikaku | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -681,15 +681,15 @@ Soul Calibur | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 South Park Rally | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 South Park: Chef's Luv Shack | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Space Channel 5 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Space Channel 5: Part 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Space Channel 5: Part 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Spawn: In the Demon's Hand | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-Spec Ops II: Omega Squad | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Spec Ops II: Omega Squad | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Speed Devils | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Speed Devils Online Racing | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Speed Devils Online Racing | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Spider-Man | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Appears to be in a playable state, but randomly crashes ; bug [#105](https://github.com/inolen/redream/issues/105)
 Spirit of Speed 1937 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Sports Jam | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Star Wars Demolition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Star Wars Demolition | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Star Wars: Episode I Jedi Power Battles | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Star Wars: Episode I Racer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 StarLancer | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
@@ -720,7 +720,7 @@ Sydney 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Taisen Net Gimmick: Capcom & Psikyo All Stars | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Taisen Net Gimmick: Capcom & Psikyo All Stars | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Tako no Marine | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Tamakyuu |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Tanaka Torahiko no Uru Toraryuu Shogi: Ibisha Anaguma-hen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
@@ -754,8 +754,8 @@ Trizeal | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [v
 Tsukiha Higashini Hiha Nishini: Operation Sanctuary | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
 Tsuushin Taisen Logic Battle Daisessen | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Twinkle Star Sprites | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts. Related issue: [#243](https://github.com/inolen/redream/issues/243) | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-Typing of the Date | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-The Typing of the Dead | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Typing of the Date | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
+The Typing of the Dead | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 
 ### U
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -779,12 +779,12 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 V-Rally 2: Expert Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7anhRQB41Xo)
 Vampire Chronicle for Matching Service | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Vanishing Point | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Vermilion Desert | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Vermilion Desert | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Vigilante 8: Second Offense | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=n2hX5Lo4cs4)
-Virtua Athlete 2K | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Virtua Athlete 2K | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Virtua Cop 2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Virtua Fighter 3TB | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable. | [video](https://www.youtube.com/watch?v=PWMrli0T-r8)
-Virtua Striker 2 Ver. 2000.1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Virtua Striker 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Virtua Tennis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Virtua Tennis 2 |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Glitches in menus. Micro-freezes in game. Almost playable. | ![Virtua Tennis 2](https://user-images.githubusercontent.com/14124836/28360648-5f796c62-6c76-11e7-9fa3-d2b0ecad8d4c.png) [Video.](https://www.youtube.com/watch?v=C5j48LZepI8)
 Visual Park | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
