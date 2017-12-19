@@ -424,7 +424,7 @@ Miss Moonlight | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken
 Missing Parts: The Tantei Stories | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Missing Parts 2: The Tantei Stories | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Missing Parts 3: The Tantei Stories | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Mizu Iro | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Mizu Iro | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Moekan | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Moero! Justice Gakuen Tentou Taikenban | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 MoHo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -447,7 +447,7 @@ My Merry Maybe | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknow
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 Nakoruru: Anohito Kara no Okurimono | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
-Namco Museum | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Namco Museum | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Nanatsu no Hikan: Senritsu no Bishou| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Related issue: [#220](https://github.com/inolen/redream/issues/220)| | 11/25/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Napple Tale: Arsia in Daydream (Japan) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/10/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 NBA 2K | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -486,7 +486,7 @@ NFL Quarterback Club 2000 | ![#ff0000](https://placehold.it/15/ff0000/000000?tex
 NHL 2K | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 NHL 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Nightmare Creatures II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related Issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
-Nihon Pro Mahjong Renmei Kounin: Tetsuman Menkyokaiden | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Nihon Pro Mahjong Renmei Kounin: Tetsuman Menkyokaiden | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Nijuuei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Nishikaze no Rhapsody | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Nobunaga no Yabou: Reppuden | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -500,7 +500,7 @@ Nomura Home Trade | ![#000000](https://placehold.it/15/000000/000000?text=+) Unk
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 O.to.i.Re: Dreamcast Sequencer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Ogami Ichiro Funtouki: Sakura Taisen Kayou Show "Benitokage" Yori | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Ogami Ichiro Funtouki: Sakura Taisen Kayou Show "Benitokage" Yori | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Omikron: The Nomad Soul | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Omoide ni Kawaru Kimi: Memories Off | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Ooga Booga |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
@@ -526,7 +526,7 @@ Phantasy Star Online Ver. 2 | ![#000000](https://placehold.it/15/000000/000000?t
 Pia Carrot e Youkoso!! 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pia Carrot e Youkoso!! 2.5 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Pia Carrot e Youkoso!! 3 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Pier Solar and the Great Architects | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pier Solar and the Great Architects | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Pizzicato Polka: Ensa Genya | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Planet Ring | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
 Plasma Sword: Nightmare of Bilstein |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| [video](https://www.youtube.com/watch?v=IXtewz_A2zw) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/5e35a2649fc626378e3336f542fe7152925cdf15)
@@ -583,7 +583,7 @@ Ready 2 Rumble Boxing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)
 Ready 2 Rumble Boxing Round 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Real Sound: Kaze no Regret | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Record of Lodoss War | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=YaTlm49i04s) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/3ebfbe47cc8f59befc199312f77d75ae526e1985)
-Red Dog: Superior Firepower | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Red Dog: Superior Firepower | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Redux: Dark Matters | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Reel Fishing: Wild | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Renai Chu! Happy Perfect | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
