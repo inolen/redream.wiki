@@ -146,7 +146,7 @@ Deep Fighter | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Dejiko no Maibura | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Demolition Racer: No Exit | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, but some slowdowns and lots of glitches. | [Video.](https://www.youtube.com/watch?v=IkO0CBGBBT8)
 Dengen Tenshi Taisen Mahjong Shangri-La | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Denpa Shonenteki Kenshoseikatsu Soft Nasubi no Heya | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Denpa Shonenteki Kenshoseikatsu Soft Nasubi no Heya | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Densha de Go! 2: Kousoku-hen 3000 Bandai |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Derby Tsuku 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Derby Tsuku: Derby Ba wo Tsukurou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -158,10 +158,10 @@ Disney's 102 Dalmatians: Puppies to the Rescue | ![#3fef2f](https://placehold.it
 Disney's Dinosaur | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Disney's Donald Duck: Goin' Quackers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 [Disney/Pixar's Buzz Lightyear of Star Command](https://segaretro.org/Disney/Pixar%27s_Buzz_Lightyear_of_Star_Command) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable. | [Videos.](https://www.youtube.com/watch?v=X2jsktdV3NQ)
-Disney/Pixar's Toy Story 2: Buzz Lightyear to the Rescue! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Disney/Pixar's Toy Story 2: Buzz Lightyear to the Rescue! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Divi-Dead| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Doguu Senki: Haou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
-Doki Doki Idol Star Seeker Remix | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Doki Doki Idol Star Seeker Remix | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Doricatch Series: Celsior | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Doricatch Series: Estima | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Doricatch Series: FunCargo | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -171,7 +171,7 @@ Dousoukai 2 Again & Refrain | ![#3fef2f](https://placehold.it/15/3fef2f/000000?t
 Draconus Cult of the Wyrm | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=dIOy8eEeqOE) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
 Dragon Riders: Chronicles of Pern | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 DreamParaPara | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Dreamstudio | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Dreamstudio | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Ducati World Racing Challenge |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 DUX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Dynamite Cop | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable, small graphical glitches, crashes when paused. | [Video.](https://www.youtube.com/watch?v=XfZpRIgJ6JA)
@@ -199,13 +199,13 @@ Es | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/
 ESPN International Track & Field|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
 ESPN NBA 2Night | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 European Super League | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
-Eve Zero Kanzenban: Ark of the Matter | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Ever 17: the out of infinity | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Eve Zero Kanzenban: Ark of the Matter | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+Ever 17: the out of infinity | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Ever 17: the out of infinity: Premium Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Evil Dead: Hail to the King |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Evil Twin: Cyprien's Chronicles | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Q5g2w3-HiAs) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
-Evolution 2: Far Off Promise | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Evolution: The World of Sacred Device | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, black/invisible textures in the dungeons   | [video](https://www.youtube.com/watch?v=cjeJMwPmSYo)
+Evolution 2: Far Off Promise | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+Evolution: The World of Sacred Device | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=cjeJMwPmSYo)
 Exhibition of Speed | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Starts, in game
 Exodus Guilty Neos | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Expendable | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7Ok2RjDi82I)
@@ -224,10 +224,10 @@ Fast Striker |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|
 Fatal Fury: Mark of the Wolves | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Fighting Force 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fighting Vipers 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Fire Pro Wrestling D | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-First Kiss Monogatari II: Anata ga Irukara | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Fire Pro Wrestling D | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+First Kiss Monogatari II: Anata ga Irukara | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Flag to Flag | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, screen flickering | | 10/19/2017-[Build](https://github.com/inolen/redream/commit/f6dbdbcd0286298884e7f8502facd77358561d55)
-Floigan Bros. Episode 1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Floigan Bros. Episode 1 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 For Symphony: With All One's Heart |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fragrance Tale |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Frame Gride | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=vtnc_VCXZzE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
@@ -240,7 +240,7 @@ Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan! | ![#3fef2
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Gaia Master Kessen! Seikiou Densetsu | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Gaia Master Kessen! Seikiou Densetsu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 [Gauntlet Legends](https://segaretro.org/Gauntlet_Legends) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, issues with broken effects and disappearing polys | [video](https://www.youtube.com/watch?v=IUR-vczVifo)
 Generator Vol. 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
