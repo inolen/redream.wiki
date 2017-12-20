@@ -160,7 +160,7 @@ Disney's Donald Duck: Goin' Quackers | ![#3fef2f](https://placehold.it/15/3fef2f
 [Disney/Pixar's Buzz Lightyear of Star Command](https://segaretro.org/Disney/Pixar%27s_Buzz_Lightyear_of_Star_Command) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable. | [Videos.](https://www.youtube.com/watch?v=X2jsktdV3NQ)
 Disney/Pixar's Toy Story 2: Buzz Lightyear to the Rescue! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Divi-Dead| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
-Doguu Senki: Haou | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Doguu Senki: Haou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Doki Doki Idol Star Seeker Remix | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Doricatch Series: Celsior | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Doricatch Series: Estima | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -183,7 +183,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Ecco the Dolphin: Defender of the Future |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game, lots of glitches.| ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
 ECW Anarchy Rulz | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, many glitches
-ECW Hardcore Revolution | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+ECW Hardcore Revolution | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Eisei Meijin III: Game Creator Yoshimura Nobuhiro no Zunou | ![#f03c15](https://placehold.it/15/000000/000000?text=+) Unknown
 Eldorado Gate Vol. 1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Eldorado Gate Vol. 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -197,7 +197,7 @@ Elysion: Eien no Sanctuary |![#3fef2f](https://placehold.it/15/3fef2f/000000?tex
 Erde: Nezu no Kinoshitade |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Es | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 ESPN International Track & Field|![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game
-ESPN NBA 2Night | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+ESPN NBA 2Night | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 European Super League | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Eve Zero Kanzenban: Ark of the Matter | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Ever 17: the out of infinity | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -228,7 +228,7 @@ Fire Pro Wrestling D | ![#000000](https://placehold.it/15/000000/000000?text=+) 
 First Kiss Monogatari II: Anata ga Irukara | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Flag to Flag | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, screen flickering | | 10/19/2017-[Build](https://github.com/inolen/redream/commit/f6dbdbcd0286298884e7f8502facd77358561d55)
 Floigan Bros. Episode 1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-For Symphony: With All One's Heart |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+For Symphony: With All One's Heart |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fragrance Tale |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Frame Gride | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=vtnc_VCXZzE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Frogger 2: Swampy's Revenge | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -248,7 +248,7 @@ Get!! Colonies | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken
 [Ghost Blade](https://segaretro.org/Ghost_Blade) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
 Giant Gram 2000: Zen Nihon Pro Wres 3 Eikou no Yuushatachi | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-[Giant Killers](https://segaretro.org/Giant_Killers) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+[Giant Killers](https://segaretro.org/Giant_Killers) | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 [Giga Wing](https://segaretro.org/Giga_Wing) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=dGMLZa4eNkg)
 Giga Wing 2|![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Godzilla Generations | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
