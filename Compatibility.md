@@ -233,7 +233,7 @@ Fragrance Tale |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken 
 Frame Gride | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=vtnc_VCXZzE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Frogger 2: Swampy's Revenge | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Fur Fighters | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 
 ### G
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -254,7 +254,7 @@ Giga Wing 2|![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 Godzilla Generations | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Godzilla Generations Maximum Impact | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Golem no Maigo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Golf Shiyouyo 2: Aratanaru Chousen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Golf Shiyouyo 2: Aratanaru Chousen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Golf Shiyouyo Course Data Adventure-hen | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Golf Shiyouyo Kouryaku Pack | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 [Grand Theft Auto 2](https://segaretro.org/Grand_Theft_Auto_2) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=16x8IRLC3lA) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
@@ -327,7 +327,7 @@ Izumo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 J.League Pro Soccer Club o Tsukurou! (Dreamcast) | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Jahmong | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Jahmong | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Jeremy McGrath Supercross 2000 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Jet Coaster Dream 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Jet Set Radio| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
@@ -374,7 +374,7 @@ Kuon no Kizuna: Sairinshou | ![#ff0000](https://placehold.it/15/ff0000/000000?te
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 L.O.L. | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Lake Masters Pro Dreamcast plus! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Lake Masters Pro Dreamcast plus! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Langrisser Millennium | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The Last Blade 2: Heart of the Samurai | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) After selecting your character, the emulator closes |
 Last Hope | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In-Game | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
@@ -421,8 +421,8 @@ Midway's Greatest Arcade Hits Volume 1 | ![#ff0000](https://placehold.it/15/ff00
 Midway's Greatest Arcade Hits Volume 2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Milky Season | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Miss Moonlight | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Missing Parts: The Tantei Stories | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Missing Parts 2: The Tantei Stories | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Missing Parts: The Tantei Stories | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+Missing Parts 2: The Tantei Stories | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Missing Parts 3: The Tantei Stories | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Mizu Iro | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Moekan | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -450,10 +450,10 @@ Nakoruru: Anohito Kara no Okurimono | ![#3fef2f](https://placehold.it/15/3fef2f/
 Namco Museum | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Nanatsu no Hikan: Senritsu no Bishou| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Related issue: [#220](https://github.com/inolen/redream/issues/220)| | 11/25/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Napple Tale: Arsia in Daydream (Japan) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/10/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-NBA 2K | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-NBA 2K1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-NBA 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-NBA Hoopz | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+NBA 2K | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+NBA 2K1 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+NBA 2K2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+NBA Hoopz | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 NBA Showtime: NBA on NBC | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 NCAA College Football 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Neo Golden Logres | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/10/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -479,8 +479,8 @@ The Next Tetris: On-Line Edition | ![#ff0000](https://placehold.it/15/ff0000/000
 NFL 2K | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 NFL 2K1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 NFL 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-NFL Blitz 2000 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-NFL Blitz 2001 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+NFL Blitz 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+NFL Blitz 2001 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 NFL QB Club 2001 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 NFL Quarterback Club 2000 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 NHL 2K | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -620,12 +620,12 @@ Sakura Taisen Online | ![#000000](https://placehold.it/15/000000/000000?text=+) 
 Samba de Amigo | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Samba de Amigo Ver.2000 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 San Francisco Rush 2049 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=3CRen3kUXhA) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
-Sangokushi VI | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sangokushi VI | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sangokushi VI with Power-Up Kit | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Seaman | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Seaman: Kindan no Pet: 2001 Nen Taiouban | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sega Bass Fishing | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sega Bass Fishing 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sega Bass Fishing | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+Sega Bass Fishing 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sega Extreme Sports | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sega GT | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Sega Kara | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -634,14 +634,14 @@ Sega Rally 2 |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (W
 Sega Smash Pack Volume 1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sega Swirl | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sega Tetris | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sega Worldwide Soccer 2000 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sega Worldwide Soccer 2000: Euro Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sega Worldwide Soccer 2000 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+Sega Worldwide Soccer 2000: Euro Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Segagaga | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Seireiki Rayblade | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sekai Fushigi Hakken! Troy | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sengoku Turb | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sengoku Turb: Fanfan I love me Dunce-doubletendre | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sentimental Graffiti 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sengoku Turb | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+Sengoku Turb: Fanfan I love me Dunce-doubletendre | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+Sentimental Graffiti 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sentimental Graffiti: Yakusoku | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Seventh Cross Evolution | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Seventh Cross F.I.D. | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -653,17 +653,17 @@ Shikigami no Shiro II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+)
 Shin Honkaku Hanafuda |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Shin Nihon Pro Wrestling Toukon Retsuden 4 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The Shinri Game | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
-Shinseiki Evangelion: Ayanami Ikusei Keikaku | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Shinseiki Evangelion: Ayanami Ikusei Keikaku | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Shinseiki Evangelion: Typing E-Keikaku | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Shinseiki Evangelion: Typing Hokan Keikaku | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Shirotsumesouwa: Episode of the Clovers | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Shutokou Battle 2 Taikenban | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Shutokou Battle 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Silent Scope | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |
 Silver | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
 Simple 2000 Series DC Vol.01: Bitter Sweet Fools: The Renai Adventure | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/16/2017-[Build](v1.0.0-52-g9d873fd )
 Simple 2000 Series DC Vol.02: Natsuiro Celebration: The Renai Simulation | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/16/2017-[Build](v1.0.0-52-g9d873fd )
-Simple 2000 Series DC Vol.03: Fureai: The Renai Simulation | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Simple 2000 Series DC Vol.04: Okaeritsu!: The Renai Adventure | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Simple 2000 Series DC Vol.03: Fureai: The Renai Simulation | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+Simple 2000 Series DC Vol.04: Okaeritsu!: The Renai Adventure | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sister Princess Premium Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Skies of Arcadia | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Slave Zero | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
@@ -727,7 +727,7 @@ Tanaka Torahiko no Uru Toraryuu Shogi: Ibisha Anaguma-hen | ![#3fef2f](https://p
 Tanglewood | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Tantei Shinshi Dash! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Taxi 2: Le Jeu | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Tech Romancer | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Tech Romancer | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Tee Off |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Tenohira wo, Taiyou Ni | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Tentama: 1st Sunny Side | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
