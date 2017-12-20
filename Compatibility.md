@@ -140,10 +140,10 @@ Dancing Blade: Katte ni Momotenshi! Kanzenban | ![#3fef2f](https://placehold.it/
 Dave Mirra Freestyle BMX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/ff7f103ffbc1b41fb074c2ba7e9bbdaf1de260f3)
 Daytona USA 2001 |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Dead or Alive 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=SJf0-4VTQE0) | 10/16/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
-Death Crimson 2: Meranito no Saidan | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Death Crimson OX | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Death Crimson 2: Meranito no Saidan | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+Death Crimson OX | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Deep Fighter | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Dejiko no Maibura | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Dejiko no Maibura | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Demolition Racer: No Exit | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, but some slowdowns and lots of glitches. | [Video.](https://www.youtube.com/watch?v=IkO0CBGBBT8)
 Dengen Tenshi Taisen Mahjong Shangri-La | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Denpa Shonenteki Kenshoseikatsu Soft Nasubi no Heya | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -152,7 +152,7 @@ Derby Tsuku 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playabl
 Derby Tsuku: Derby Ba wo Tsukurou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 DeSpiria | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Di Gi Charat Fantasy | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
-Digital Keiba Shinbun: My Trackman | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Digital Keiba Shinbun: My Trackman | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Dino Crisis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Disney's 102 Dalmatians: Puppies to the Rescue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, some flickering, sound not very good.
 Disney's Dinosaur | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
