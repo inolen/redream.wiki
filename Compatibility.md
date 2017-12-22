@@ -363,7 +363,7 @@ KISS Psycho Circus: The Nightmare Child | ![#ff0000](https://placehold.it/15/ff0
 Kita e. Photo Memories | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Kita e. White Illumination|![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 10/31/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Kitahei Gold | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
-Kiteretsu Boy's Gangagan | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Kiteretsu Boy's Gangagan | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Konohana 2: Todokanai Requiem | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Konohana: True Report | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Kuon no Kizuna: Sairinshou | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
@@ -410,8 +410,8 @@ Max Steel Covert Missions | ![#000000](https://placehold.it/15/000000/000000?tex
 Maximum Pool | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 MDK 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Mei ☆ Puru | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Memories Off 2nd | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Memories Off Complete | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Memories Off 2nd | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
+Memories Off Complete | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Mercurius Pretty: End of the Century | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Merge: Marginal | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Metal Wolf |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
@@ -454,7 +454,7 @@ NBA 2K | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/2
 NBA 2K1 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 NBA 2K2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 NBA Hoopz | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
-NBA Showtime: NBA on NBC | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+NBA Showtime: NBA on NBC | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 NCAA College Football 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Neo Golden Logres | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/10/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 NEO XYX |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
@@ -483,8 +483,8 @@ NFL Blitz 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playab
 NFL Blitz 2001 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 NFL QB Club 2001 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 NFL Quarterback Club 2000 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-NHL 2K | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-NHL 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+NHL 2K | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
+NHL 2K2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Nightmare Creatures II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related Issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Nihon Pro Mahjong Renmei Kounin: Tetsuman Menkyokaiden | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Nijuuei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -554,7 +554,7 @@ Pro Yakyuu Team o Tsukurou! & Asobou! | ![#3fef2f](https://placehold.it/15/3fef2
 Pro-Pinball Trilogy | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Project Justice |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|[video](https://www.youtube.com/watch?v=nL3lNgZnyC8)
 Psychic Force 2012 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Psyvariar 2: The Will To Fabricate | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Psyvariar 2: The Will To Fabricate | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Puyo Pop Fever | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=AUYqsG4xxpI) | 11/14/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Puyo Puyo Da! Featuring Ellena System | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Puyo Puyo~n | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -600,7 +600,7 @@ Roommania 203 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playabl
 Roommate Asami: Okusama ha Joshikousei - Director's Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Roommate Novel: Satou Yuka | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Run=Dim as Black Soul | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
-Rune Caster | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Rune Caster | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Rune Jade | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Rush Rush Rally Racing | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 
@@ -629,21 +629,21 @@ Sega Bass Fishing 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) P
 Sega Extreme Sports | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sega GT | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Sega Kara | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sega Marine Fishing | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sega Marine Fishing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Sega Rally 2 |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Sega Smash Pack Volume 1 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sega Swirl | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sega Tetris | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sega Swirl | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
+Sega Tetris | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Sega Worldwide Soccer 2000 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sega Worldwide Soccer 2000: Euro Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
-Segagaga | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Seireiki Rayblade | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Sekai Fushigi Hakken! Troy | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Segagaga | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
+Seireiki Rayblade | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
+Sekai Fushigi Hakken! Troy | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Sengoku Turb | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sengoku Turb: Fanfan I love me Dunce-doubletendre | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sentimental Graffiti 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sentimental Graffiti: Yakusoku | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Seventh Cross Evolution | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Seventh Cross Evolution | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Seventh Cross F.I.D. | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Shadow Man | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RjZvTa1yajo) | 10/26/2017-[Build](https://github.com/inolen/redream/commit/1ce904f5a9104b1fedf67c8ee46410925d130457)
 Shanghai Dynasty | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
