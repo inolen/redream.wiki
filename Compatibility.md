@@ -260,11 +260,11 @@ Golf Shiyouyo Kouryaku Pack | ![#000000](https://placehold.it/15/000000/000000?t
 [Grand Theft Auto 2](https://segaretro.org/Grand_Theft_Auto_2) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=16x8IRLC3lA) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 [Grandia II](https://segaretro.org/Grandia_II) | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts
 Grauen no Torikago Kapitel 1: Keiyaku | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
-Grauen no Torikago Kapitel 2: Torikago | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Grauen no Torikago Kapitel 3: Kansei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Grauen no Torikago Kapitel 4: Kaikou | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Grauen no Torikago Kapitel 5: Shokuzai | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Grauen no Torikago Kapitel 6: Senritsu | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Grauen no Torikago Kapitel 2: Torikago | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/23/2017-[Build](v1.0.0-71-g15b4d8c)
+Grauen no Torikago Kapitel 3: Kansei | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/23/2017-[Build](v1.0.0-71-g15b4d8c)
+Grauen no Torikago Kapitel 4: Kaikou | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/23/2017-[Build](v1.0.0-71-g15b4d8c)
+Grauen no Torikago Kapitel 5: Shokuzai | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/23/2017-[Build](v1.0.0-71-g15b4d8c)
+Grauen no Torikago Kapitel 6: Senritsu | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/23/2017-[Build](v1.0.0-71-g15b4d8c)
 The Grinch | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Guilty Gear X| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Gunbird 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=ua32TH62ic8)
