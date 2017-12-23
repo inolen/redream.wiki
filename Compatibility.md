@@ -209,7 +209,7 @@ Evolution: The World of Sacred Device | ![#3fef2f](https://placehold.it/15/3fef2
 Exhibition of Speed | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Starts, in game
 Exodus Guilty Neos | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Expendable | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7Ok2RjDi82I)
-Extra Cawaii! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Extra Cawaii! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-69-g856aad5)
 
 ### F
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
