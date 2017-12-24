@@ -34,8 +34,8 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 [Aero Dancing i](https://segaretro.org/Aero_Dancing_i) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 [Aero Dancing i Jikai Saku Made Matemasen](https://segaretro.org/Aero_Dancing_i_Jikai_Saku_Made_Matemasen) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Aero Dancing Todoroki Taichou no Himitsu Disc | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-AeroWings 1 |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable. Glitches in menu. | 
-AeroWings 2 |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Playable, menus are now ok. [#53](https://github.com/inolen/redream/issues/53)  | ![capture du 2017-06-25 08-31-58](https://user-images.githubusercontent.com/14124836/27514113-dde66a9a-5980-11e7-9726-78a98e3d8863.png)
+AeroWings 1 |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
+AeroWings 2 |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 After...: Wasureenu Kizuna | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#154](https://github.com/inolen/redream/issues/154) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Aikagi: Hidamari to Kanojo no Heyagi | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Air | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
