@@ -184,7 +184,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Ecco the Dolphin: Defender of the Future |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game, lots of glitches.| ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
 ECW Anarchy Rulz | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, many glitches
 ECW Hardcore Revolution | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
-Eisei Meijin III: Game Creator Yoshimura Nobuhiro no Zunou | ![#f03c15](https://placehold.it/15/000000/000000?text=+) Unknown
+Eisei Meijin III: Game Creator Yoshimura Nobuhiro no Zunou | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE)| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 Eldorado Gate Vol. 1 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-69-g856aad5)
 Eldorado Gate Vol. 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-69-g856aad5)
 Eldorado Gate Vol. 3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-69-g856aad5)
@@ -241,13 +241,13 @@ Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan! | ![#3fef2
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 Gaia Master Kessen! Seikiou Densetsu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
-Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 [Gauntlet Legends](https://segaretro.org/Gauntlet_Legends) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, issues with broken effects and disappearing polys | [video](https://www.youtube.com/watch?v=IUR-vczVifo)
 Generator Vol. 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Get!! Colonies | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 [Ghost Blade](https://segaretro.org/Ghost_Blade) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
-Giant Gram 2000: Zen Nihon Pro Wres 3 Eikou no Yuushatachi | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Giant Gram 2000: Zen Nihon Pro Wres 3 Eikou no Yuushatachi |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
+Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 [Giant Killers](https://segaretro.org/Giant_Killers) | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 [Giga Wing](https://segaretro.org/Giga_Wing) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=dGMLZa4eNkg)
 Giga Wing 2|![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
@@ -392,7 +392,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Maboroshi Tsukiyo |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/a8a130ebfa89468320472f50162376fdb034fbe0)
 Macross M3 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 MagForce Racing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
-Magic: The Gathering | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Magic: The Gathering | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 Mahjong Taikai II Special | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Majo no Ochakai |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Maken X | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=jGhq4VIdJyE) | 10/23/2017-[Build](https://github.com/inolen/redream/commit/1aa0dbf980620dddea95f5791030a10c60e3fd34)
