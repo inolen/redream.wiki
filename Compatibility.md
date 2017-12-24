@@ -326,7 +326,7 @@ Izumo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-J.League Pro Soccer Club o Tsukurou! (Dreamcast) | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+J.League Pro Soccer Club o Tsukurou! (Dreamcast) | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 Jahmong | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Jeremy McGrath Supercross 2000 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Jet Coaster Dream 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
@@ -426,9 +426,9 @@ Missing Parts 2: The Tantei Stories | ![#3fef2f](https://placehold.it/15/3fef2f/
 Missing Parts 3: The Tantei Stories | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Mizu Iro | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Moekan | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Moero! Justice Gakuen Tentou Taikenban | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Moero! Justice Gakuen Tentou Taikenban | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 MoHo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Monaco Grand Prix | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts but returns to Dreamcast's menu.
+Monaco Grand Prix |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 
 Morita no Saikyou Reversi | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Morita no Saikyou Shogi | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Mortal Kombat Gold | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=DLexvNHmg2Y) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
@@ -458,7 +458,7 @@ NBA Showtime: NBA on NBC | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text
 NCAA College Football 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Neo Golden Logres | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/10/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 NEO XYX |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-Neppachi II @VPACHI: CR Harenchi Gauken | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Neppachi II @VPACHI: CR Harenchi Gauken | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 Neppachi III @VPACHI: CR Dokonjou Gaeru 2 - CR Dokonjou Gaeru H | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Neppachi IV @VPACHI: CR Ah! Hanano Ouendan 3 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Neppachi V @VPACHI: CR Monster House | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
