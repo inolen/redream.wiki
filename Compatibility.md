@@ -174,7 +174,7 @@ DreamParaPara | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Dreamstudio | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Ducati World Racing Challenge |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 DUX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Dynamite Cop | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable, small graphical glitches, crashes when paused. | [Video.](https://www.youtube.com/watch?v=XfZpRIgJ6JA)
+Dynamite Cop | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
 
 ### E
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -584,7 +584,7 @@ Ready 2 Rumble Boxing Round 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000
 Real Sound: Kaze no Regret | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Record of Lodoss War | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=YaTlm49i04s) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/3ebfbe47cc8f59befc199312f77d75ae526e1985)
 Red Dog: Superior Firepower | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
-Redux: Dark Matters | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Redux: Dark Matters | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/26/2017-[Build](v1.0.0-75-g95ca5fd)
 Reel Fishing: Wild | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Renai Chu! Happy Perfect | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Rent A Hero No.1 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
