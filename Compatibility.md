@@ -46,7 +46,7 @@ Alice's Mom's Rescue | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) 
 Alien Front Online |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Alone in the Dark - The New Nightmare |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Angel Present | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=i-_YHKvkpb4) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
-Angel Wish: Kimi no Egao ni Chu! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Angel Wish: Kimi no Egao ni Chu! | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Animastar | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Ao no 6-go Saigetsufutai Hito: Time and Tide | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Aqua GT |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable, some glitches in menus. | [Video.](https://www.youtube.com/watch?v=doqKX1BZQGs)
@@ -72,7 +72,7 @@ Black/Matrix Advanced | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+)
 Blue Stinger |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=81cxMyIg8nM)
 Blue-Sky-Blue: Sora o Mau Tsubasa | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Boko Yume no Tatsujin | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Boku Doraemon | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Boku Doraemon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Boku no Tennis Jinsei | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Boku to, Bokura no Natsu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Bomber hehhe! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/ff7f103ffbc1b41fb074c2ba7e9bbdaf1de260f3)
@@ -288,7 +288,7 @@ Happy Lesson: First Lesson | ![#3fef2f](https://placehold.it/15/3fef2f/000000?te
 Harusame Youbi | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Headhunter | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable |[video](https://www.youtube.com/watch?v=a-EdONdA2Nk) | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Heavy Metal Geomatrix |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#227](https://github.com/inolen/redream/issues/227) | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
-Heisei Mahjong Sou | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Heisei Mahjong Sou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Hello Kitty no 'Otonaru' Mail |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable, hangs after booting|| 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Hello Kitty no Garden Panic |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Hello Kitty no Lovely Fruit Park |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
@@ -397,7 +397,7 @@ Mahjong Taikai II Special | ![#3fef2f](https://placehold.it/15/3fef2f/000000?tex
 Majo no Ochakai |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Maken X | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=jGhq4VIdJyE) | 10/23/2017-[Build](https://github.com/inolen/redream/commit/1aa0dbf980620dddea95f5791030a10c60e3fd34)
 Maqiupai | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
-Marie & Elie no Atelier: Zauruburugu no Renkinjutsushi 1-2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Marie & Elie no Atelier: Zauruburugu no Renkinjutsushi 1-2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Marionette Company | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Marionette Company 2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Marionette Handler | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -545,7 +545,7 @@ Prince of Persia: Arabian Nights | ![#3fef2f](https://placehold.it/15/3fef2f/000
 Princess Holiday: Korogaru Ringotei Senyaichiya
 Princess Maker Collection | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Prism Heart | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
-Prismaticallization | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Prismaticallization | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Pro Mahjong Kiwame D | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pro Yakyuu Team de Asobou Net! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pro Yakyuu Team de Asobou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -594,7 +594,7 @@ Resident Evil Code: Veronica | ![#3fef2f](https://placehold.it/15/3fef2f/000000?
 Revive...: Sosei | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Rez | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/16/2017-[Build](v1.0.0-52-g9d873fd )
 The Ring: Terror's Realm | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Rippin' Riders | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Rippin' Riders | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Roadsters |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Roommania 203 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Roommate Asami: Okusama ha Joshikousei - Director's Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -621,7 +621,7 @@ Samba de Amigo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playab
 Samba de Amigo Ver.2000 |  ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 San Francisco Rush 2049 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=3CRen3kUXhA) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Sangokushi VI | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
-Sangokushi VI with Power-Up Kit | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sangokushi VI with Power-Up Kit | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Seaman | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 Seaman: Kindan no Pet: 2001 Nen Taiouban | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 Sega Bass Fishing | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
@@ -642,9 +642,9 @@ Sekai Fushigi Hakken! Troy | ![#ff0000](https://placehold.it/15/ff0000/000000?te
 Sengoku Turb | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sengoku Turb: Fanfan I love me Dunce-doubletendre | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sentimental Graffiti 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
-Sentimental Graffiti: Yakusoku | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sentimental Graffiti: Yakusoku | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Seventh Cross Evolution | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
-Seventh Cross F.I.D. | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Seventh Cross F.I.D. | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Shadow Man | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RjZvTa1yajo) | 10/26/2017-[Build](https://github.com/inolen/redream/commit/1ce904f5a9104b1fedf67c8ee46410925d130457)
 Shanghai Dynasty | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Shenmue |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts. Related issue: [#118](https://github.com/inolen/redream/issues/118) | | 11/07/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
@@ -664,7 +664,7 @@ Simple 2000 Series DC Vol.01: Bitter Sweet Fools: The Renai Adventure | ![#ff000
 Simple 2000 Series DC Vol.02: Natsuiro Celebration: The Renai Simulation | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/16/2017-[Build](v1.0.0-52-g9d873fd )
 Simple 2000 Series DC Vol.03: Fureai: The Renai Simulation | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Simple 2000 Series DC Vol.04: Okaeritsu!: The Renai Adventure | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
-Sister Princess Premium Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sister Princess Premium Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Skies of Arcadia | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Slave Zero | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Sno-Cross Championship Racing |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -712,7 +712,7 @@ Super Runabout: San Francisco Edition| ![#ff0000](https://placehold.it/15/ff0000
 Super Street Fighter II X for Matching Service |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Surf Rocket Racers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Suzuki Alstare Extreme Racing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=BBvjbAthb7c) | 10/23/2017-[Build](https://github.com/inolen/redream/commit/1aa0dbf980620dddea95f5791030a10c60e3fd34)
-Sweet Season | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sweet Season | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE)| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Sword of the Berserk: Guts' Rage | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts
 Sydney 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 
@@ -725,7 +725,6 @@ Taisen Net Gimmick: Capcom & Psikyo All Stars | ![#3fef2f](https://placehold.it/
 Tako no Marine | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Tamakyuu |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Tanaka Torahiko no Uru Toraryuu Shogi: Ibisha Anaguma-hen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
-Tanglewood | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Tantei Shinshi Dash! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Taxi 2: Le Jeu | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Tech Romancer | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
