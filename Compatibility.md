@@ -658,7 +658,7 @@ Shinseiki Evangelion: Typing E-Keikaku | ![#ff0000](https://placehold.it/15/ff00
 Shinseiki Evangelion: Typing Hokan Keikaku | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Shirotsumesouwa: Episode of the Clovers | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Shutokou Battle 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
-Silent Scope | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |
+Silent Scope | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/28/2017-[Build](v1.0.0-80-gb8b5857)
 Silver | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
 Simple 2000 Series DC Vol.01: Bitter Sweet Fools: The Renai Adventure | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/16/2017-[Build](v1.0.0-52-g9d873fd )
 Simple 2000 Series DC Vol.02: Natsuiro Celebration: The Renai Simulation | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/16/2017-[Build](v1.0.0-52-g9d873fd )
