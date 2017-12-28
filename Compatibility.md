@@ -700,7 +700,8 @@ Street Fighter III: Double Impact | ![#ebf442](https://placehold.it/15/ebf442/00
 Stunt GP | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RpbQE9IrrJI) | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Stupid Invaders |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#238](https://github.com/inolen/redream/issues/238) | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/0e2a9b563d24dbf054ab4ded2a6994d28c6baac0)
 Sturmwind | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=y9g0ZOz3ZIQ) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
-Suigetsu: Mayoigokoro | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Suigetsu: Mayoigokoro | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/28/2017-[Build](v1.0.0-52-g9d873fd)
+Prismaticallization | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/27/2017-[Build](v1.0.0-75-g95ca5fd)
 Suika | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Sunrise Eiyuutan |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Super Magnetic Neo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=GSkDvJOpN_s)
