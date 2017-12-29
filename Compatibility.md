@@ -42,7 +42,7 @@ Air | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/1
 Airforce Delta |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Akihabara Dennou-gumi Pata Pies! | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken. Related issue: [#263](https://github.com/inolen/redream/issues/263)| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Alabama Meets Will Vi | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Alice's Mom's Rescue | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
+Alice's Mom's Rescue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Alien Front Online |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Alone in the Dark - The New Nightmare |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Angel Present | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=i-_YHKvkpb4) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
@@ -71,7 +71,7 @@ Biohazard Code: Veronica Kanzenban | ![#3fef2f](https://placehold.it/15/3fef2f/0
 Black/Matrix Advanced | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
 Blue Stinger |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=81cxMyIg8nM)
 Blue-Sky-Blue: Sora o Mau Tsubasa | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Boko Yume no Tatsujin | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Boko Yume no Tatsujin | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Boku Doraemon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Boku no Tennis Jinsei | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Boku to, Bokura no Natsu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
@@ -121,7 +121,7 @@ Cool Cool Toon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playab
 Cool Herders | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Cosmic Smash | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
-Crazy Taxi 1|![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes after dropping off the first passenger
+Crazy Taxi 1| ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Crazy Taxi 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=oI730FQt8hk)
 Culdcept Second | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Cyber Troopers Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.4 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Xnmf90-NcAA) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
@@ -217,11 +217,11 @@ Extra Cawaii! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playabl
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 F1 Racing Championship | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MACL not implemented
-F1 World Grand Prix (Europe) |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Starts, but 'invalid interrupt type. core dumped' when pushing A at the beginning of a race.
-F1 World Grand Prix II (Europe) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Glitches in menu and in game. Bad sound.
+F1 World Grand Prix (Europe) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
+F1 World Grand Prix II (Europe) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 F355 Challenge |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) sh4_mmu_utlb_sync memory mapping not supported. sh4_ccn_reset. TRAPA not implemented [#85](https://github.com/inolen/redream/issues/85)
 Fast Striker |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Fatal Fury: Mark of the Wolves | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Fatal Fury: Mark of the Wolves | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Fighting Force 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fighting Vipers 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fire Pro Wrestling D | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
@@ -242,7 +242,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Gaia Master Kessen! Seikiou Densetsu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
-[Gauntlet Legends](https://segaretro.org/Gauntlet_Legends) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, issues with broken effects and disappearing polys | [video](https://www.youtube.com/watch?v=IUR-vczVifo)
+[Gauntlet Legends](https://segaretro.org/Gauntlet_Legends) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=IUR-vczVifo)
 Generator Vol. 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Get!! Colonies | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 [Ghost Blade](https://segaretro.org/Ghost_Blade) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
@@ -403,8 +403,8 @@ Marionette Company 2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) 
 Marionette Handler | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Marionette Handler 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Mars Matrix | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Inconsistent framerate | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-Marvel vs. Capcom 2: New Age of Heroes| ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Playable until the 2nd stage [#81](https://github.com/inolen/redream/issues/81)
-Marvel vs. Capcom: Clash of Super Heroes | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Marvel vs. Capcom 2: New Age of Heroes| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
+Marvel vs. Capcom: Clash of Super Heroes | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Mat Hoffman's Pro BMX | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Max Steel Covert Missions | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-71-g15b4d8c)
 Maximum Pool | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -647,7 +647,7 @@ Seventh Cross Evolution | ![#ff0000](https://placehold.it/15/ff0000/000000?text=
 Seventh Cross F.I.D. | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Shadow Man | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RjZvTa1yajo) | 10/26/2017-[Build](https://github.com/inolen/redream/commit/1ce904f5a9104b1fedf67c8ee46410925d130457)
 Shanghai Dynasty | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Shenmue |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts. Related issue: [#118](https://github.com/inolen/redream/issues/118) | | 11/07/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Shenmue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Shenmue II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 Shikigami no Shiro II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Shin Honkaku Hanafuda |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
@@ -656,7 +656,7 @@ The Shinri Game | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playa
 Shinseiki Evangelion: Ayanami Ikusei Keikaku | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Shinseiki Evangelion: Typing E-Keikaku | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Shinseiki Evangelion: Typing Hokan Keikaku | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Shirotsumesouwa: Episode of the Clovers | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Shirotsumesouwa: Episode of the Clovers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Shutokou Battle 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Silent Scope | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/28/2017-[Build](v1.0.0-80-gb8b5857)
 Silver | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
