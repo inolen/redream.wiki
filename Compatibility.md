@@ -438,7 +438,7 @@ Ms. Pac-Man Maze Madness |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=
 MTV Sports: Skateboarding Featuring Andy McDonald | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Musapey no Choco Marker | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 My Merry May |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-My Merry Maybe | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+My Merry Maybe | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 
 
 ### N
@@ -586,7 +586,7 @@ Record of Lodoss War | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) 
 Red Dog: Superior Firepower | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Redux: Dark Matters | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/26/2017-[Build](v1.0.0-75-g95ca5fd)
 Reel Fishing: Wild | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
-Renai Chu! Happy Perfect | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Renai Chu! Happy Perfect | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Rent A Hero No.1 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Resident Evil 2 |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Resident Evil 3: Nemesis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=1ltzr3fZ_bI) | 11/19/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
@@ -805,7 +805,7 @@ Who Wants to Be a Millionaire? | ![#ff0000](https://placehold.it/15/ff0000/00000
 Who Wants to Beat Up a Millionaire | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Wild Metal | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Wind and Water: Puzzle Battles | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Wind: A Breath of Heart | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Wind: A Breath of Heart | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Winning Post 4 Program 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 World Neverland 2 Plus: Pluto Kyouwakoku Monogatari | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
 World Neverland Plus: Orurudo Oukoku Monogatari | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
