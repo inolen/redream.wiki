@@ -581,7 +581,7 @@ Razor Freestyle Scooter | ![#000000](https://placehold.it/15/000000/000000?text=
 Re-Volt |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable. |[video](https://www.youtube.com/watch?v=9tfEgRPUsj0)
 Ready 2 Rumble Boxing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Ready 2 Rumble Boxing Round 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
-Real Sound: Kaze no Regret | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Real Sound: Kaze no Regret | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Record of Lodoss War | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=YaTlm49i04s) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/3ebfbe47cc8f59befc199312f77d75ae526e1985)
 Red Dog: Superior Firepower | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Redux: Dark Matters | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/26/2017-[Build](v1.0.0-75-g95ca5fd)
@@ -797,7 +797,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Wacky Races |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable. | [Video.](https://www.youtube.com/watch?v=j1uHQLvQ_4A)
 [Walt Disney World Quest: Magical Racing Tour](https://segaretro.org/Walt_Disney_World_Quest:_Magical_Racing_Tour) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, but very bad sound. | [Video.](https://www.youtube.com/watch?v=Ra0lwR0mi8M)
-Weakness Hero Torauman DC | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Weakness Hero Torauman DC | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Web Mystery: Yochimu Wo Miru Neko | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Wetrix+ | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 What's Shenmue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/16/2017-[Build](v1.0.0-52-g9d873fd )
