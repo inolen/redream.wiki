@@ -18,7 +18,7 @@
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 [4x4 Evolution](https://segaretro.org/4x4_Evolution) |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
-[4 Wheel Thunder](https://segaretro.org/4_Wheel_Thunder) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable.| ![4 Wheel Thunder](https://user-images.githubusercontent.com/14124836/27444630-3b8c20ba-5777-11e7-8e04-615eabf744d2.png) [video](https://www.youtube.com/watch?v=synTIuG3WYk) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
+[4 Wheel Thunder](https://segaretro.org/4_Wheel_Thunder) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| ![4 Wheel Thunder](https://user-images.githubusercontent.com/14124836/27444630-3b8c20ba-5777-11e7-8e04-615eabf744d2.png) [video](https://www.youtube.com/watch?v=synTIuG3WYk) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 [18 Wheeler: American Pro Trucker](https://segaretro.org/18_Wheeler:_American_Pro_Trucker) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 [21: Two One](https://segaretro.org/21:_Two_One) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 [90 Minutes - Sega Championship Football](https://segaretro.org/90_Minutes:_Sega_Championship_Football) |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts slowly, playable, but some glitches, bad sound. | ![90 minutes - sega championship football](https://user-images.githubusercontent.com/14124836/29220097-580cd206-7eba-11e7-8bee-d1415acd96bb.png)[Video.](https://www.youtube.com/watch?v=O5-NTEnK-hk)
@@ -91,7 +91,7 @@ Caesars Palace 2000: Millennium Gold Edition |![#ff0000](https://placehold.it/15
 Cafe Little Wish |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Canary: Kono Omoi o Uta ni Nosete|![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Candy Stripe: Minarai Tenshi|![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
-Cannon Spike | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable. | [Video](https://www.youtube.com/watch?v=5zVdEiWsEWs)
+Cannon Spike | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [Video](https://www.youtube.com/watch?v=5zVdEiWsEWs)
 Canvas: Sepia Iro no Motif | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Capcom vs. SNK 2 Millionaire Fighting 2001 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Capcom vs. SNK Millennium Fight 2000 Pro | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -157,7 +157,7 @@ Dino Crisis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|
 Disney's 102 Dalmatians: Puppies to the Rescue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, some flickering, sound not very good.
 Disney's Dinosaur | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Disney's Donald Duck: Goin' Quackers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-[Disney/Pixar's Buzz Lightyear of Star Command](https://segaretro.org/Disney/Pixar%27s_Buzz_Lightyear_of_Star_Command) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable. | [Videos.](https://www.youtube.com/watch?v=X2jsktdV3NQ)
+[Disney/Pixar's Buzz Lightyear of Star Command](https://segaretro.org/Disney/Pixar%27s_Buzz_Lightyear_of_Star_Command) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [Videos.](https://www.youtube.com/watch?v=X2jsktdV3NQ)
 Disney/Pixar's Toy Story 2: Buzz Lightyear to the Rescue! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Divi-Dead| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Doguu Senki: Haou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
@@ -504,7 +504,7 @@ Ogami Ichiro Funtouki: Sakura Taisen Kayou Show "Benitokage" Yori | ![#ebf442](h
 Omikron: The Nomad Soul | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Omoide ni Kawaru Kimi: Memories Off | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Ooga Booga |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
-Orange Pocket: Cornet | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Orange Pocket: Cornet | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Oukahouzin: Ouka Sakishi Toki | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 Outtrigger |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
 
@@ -577,8 +577,8 @@ Radirgy | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [v
 Railroad Tycoon II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Rainbow Cotton | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=ow1rb0op6Oc) | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Rayman 2 | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable, crashes at the very beginning of the game : Unsupported tcw pixel format 4
-Razor Freestyle Scooter | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Re-Volt |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable. |[video](https://www.youtube.com/watch?v=9tfEgRPUsj0)
+Razor Freestyle Scooter | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
+Re-Volt |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable|[video](https://www.youtube.com/watch?v=9tfEgRPUsj0)
 Ready 2 Rumble Boxing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Ready 2 Rumble Boxing Round 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Real Sound: Kaze no Regret | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
@@ -784,7 +784,7 @@ Vermilion Desert | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Star
 Vigilante 8: Second Offense | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=n2hX5Lo4cs4)
 Virtua Athlete 2K | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Virtua Cop 2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Virtua Fighter 3TB | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable. | [video](https://www.youtube.com/watch?v=PWMrli0T-r8)
+Virtua Fighter 3TB | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=PWMrli0T-r8)
 Virtua Striker 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Virtua Tennis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Virtua Tennis 2 |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+)  Glitches in menus. Micro-freezes in game. Almost playable. | ![Virtua Tennis 2](https://user-images.githubusercontent.com/14124836/28360648-5f796c62-6c76-11e7-9fa3-d2b0ecad8d4c.png) [Video.](https://www.youtube.com/watch?v=C5j48LZepI8)
@@ -795,7 +795,7 @@ Visual Park | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Wacky Races |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable. | [Video.](https://www.youtube.com/watch?v=j1uHQLvQ_4A)
+Wacky Races |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable| [Video.](https://www.youtube.com/watch?v=j1uHQLvQ_4A)
 [Walt Disney World Quest: Magical Racing Tour](https://segaretro.org/Walt_Disney_World_Quest:_Magical_Racing_Tour) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, but very bad sound. | [Video.](https://www.youtube.com/watch?v=Ra0lwR0mi8M)
 Weakness Hero Torauman DC | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Web Mystery: Yochimu Wo Miru Neko | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
