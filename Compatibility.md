@@ -355,7 +355,7 @@ Kidou Senkan Nadesico: Nadesico the Mission | ![#000000](https://placehold.it/15
 Kidou Senshi Gundam: Giren no Yabou - Zeon no Keifu | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Kidou Senshi Gundam: Renpou vs. Zeon & DX | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Kimi ga Nozomu Eien | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-The King of Fighters 2000 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+The King of Fighters 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 The King of Fighters 2001 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The King of Fighters 2002 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The King of Fighters: Dream Match 1999 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -380,7 +380,7 @@ Langrisser Millennium | ![#000000](https://placehold.it/15/000000/000000?text=+)
 The Last Blade 2: Heart of the Samurai | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/13/2018-[Build](v1.0.0-125-gf1a0fe2)
 Last Hope | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts | | 01/13/2018-[Build](v1.0.0-125-gf1a0fe2)
 Le Mans 24 Hours | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/13/2018-[Build](v1.0.0-125-gf1a0fe2)
-Legacy of Kain: Soul Reaver | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) After the intro prerendered cutscene, the emulator closes |
+Legacy of Kain: Soul Reaver | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/17/2018-[Build](v1.1.0)
 Looney Tunes: Space Race | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=1uEYIyXfOs8) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Love Hina: Smile Again | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/a8a130ebfa89468320472f50162376fdb034fbe0)
 Love Hina: Totsuzen no Engage Happening | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
@@ -403,7 +403,7 @@ Marionette Company | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Br
 Marionette Company 2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Marionette Handler | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Marionette Handler 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Mars Matrix | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) More or less playable. Inconsistent framerate | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
+Mars Matrix | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/17/2018-[Build](v1.1.0)
 Marvel vs. Capcom 2: New Age of Heroes| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Marvel vs. Capcom: Clash of Super Heroes | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Mat Hoffman's Pro BMX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.0.0-136-g84d98c9)
@@ -456,14 +456,14 @@ NBA 2K1 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/
 NBA 2K2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 NBA Hoopz | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 NBA Showtime: NBA on NBC | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
-NCAA College Football 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+NCAA College Football 2K2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |  01/17/2018-[Build](v1.1.0)
 Neo Golden Logres | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/10/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 NEO XYX |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Neppachi II @VPACHI: CR Harenchi Gauken | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
-Neppachi III @VPACHI: CR Dokonjou Gaeru 2 - CR Dokonjou Gaeru H | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Neppachi IV @VPACHI: CR Ah! Hanano Ouendan 3 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Neppachi III @VPACHI: CR Dokonjou Gaeru 2 - CR Dokonjou Gaeru H | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
+Neppachi IV @VPACHI: CR Ah! Hanano Ouendan 3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 Neppachi V @VPACHI: CR Monster House | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
-Neppachi VI @VPACHI: CR Otakara Tankentai | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Neppachi VI @VPACHI: CR Otakara Tankentai | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 Neppachi: 10-ren Chan de Las Vegas Ryokou | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Net de Para: Nekosogi Paradise |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Net Versus Chess |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -479,7 +479,7 @@ Never 7: The End of Infinity | ![#3fef2f](https://placehold.it/15/3fef2f/000000?
 The Next Tetris: On-Line Edition | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 NFL 2K | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 NFL 2K1 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
-NFL 2K2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+NFL 2K2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/17/2018-[Build](v1.1.0)
 NFL Blitz 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 NFL Blitz 2001 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 NFL QB Club 2001 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -598,7 +598,7 @@ The Ring: Terror's Realm | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text
 Rippin' Riders | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Roadsters |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Roommania 203 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Roommate Asami: Okusama ha Joshikousei - Director's Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Roommate Asami: Okusama ha Joshikousei - Director's Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) = Playable| | 01/17/2018-[Build](v1.1.0)
 Roommate Novel: Satou Yuka | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 Run=Dim as Black Soul | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Rune Caster | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
@@ -666,7 +666,7 @@ Simple 2000 Series DC Vol.02: Natsuiro Celebration: The Renai Simulation | ![#ff
 Simple 2000 Series DC Vol.03: Fureai: The Renai Simulation | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Simple 2000 Series DC Vol.04: Okaeritsu!: The Renai Adventure | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sister Princess Premium Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
-Skies of Arcadia | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Skies of Arcadia | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/17/2018-[Build](v1.1.0)
 Slave Zero | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Sno-Cross Championship Racing |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Snow | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (close the emulator after the intro)| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -731,8 +731,8 @@ Tantei Shinshi Dash! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) 
 Taxi 2: Le Jeu | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Tech Romancer | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Tee Off |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
-Tenohira wo, Taiyou Ni | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Tentama: 1st Sunny Side | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
+Tenohira wo, Taiyou Ni | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/17/2018-[Build](v1.1.0)
+Tentama: 1st Sunny Side | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/13/2017-[Build](v1.0.0-38-g4c4bf71)
 Test Drive 6 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=0WpMenzfcA8) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Tetris 4D | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
 Time Stalkers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=eSKW_dqq_UE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
