@@ -613,7 +613,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Sakura Momoko Gekijou: Coji Coji |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#255](https://github.com/inolen/redream/issues/255)| | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Sakura Taisen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Sakura Taisen 2: Kimi, Shinitamou Koto Nakare | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
-Sakura Taisen 3: Paris wa Moeteiru ka | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sakura Taisen 3: Paris wa Moeteiru ka | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 Sakura Taisen 4: Koi Seyo, Otome | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sakura Taisen Complete Box | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Sakura Taisen Kinematron Hanagumi Mail | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
