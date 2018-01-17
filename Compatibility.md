@@ -391,7 +391,7 @@ Love Hina: Totsuzen no Engage Happening | ![#3fef2f](https://placehold.it/15/3fe
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 Maboroshi Tsukiyo |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/a8a130ebfa89468320472f50162376fdb034fbe0)
-Macross M3 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Macross M3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 MagForce Racing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Magic: The Gathering | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 Mahjong Taikai II Special | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
