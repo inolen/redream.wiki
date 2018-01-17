@@ -106,7 +106,7 @@ Championship Surfer | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) B
 Chaos Field | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/16/2018-[Build](v1.0.0)
 Charge 'N Blast | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Cherry Blossom | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
-Chicken Run | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Starts, in game
+Chicken Run | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 Chocolat: Maid Cafe "Curio" | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Chou Hatsumei Boy Kani Pan: Bousou Roboto no Nazo!? | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Christmas Seaman: Omoi o Tsutaeru Mou Hitotsu no Houhou | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
@@ -356,7 +356,7 @@ Kidou Senshi Gundam: Giren no Yabou - Zeon no Keifu | ![#000000](https://placeho
 Kidou Senshi Gundam: Renpou vs. Zeon & DX | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Kimi ga Nozomu Eien | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The King of Fighters 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
-The King of Fighters 2001 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+The King of Fighters 2001 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 The King of Fighters 2002 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The King of Fighters: Dream Match 1999 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The King of Fighters: Evolution | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=NI75djc0xqE)
