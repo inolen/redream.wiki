@@ -282,7 +282,7 @@ Guru Guru Onsen 3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Pla
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Hanagumi Taisen Columns 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
+Hanagumi Taisen Columns 2 | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/22/2018-[Build](v1.1.0-10-g137db00)
 Happy Breeding |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Happy Lesson |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Happy Lesson: First Lesson | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
@@ -290,7 +290,7 @@ Harusame Youbi | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playab
 Headhunter | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable |[video](https://www.youtube.com/watch?v=a-EdONdA2Nk) | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Heavy Metal Geomatrix |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/06/2017-[Build](v1.0.0-106-g8329afc)
 Heisei Mahjong Sou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
-Hello Kitty no 'Otonaru' Mail |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable, hangs after booting|| 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Hello Kitty no 'Otonaru' Mail |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken|| 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Hello Kitty no Garden Panic |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Hello Kitty no Lovely Fruit Park |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Hello Kitty no Magical Block| ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
@@ -357,7 +357,7 @@ Kidou Senshi Gundam: Renpou vs. Zeon & DX | ![#000000](https://placehold.it/15/0
 Kimi ga Nozomu Eien | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The King of Fighters 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 The King of Fighters 2001 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
-The King of Fighters 2002 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+The King of Fighters 2002 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-10-g137db00)
 The King of Fighters: Dream Match 1999 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The King of Fighters: Evolution | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=NI75djc0xqE)
 KISS Psycho Circus: The Nightmare Child | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
