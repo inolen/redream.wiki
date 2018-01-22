@@ -335,7 +335,7 @@ Jet Set Radio| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Jikkyou Powerful Pro Yakyuu Dreamcast Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Jimmy White's 2: Cueball |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Jinsei Game for Dreamcast | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
-Jissen Pachi-Slot Hisshouhou! @VPACHI: Kongdom | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Jissen Pachi-Slot Hisshouhou! @VPACHI: Kongdom | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-10-g137db00)
 JoJo's Bizarre Adventure | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=-u47plu6kA0)
 JRA PAT for Dreamcast | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 July | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -352,13 +352,13 @@ Kao the Kangaroo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Play
 Karous | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=0TiFWj2F-fE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Kaze no Uta | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Kidou Senkan Nadesico: Nadesico the Mission | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Kidou Senshi Gundam: Giren no Yabou - Zeon no Keifu | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Kidou Senshi Gundam: Giren no Yabou - Zeon no Keifu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-10-g137db00)
 Kidou Senshi Gundam: Renpou vs. Zeon & DX | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Kimi ga Nozomu Eien | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The King of Fighters 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 The King of Fighters 2001 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 The King of Fighters 2002 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-10-g137db00)
-The King of Fighters: Dream Match 1999 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+The King of Fighters: Dream Match 1999 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-10-g137db00)
 The King of Fighters: Evolution | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=NI75djc0xqE)
 KISS Psycho Circus: The Nightmare Child | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Kita e. Photo Memories | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
