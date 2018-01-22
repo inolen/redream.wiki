@@ -170,7 +170,7 @@ Doricatch Series: Gaia | ![#000000](https://placehold.it/15/000000/000000?text=+
 Doricatch Series: Land Cruiser 100/Cygnus | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Dousoukai 2 Again & Refrain | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Draconus Cult of the Wyrm | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=dIOy8eEeqOE) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
-Dragon Riders: Chronicles of Pern | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Dragon Riders: Chronicles of Pern | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
 DreamParaPara | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Dreamstudio | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Ducati World Racing Challenge |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -533,7 +533,7 @@ Planet Ring | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |
 Plasma Sword: Nightmare of Bilstein |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| [video](https://www.youtube.com/watch?v=IXtewz_A2zw) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/5e35a2649fc626378e3336f542fe7152925cdf15)
 Plus Plum | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Pocke-Kano: Yumi-Shizuka-Fumio | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
-POD 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+POD 2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
 Pop'n Music | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Pop'n Music 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Pop'n Music 3 Append Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -614,7 +614,7 @@ Sakura Momoko Gekijou: Coji Coji |![#f03c15](https://placehold.it/15/f03c15/0000
 Sakura Taisen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Sakura Taisen 2: Kimi, Shinitamou Koto Nakare | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Sakura Taisen 3: Paris wa Moeteiru ka | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
-Sakura Taisen 4: Koi Seyo, Otome | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sakura Taisen 4: Koi Seyo, Otome | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
 Sakura Taisen Complete Box | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Sakura Taisen Kinematron Hanagumi Mail | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
 Sakura Taisen Online | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
