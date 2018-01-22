@@ -40,7 +40,7 @@ After...: Wasureenu Kizuna | ![#ff0000](https://placehold.it/15/ff0000/000000?te
 Aikagi: Hidamari to Kanojo no Heyagi | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Air | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Airforce Delta |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
-Akihabara Dennou-gumi Pata Pies! | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken. Related issue: [#263](https://github.com/inolen/redream/issues/263)| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
+Akihabara Dennou-gumi Pata Pies! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
 Alabama Meets Will Vi | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Alice's Mom's Rescue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Alien Front Online |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
@@ -100,7 +100,7 @@ Card of Destiny: Hikari to Yami no Tougousha | ![#ff0000](https://placehold.it/1
 Cardcaptor Sakura: Tomoyo no Video Daisakusen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Carrier | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Castle Fantasia Seima Taisen | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Cave Story | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Cave Story | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 01/22/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Centipede | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Championship Surfer | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Chaos Field | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/16/2018-[Build](v1.0.0)
@@ -520,7 +520,7 @@ Pachinko no Dendou CR Nanashi | ![#000000](https://placehold.it/15/000000/000000
 Pandora no Yume | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=irKz5kv5tis) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Panzer Front | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=qn2dNrn0ey4) | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a) 
 Patisserie na Nyanko: Hatsukoi wa Ichigo Aji | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Pen Pen TriIceLon | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
+Pen Pen TriIceLon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
 Pen Pen TriIceLon Tentou Taikenban | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Phantasy Star Online |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Phantasy Star Online Ver. 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.0.0-136-g84d98c9)
@@ -616,7 +616,7 @@ Sakura Taisen 2: Kimi, Shinitamou Koto Nakare | ![#3fef2f](https://placehold.it/
 Sakura Taisen 3: Paris wa Moeteiru ka | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 Sakura Taisen 4: Koi Seyo, Otome | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Sakura Taisen Complete Box | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
-Sakura Taisen Kinematron Hanagumi Mail | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Sakura Taisen Kinematron Hanagumi Mail | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
 Sakura Taisen Online | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Samba de Amigo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 Samba de Amigo Ver.2000 |  ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
