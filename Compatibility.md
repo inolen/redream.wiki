@@ -116,13 +116,13 @@ Close to: Inori no Oka |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)
 Coaster Works | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/16/2018-[Build](v1.0.0)
 Comic Party | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Confidential Mission | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Conflict Zone | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Freezes
+Conflict Zone | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/21/2018-[Build](v1.1.0-12-g2aea7af)
 Cool Cool Toon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nraehACEihk) |11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Cool Herders | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Cosmic Smash | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Crazy Taxi 1| ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
-Crazy Taxi 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=oI730FQt8hk)
+Crazy Taxi 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | |
 Culdcept Second | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Cyber Troopers Virtual-On: Oratorio Tangram M.S.B.S. Ver. 5.4 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Xnmf90-NcAA) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
 
@@ -155,7 +155,7 @@ DeSpiria | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 
 Di Gi Charat Fantasy | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Digital Keiba Shinbun: My Trackman | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Dino Crisis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
-Disney's 102 Dalmatians: Puppies to the Rescue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, some flickering, sound not very good.
+Disney's 102 Dalmatians: Puppies to the Rescue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 Disney's Dinosaur | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Disney's Donald Duck: Goin' Quackers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 [Disney/Pixar's Buzz Lightyear of Star Command](https://segaretro.org/Disney/Pixar%27s_Buzz_Lightyear_of_Star_Command) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [Videos.](https://www.youtube.com/watch?v=X2jsktdV3NQ)
@@ -182,7 +182,7 @@ Dynamite Cop | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Ecco the Dolphin: Defender of the Future |![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) In game, lots of glitches.| ![capture du 2017-06-24 09-18-18](https://user-images.githubusercontent.com/14124836/27506686-3e0e24e4-58be-11e7-9142-7442268bb270.png)
+Ecco the Dolphin: Defender of the Future | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/21/2018-[Build](v1.1.0-12-g2aea7af)
 ECW Anarchy Rulz | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Starts, in game, many glitches
 ECW Hardcore Revolution | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Eisei Meijin III: Game Creator Yoshimura Nobuhiro no Zunou | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE)| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
@@ -270,7 +270,7 @@ The Grinch | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| 
 Guilty Gear X| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Gunbird 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=ua32TH62ic8)
 Gundam Battle Online | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Gundam Side Story 0079: Rise from the Ashes | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Gundam Side Story 0079: Rise from the Ashes | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/21/2018-[Build](v1.1.0-12-g2aea7af)
 Gundam Side Story 0079: Rise from the Ashes Premium Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 GunLord | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken
 Gunspike | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
