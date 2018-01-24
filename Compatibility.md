@@ -426,7 +426,7 @@ Missing Parts: The Tantei Stories | ![#3fef2f](https://placehold.it/15/3fef2f/00
 Missing Parts 2: The Tantei Stories | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Missing Parts 3: The Tantei Stories | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Mizu Iro | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
-Moekan | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Moekan | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/24/2018-[Build](v1.1.0-13-g1ca3f0c)
 Moero! Justice Gakuen Tentou Taikenban | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 MoHo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Monaco Grand Prix |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 
