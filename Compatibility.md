@@ -202,7 +202,7 @@ ESPN NBA 2Night | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broke
 European Super League | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Eve Zero Kanzenban: Ark of the Matter | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Ever 17: the out of infinity | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
-Ever 17: the out of infinity: Premium Edition | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Ever 17: the out of infinity: Premium Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 Evil Dead: Hail to the King |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Evil Twin: Cyprien's Chronicles | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Q5g2w3-HiAs) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Evolution 2: Far Off Promise | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
@@ -464,7 +464,7 @@ Neppachi III @VPACHI: CR Dokonjou Gaeru 2 - CR Dokonjou Gaeru H | ![#3fef2f](htt
 Neppachi IV @VPACHI: CR Ah! Hanano Ouendan 3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 Neppachi V @VPACHI: CR Monster House | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 Neppachi VI @VPACHI: CR Otakara Tankentai | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
-Neppachi: 10-ren Chan de Las Vegas Ryokou | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Neppachi: 10-ren Chan de Las Vegas Ryokou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 Net de Para: Nekosogi Paradise |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Net Versus Chess |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Net Versus Gomoku Narabe to Renju | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -491,7 +491,7 @@ Nihon Pro Mahjong Renmei Kounin: Tetsuman Menkyokaiden | ![#ff0000](https://plac
 Nijuuei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Nishikaze no Rhapsody | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Nobunaga no Yabou: Reppuden | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Nobunaga no Yabou: Shouseiroku with Power-Up Kit | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Nobunaga no Yabou: Shouseiroku with Power-Up Kit | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 Nomura Home Trade | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 
 
@@ -521,7 +521,7 @@ Pandora no Yume | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playa
 Panzer Front | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=qn2dNrn0ey4) | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a) 
 Patisserie na Nyanko: Hatsukoi wa Ichigo Aji | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pen Pen TriIceLon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
-Pen Pen TriIceLon Tentou Taikenban | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pen Pen TriIceLon Tentou Taikenban | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 Phantasy Star Online |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Phantasy Star Online Ver. 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.0.0-136-g84d98c9)
 Pia Carrot e Youkoso!! 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
@@ -536,12 +536,12 @@ Pocke-Kano: Yumi-Shizuka-Fumio | ![#3fef2f](https://placehold.it/15/3fef2f/00000
 POD 2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
 Pop'n Music | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Pop'n Music 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
-Pop'n Music 3 Append Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Pop'n Music 4 Append Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pop'n Music 3 Append Disc | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
+Pop'n Music 4 Append Disc | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 Power Jet Racing 2001 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Power Stone | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Power Stone 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=ppihTTIhKv0)
-Power Stone Tentou Taikenban | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Power Stone Tentou Taikenban | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 Prince of Persia: Arabian Nights | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Princess Holiday: Korogaru Ringotei Senyaichiya
 Princess Maker Collection | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
