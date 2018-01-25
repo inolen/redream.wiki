@@ -118,7 +118,7 @@ Comic Party | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|
 Confidential Mission | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Conflict Zone | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/21/2018-[Build](v1.1.0-12-g2aea7af)
 Cool Cool Toon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nraehACEihk) |11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
-Cool Herders | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
+Cool Herders | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Cosmic Smash | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Crazy Taxi 1| ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
@@ -208,7 +208,7 @@ Evil Twin: Cyprien's Chronicles | ![#3fef2f](https://placehold.it/15/3fef2f/0000
 Evolution 2: Far Off Promise | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Evolution: The World of Sacred Device | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=cjeJMwPmSYo)
 Exhibition of Speed | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Starts, in game
-Exodus Guilty Neos | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
+Exodus Guilty Neos | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Expendable | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7Ok2RjDi82I)
 Extra Cawaii! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-69-g856aad5)
 
@@ -217,10 +217,10 @@ Extra Cawaii! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playabl
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-F1 Racing Championship | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MACL not implemented
+F1 Racing Championship | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 
 F1 World Grand Prix (Europe) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 F1 World Grand Prix II (Europe) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
-F355 Challenge |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) sh4_mmu_utlb_sync memory mapping not supported. sh4_ccn_reset. TRAPA not implemented [#85](https://github.com/inolen/redream/issues/85)
+F355 Challenge | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
 Fast Striker |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fatal Fury: Mark of the Wolves | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.0.0-136-g84d98c9)
 Fighting Force 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -246,7 +246,7 @@ Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou! | ![#3fef2f](https://placehold.i
 [Gauntlet Legends](https://segaretro.org/Gauntlet_Legends) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=IUR-vczVifo)
 Generator Vol. 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Get!! Colonies | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-[Ghost Blade](https://segaretro.org/Ghost_Blade) | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Check failed: sh4->CCR->ORA == 1u
+[Ghost Blade](https://segaretro.org/Ghost_Blade) | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
 Giant Gram 2000: Zen Nihon Pro Wres 3 Eikou no Yuushatachi |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 Giant Gram: Zen Nihon Pro Wres 2 in Nihon Budoukan | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 [Giant Killers](https://segaretro.org/Giant_Killers) | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -458,7 +458,7 @@ NBA Hoopz | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 1
 NBA Showtime: NBA on NBC | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 NCAA College Football 2K2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |  01/17/2018-[Build](v1.1.0)
 Neo Golden Logres | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/10/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-NEO XYX |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
+NEO XYX | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Neppachi II @VPACHI: CR Harenchi Gauken | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 Neppachi III @VPACHI: CR Dokonjou Gaeru 2 - CR Dokonjou Gaeru H | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 Neppachi IV @VPACHI: CR Ah! Hanano Ouendan 3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
@@ -504,10 +504,10 @@ O.to.i.Re: Dreamcast Sequencer | ![#3fef2f](https://placehold.it/15/3fef2f/00000
 Ogami Ichiro Funtouki: Sakura Taisen Kayou Show "Benitokage" Yori | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Omikron: The Nomad Soul | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Omoide ni Kawaru Kimi: Memories Off | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Ooga Booga |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
+Ooga Booga | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
 Orange Pocket: Cornet | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Oukahouzin: Ouka Sakishi Toki | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
-Outtrigger |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) MMU not currently supported [#85](https://github.com/inolen/redream/issues/85)
+Outtrigger | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
 
 ### P
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -699,7 +699,7 @@ Street Fighter Alpha 3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+
 Street Fighter III: 3rd Strike | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable  | [video](https://www.youtube.com/watch?v=YcxZYcs0iNU)
 Street Fighter III: Double Impact | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/16/2018-[Build](v1.0.0)
 Stunt GP | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RpbQE9IrrJI) | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
-Stupid Invaders |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#238](https://github.com/inolen/redream/issues/238) | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/0e2a9b563d24dbf054ab4ded2a6994d28c6baac0)
+Stupid Invaders | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/0e2a9b563d24dbf054ab4ded2a6994d28c6baac0)
 Sturmwind | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=y9g0ZOz3ZIQ) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Suigetsu: Mayoigokoro | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/28/2017-[Build](v1.0.0-52-g9d873fd)
 Prismaticallization | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/27/2017-[Build](v1.0.0-75-g95ca5fd)
