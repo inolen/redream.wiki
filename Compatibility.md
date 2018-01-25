@@ -105,7 +105,7 @@ Centipede | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 1
 Championship Surfer | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Chaos Field | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/16/2018-[Build](v1.0.0)
 Charge 'N Blast | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
-Cherry Blossom | ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
+Cherry Blossom | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Chicken Run | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 Chocolat: Maid Cafe "Curio" | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Chou Hatsumei Boy Kani Pan: Bousou Roboto no Nazo!? | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -610,7 +610,7 @@ Rush Rush Rally Racing | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Sakura Momoko Gekijou: Coji Coji |![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Not playable. Related issue: [#255](https://github.com/inolen/redream/issues/255)| | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
+Sakura Momoko Gekijou: Coji Coji |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Sakura Taisen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Sakura Taisen 2: Kimi, Shinitamou Koto Nakare | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Sakura Taisen 3: Paris wa Moeteiru ka | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
