@@ -150,7 +150,7 @@ Dengen Tenshi Taisen Mahjong Shangri-La | ![#3fef2f](https://placehold.it/15/3fe
 Denpa Shonenteki Kenshoseikatsu Soft Nasubi no Heya | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Densha de Go! 2: Kousoku-hen 3000 Bandai |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Derby Tsuku 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Derby Tsuku: Derby Ba wo Tsukurou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Derby Tsuku: Derby Ba wo Tsukurou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 DeSpiria | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Di Gi Charat Fantasy | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Digital Keiba Shinbun: My Trackman | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
@@ -244,7 +244,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Gaia Master Kessen! Seikiou Densetsu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 [Gauntlet Legends](https://segaretro.org/Gauntlet_Legends) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=IUR-vczVifo)
-Generator Vol. 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Generator Vol. 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Get!! Colonies | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 [Ghost Blade](https://segaretro.org/Ghost_Blade) | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
 Giant Gram 2000: Zen Nihon Pro Wres 3 Eikou no Yuushatachi |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
@@ -271,7 +271,7 @@ Guilty Gear X| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Gunbird 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable | [video](https://www.youtube.com/watch?v=ua32TH62ic8)
 Gundam Battle Online | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Gundam Side Story 0079: Rise from the Ashes | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/21/2018-[Build](v1.1.0-12-g2aea7af)
-Gundam Side Story 0079: Rise from the Ashes Premium Disc | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Gundam Side Story 0079: Rise from the Ashes Premium Disc | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 GunLord | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken
 Gunspike | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Guru Guru Onsen 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
@@ -350,18 +350,18 @@ Kaitou Apricot | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken
 Kanon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Kao the Kangaroo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=To7TABut45g) | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Karous | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=0TiFWj2F-fE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
-Kaze no Uta | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Kaze no Uta | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Kidou Senkan Nadesico: Nadesico the Mission | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Kidou Senshi Gundam: Giren no Yabou - Zeon no Keifu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-10-g137db00)
 Kidou Senshi Gundam: Renpou vs. Zeon & DX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/24/2018-[Build](v1.1.1-1-g04e1b5f)
-Kimi ga Nozomu Eien | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Kimi ga Nozomu Eien | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 The King of Fighters 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 The King of Fighters 2001 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 The King of Fighters 2002 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-10-g137db00)
 The King of Fighters: Dream Match 1999 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-10-g137db00)
 The King of Fighters: Evolution | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=NI75djc0xqE)
 KISS Psycho Circus: The Nightmare Child | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Kita e. Photo Memories | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Kita e. Photo Memories | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Kita e. White Illumination|![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 10/31/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Kitahei Gold | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Kiteretsu Boy's Gangagan | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
@@ -410,11 +410,11 @@ Mat Hoffman's Pro BMX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)
 Max Steel Covert Missions | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-71-g15b4d8c)
 Maximum Pool | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 MDK 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
-Mei ☆ Puru | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Mei ☆ Puru | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Memories Off 2nd | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Memories Off Complete | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Mercurius Pretty: End of the Century | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
-Merge: Marginal | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Merge: Marginal | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Metal Wolf |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Metropolis Street Racer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Metropolis Street Racer Opel Challenge | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
@@ -424,7 +424,7 @@ Milky Season | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Miss Moonlight | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Missing Parts: The Tantei Stories | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Missing Parts 2: The Tantei Stories | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
-Missing Parts 3: The Tantei Stories | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Missing Parts 3: The Tantei Stories | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Mizu Iro | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Moekan | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/24/2018-[Build](v1.1.0-13-g1ca3f0c)
 Moero! Justice Gakuen Tentou Taikenban | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
@@ -526,7 +526,7 @@ Phantasy Star Online |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) P
 Phantasy Star Online Ver. 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.0.0-136-g84d98c9)
 Pia Carrot e Youkoso!! 2 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pia Carrot e Youkoso!! 2.5 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
-Pia Carrot e Youkoso!! 3 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pia Carrot e Youkoso!! 3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Pier Solar and the Great Architects | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Pizzicato Polka: Ensa Genya | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/24/2018-[Build](v1.1.1-1-g04e1b5f)
 Planet Ring | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
@@ -538,7 +538,7 @@ Pop'n Music | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|
 Pop'n Music 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Pop'n Music 3 Append Disc | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 Pop'n Music 4 Append Disc | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
-Power Jet Racing 2001 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Power Jet Racing 2001 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Power Stone | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Power Stone 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=ppihTTIhKv0)
 Power Stone Tentou Taikenban | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
@@ -547,10 +547,10 @@ Princess Holiday: Korogaru Ringotei Senyaichiya
 Princess Maker Collection | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Prism Heart | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Prismaticallization | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
-Pro Mahjong Kiwame D | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Pro Yakyuu Team de Asobou Net! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Pro Yakyuu Team de Asobou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Pro Yakyuu Team o Tsukurou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pro Mahjong Kiwame D | !![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
+Pro Yakyuu Team de Asobou Net! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
+Pro Yakyuu Team de Asobou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
+Pro Yakyuu Team o Tsukurou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Pro Yakyuu Team o Tsukurou! & Asobou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Pro-Pinball Trilogy | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Project Justice |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|[video](https://www.youtube.com/watch?v=nL3lNgZnyC8)
