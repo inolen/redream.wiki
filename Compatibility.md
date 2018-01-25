@@ -353,7 +353,7 @@ Karous | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [vi
 Kaze no Uta | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Kidou Senkan Nadesico: Nadesico the Mission | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Kidou Senshi Gundam: Giren no Yabou - Zeon no Keifu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-10-g137db00)
-Kidou Senshi Gundam: Renpou vs. Zeon & DX | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Kidou Senshi Gundam: Renpou vs. Zeon & DX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/24/2018-[Build](v1.1.1-1-g04e1b5f)
 Kimi ga Nozomu Eien | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 The King of Fighters 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 The King of Fighters 2001 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
@@ -490,7 +490,7 @@ Nightmare Creatures II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+
 Nihon Pro Mahjong Renmei Kounin: Tetsuman Menkyokaiden | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Nijuuei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Nishikaze no Rhapsody | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Nobunaga no Yabou: Reppuden | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Nobunaga no Yabou: Reppuden | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/24/2018-[Build](v1.1.1-1-g04e1b5f)
 Nobunaga no Yabou: Shouseiroku with Power-Up Kit | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 Nomura Home Trade | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 
@@ -528,7 +528,7 @@ Pia Carrot e Youkoso!! 2 | ![#000000](https://placehold.it/15/000000/000000?text
 Pia Carrot e Youkoso!! 2.5 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Pia Carrot e Youkoso!! 3 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pier Solar and the Great Architects | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
-Pizzicato Polka: Ensa Genya | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pizzicato Polka: Ensa Genya | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/24/2018-[Build](v1.1.1-1-g04e1b5f)
 Planet Ring | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
 Plasma Sword: Nightmare of Bilstein |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| [video](https://www.youtube.com/watch?v=IXtewz_A2zw) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/5e35a2649fc626378e3336f542fe7152925cdf15)
 Plus Plum | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
