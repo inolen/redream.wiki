@@ -351,7 +351,7 @@ Kanon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/
 Kao the Kangaroo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=To7TABut45g) | 11/08/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Karous | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=0TiFWj2F-fE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Kaze no Uta | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
-Kidou Senkan Nadesico: Nadesico the Mission | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Kidou Senkan Nadesico: Nadesico the Mission | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Kidou Senshi Gundam: Giren no Yabou - Zeon no Keifu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-10-g137db00)
 Kidou Senshi Gundam: Renpou vs. Zeon & DX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/24/2018-[Build](v1.1.1-1-g04e1b5f)
 Kimi ga Nozomu Eien | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
