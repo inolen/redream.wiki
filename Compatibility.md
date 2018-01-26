@@ -171,7 +171,7 @@ Doricatch Series: Land Cruiser 100/Cygnus | ![#3fef2f](https://placehold.it/15/3
 Dousoukai 2 Again & Refrain | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Draconus Cult of the Wyrm | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=dIOy8eEeqOE) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
 Dragon Riders: Chronicles of Pern | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
-DreamParaPara | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+DreamParaPara | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/26/2018-[Build](v1.1.1-1-g04e1b5f)
 Dreamstudio | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Ducati World Racing Challenge |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 DUX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
