@@ -514,8 +514,8 @@ Outtrigger | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Pachi-Slot Teiou Dream Slot: Heiwa SP | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Pachi-Slot Teiou Dream Slot: Olympia SP | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pachi-Slot Teiou Dream Slot: Heiwa SP | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/28/2018-[Build](v1.1.1-8-ge6dd0a9)
+Pachi-Slot Teiou Dream Slot: Olympia SP | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/28/2018-[Build](v1.1.1-8-ge6dd0a9)
 Pachinko no Dendou CR Nanashi | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pandora no Yume | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=irKz5kv5tis) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Panzer Front | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=qn2dNrn0ey4) | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a) 
@@ -543,7 +543,7 @@ Power Stone | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Power Stone 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=ppihTTIhKv0)
 Power Stone Tentou Taikenban | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 Prince of Persia: Arabian Nights | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
-Princess Holiday: Korogaru Ringotei Senyaichiya
+Princess Holiday: Korogaru Ringotei Senyaichiya | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/28/2018-[Build](v1.1.1-8-ge6dd0a9)
 Princess Maker Collection | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Prism Heart | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Prismaticallization | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
@@ -652,7 +652,7 @@ Shenmue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 1
 Shenmue II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 Shikigami no Shiro II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Shin Honkaku Hanafuda |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-Shin Nihon Pro Wrestling Toukon Retsuden 4 | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Shin Nihon Pro Wrestling Toukon Retsuden 4 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/28/2018-[Build](v1.1.1-8-ge6dd0a9)
 The Shinri Game | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 Shinseiki Evangelion: Ayanami Ikusei Keikaku | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Shinseiki Evangelion: Typing E-Keikaku | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
