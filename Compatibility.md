@@ -310,7 +310,6 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Illbleed | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=TVlf7hDYCBw) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
 Ikaruga | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=N_EU8zd4wXo) | 11/19/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Idol Janshi wo Tsukucchaou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Imakoso!! Dreamcast with SPECIAL GD!! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Incoming | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=6X-PgbwHaG8) | 11/18/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Industrial Spy: Operation Espionage | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/16/2018-[Build](v1.0.0)
 Inoue Ryouko: Last Scene | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
@@ -491,7 +490,6 @@ Nijuuei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Nishikaze no Rhapsody | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Nobunaga no Yabou: Reppuden | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/24/2018-[Build](v1.1.1-1-g04e1b5f)
 Nobunaga no Yabou: Shouseiroku with Power-Up Kit | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
-Nomura Home Trade | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 
 
 ### O
@@ -518,7 +516,7 @@ Pachi-Slot Teiou Dream Slot: Olympia SP | ![#3fef2f](https://placehold.it/15/3fe
 Pachinko no Dendou CR Nanashi | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Pandora no Yume | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=irKz5kv5tis) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Panzer Front | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=qn2dNrn0ey4) | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a) 
-Patisserie na Nyanko: Hatsukoi wa Ichigo Aji | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Patisserie na Nyanko: Hatsukoi wa Ichigo Aji | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
 Pen Pen TriIceLon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
 Pen Pen TriIceLon Tentou Taikenban | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 Phantasy Star Online |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
@@ -649,7 +647,7 @@ Seventh Cross F.I.D. | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) 
 Shadow Man | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RjZvTa1yajo) | 10/26/2017-[Build](https://github.com/inolen/redream/commit/1ce904f5a9104b1fedf67c8ee46410925d130457)
 Shanghai Dynasty | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Shenmue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
-Shenmue II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
+Shenmue II | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/29/2017-[Build](v1.1.1-8-ge6dd0a9)
 Shikigami no Shiro II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Shin Honkaku Hanafuda |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Shin Nihon Pro Wrestling Toukon Retsuden 4 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/28/2018-[Build](v1.1.1-8-ge6dd0a9)
@@ -670,7 +668,7 @@ Skies of Arcadia | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Star
 Slave Zero | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Sno-Cross Championship Racing |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Snow | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (close the emulator after the intro)| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Soccer Tsuku Tokudaigou 2: J.League Pro Soccer Club o Tsukurou! | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Soccer Tsuku Tokudaigou 2: J.League Pro Soccer Club o Tsukurou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
 Soccer Tsuku Tokudaigou: J.League Pro Soccer Club o Tsukurou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
 Soldier of Fortune | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-ge8e0afe)
 Sonic Adventure | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
