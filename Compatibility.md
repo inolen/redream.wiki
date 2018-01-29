@@ -208,7 +208,7 @@ Evil Twin: Cyprien's Chronicles | ![#3fef2f](https://placehold.it/15/3fef2f/0000
 Evolution 2: Far Off Promise | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Evolution: The World of Sacred Device | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=cjeJMwPmSYo)
 Exhibition of Speed | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Starts, in game
-Exodus Guilty Neos | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
+Exodus Guilty Neos | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
 Expendable | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7Ok2RjDi82I)
 Extra Cawaii! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-69-g856aad5)
 
@@ -513,7 +513,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Pachi-Slot Teiou Dream Slot: Heiwa SP | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/28/2018-[Build](v1.1.1-8-ge6dd0a9)
 Pachi-Slot Teiou Dream Slot: Olympia SP | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/28/2018-[Build](v1.1.1-8-ge6dd0a9)
-Pachinko no Dendou CR Nanashi | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Pachinko no Dendou CR Nanashi | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
 Pandora no Yume | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=irKz5kv5tis) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Panzer Front | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=qn2dNrn0ey4) | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a) 
 Patisserie na Nyanko: Hatsukoi wa Ichigo Aji | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
