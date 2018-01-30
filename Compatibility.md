@@ -500,7 +500,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 O.to.i.Re: Dreamcast Sequencer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Ogami Ichiro Funtouki: Sakura Taisen Kayou Show "Benitokage" Yori | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Omikron: The Nomad Soul | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
-Omoide ni Kawaru Kimi: Memories Off | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Omoide ni Kawaru Kimi: Memories Off | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
 Ooga Booga | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
 Orange Pocket: Cornet | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Oukahouzin: Ouka Sakishi Toki | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
