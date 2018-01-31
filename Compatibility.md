@@ -221,6 +221,7 @@ Fatal Fury: Mark of the Wolves | ![#3fef2f](https://placehold.it/15/3fef2f/00000
 Fighting Force 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fighting Vipers 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fire Pro Wrestling D | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+First Kiss Monogatari | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/31/2018-[Build](v1.1.1-8-ge6dd0a9)
 First Kiss Monogatari II: Anata ga Irukara | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Flag to Flag | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, screen flickering | | 10/19/2017-[Build](https://github.com/inolen/redream/commit/f6dbdbcd0286298884e7f8502facd77358561d55)
 Floigan Bros. Episode 1 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
@@ -239,6 +240,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Gaia Master Kessen! Seikiou Densetsu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 [Gauntlet Legends](https://segaretro.org/Gauntlet_Legends) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=IUR-vczVifo)
+Generator Vol. 1 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/31/2018-[Build](v1.1.1-8-ge6dd0a9)
 Generator Vol. 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Get!! Colonies | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 [Ghost Blade](https://segaretro.org/Ghost_Blade) | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
@@ -481,8 +483,8 @@ NHL 2K | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/2
 NHL 2K2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Nightmare Creatures II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related Issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Nihon Pro Mahjong Renmei Kounin: Tetsuman Menkyokaiden | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
-Nijuuei | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Nishikaze no Rhapsody | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
+Nijuuei | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
+Nishikaze no Rhapsody | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE)| | 01/31/2018-[Build](v1.1.1-8-ge6dd0a9)
 Nobunaga no Yabou: Reppuden | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/24/2018-[Build](v1.1.1-1-g04e1b5f)
 Nobunaga no Yabou: Shouseiroku with Power-Up Kit | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 
@@ -637,7 +639,7 @@ Sengoku Turb | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Sengoku Turb: Fanfan I love me Dunce-doubletendre | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sentimental Graffiti 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sentimental Graffiti: Yakusoku | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
-Seventh Cross Evolution | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
+Seventh Cross Evolution | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/31/2018-[Build](v1.1.1-8-ge6dd0a9)
 Seventh Cross F.I.D. | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Shadow Man | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RjZvTa1yajo) | 10/26/2017-[Build](https://github.com/inolen/redream/commit/1ce904f5a9104b1fedf67c8ee46410925d130457)
 Shanghai Dynasty | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -651,7 +653,6 @@ Shinseiki Evangelion: Ayanami Ikusei Keikaku | ![#3fef2f](https://placehold.it/1
 Shinseiki Evangelion: Typing E-Keikaku | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Shinseiki Evangelion: Typing Hokan Keikaku | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Shirotsumesouwa: Episode of the Clovers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
-Shutokou Battle 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Silent Scope | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/28/2017-[Build](v1.0.0-80-gb8b5857)
 Silver | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
 Simple 2000 Series DC Vol.01: Bitter Sweet Fools: The Renai Adventure | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/16/2017-[Build](v1.0.0-52-g9d873fd )
