@@ -41,7 +41,6 @@ Aikagi: Hidamari to Kanojo no Heyagi | ![#3fef2f](https://placehold.it/15/3fef2f
 Air | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Airforce Delta |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Akihabara Dennou-gumi Pata Pies! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
-Alabama Meets Will Vi | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Alice's Mom's Rescue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Alien Front Online |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Alone in the Dark - The New Nightmare | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.1.0)
@@ -163,10 +162,6 @@ Disney/Pixar's Toy Story 2: Buzz Lightyear to the Rescue! | ![#3fef2f](https://p
 Divi-Dead| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Doguu Senki: Haou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Doki Doki Idol Star Seeker Remix | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
-Doricatch Series: Celsior | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Doricatch Series: Estima | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Doricatch Series: FunCargo | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
-Doricatch Series: Gaia | ![#000000](https://placehold.it/15/000000/000000?text=+) Unknown
 Doricatch Series: Land Cruiser 100/Cygnus | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Dousoukai 2 Again & Refrain | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/08/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Draconus Cult of the Wyrm | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=dIOy8eEeqOE) | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
