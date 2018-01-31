@@ -484,7 +484,7 @@ NHL 2K2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/
 Nightmare Creatures II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related Issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Nihon Pro Mahjong Renmei Kounin: Tetsuman Menkyokaiden | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Nijuuei | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
-Nishikaze no Rhapsody | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE)| | 01/31/2018-[Build](v1.1.1-8-ge6dd0a9)
+Nishikaze no Rhapsody | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)| | 01/31/2018-[Build](v1.1.1-8-ge6dd0a9)
 Nobunaga no Yabou: Reppuden | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/24/2018-[Build](v1.1.1-1-g04e1b5f)
 Nobunaga no Yabou: Shouseiroku with Power-Up Kit | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 
