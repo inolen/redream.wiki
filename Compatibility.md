@@ -36,7 +36,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Aero Dancing Todoroki Taichou no Himitsu Disc | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 AeroWings 1 |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 AeroWings 2 |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
-After...: Wasureenu Kizuna | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
+After...: Wasureenu Kizuna | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/06/2018-[Build](v1.1.3-3-gc6d61a4)
 Aikagi: Hidamari to Kanojo no Heyagi | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 Air | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Airforce Delta |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
