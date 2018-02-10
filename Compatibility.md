@@ -45,7 +45,7 @@ Alice's Mom's Rescue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) 
 Alien Front Online |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Alone in the Dark - The New Nightmare | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.1.0)
 Angel Present | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=i-_YHKvkpb4) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
-Angel Wish: Kimi no Egao ni Chu! | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
+Angel Wish: Kimi no Egao ni Chu! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 Animastar | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Ao no 6-go Saigetsufutai Hito: Time and Tide | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Aqua GT |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable, some glitches in menus. | [Video.](https://www.youtube.com/watch?v=doqKX1BZQGs)
@@ -212,7 +212,7 @@ Extra Cawaii! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playabl
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-F1 Racing Championship | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 
+F1 Racing Championship | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 F1 World Grand Prix (Europe) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 F1 World Grand Prix II (Europe) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 F355 Challenge | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
