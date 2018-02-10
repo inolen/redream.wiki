@@ -60,7 +60,7 @@ Atsumare! Guru Guru Onsen BB | ![#3fef2f](https://placehold.it/15/3fef2f/000000?
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Baldr Force EXE |  ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
+Baldr Force EXE |  ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 Bang! Gunship Elite |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Bangai-O | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=WQazNQUKTPA) | 10/13/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
 Bass Rush Dream: EcoGear PowerWorm Championship | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -98,7 +98,7 @@ Capcom vs. SNK: Millennium Fight 2000 | ![#3fef2f](https://placehold.it/15/3fef2
 Card of Destiny: Hikari to Yami no Tougousha | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Cardcaptor Sakura: Tomoyo no Video Daisakusen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Carrier | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Castle Fantasia Seima Taisen | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
+Castle Fantasia Seima Taisen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 Cave Story | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 01/22/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Centipede | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Championship Surfer | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -117,7 +117,7 @@ Comic Party | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|
 Confidential Mission | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Conflict Zone | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/21/2018-[Build](v1.1.0-12-g2aea7af)
 Cool Cool Toon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nraehACEihk) |11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
-Cool Herders | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
+Cool Herders | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 Cosmic Smash | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 CR Hissatsu Shigotonin Pachitte Chonmage @VPACHI | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/01/2017-[Build](https://github.com/inolen/redream/commit/ff4eefa36dc4f7c457a545966648f2dcfda2877e)
 Crazy Taxi 1| ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
