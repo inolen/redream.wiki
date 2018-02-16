@@ -358,7 +358,7 @@ The King of Fighters: Evolution | ![#3fef2f](https://placehold.it/15/3fef2f/0000
 KISS Psycho Circus: The Nightmare Child | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Kita e. Photo Memories | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Kita e. White Illumination|![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 10/31/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
-Kitahei Gold | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
+Kitahei Gold | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85)| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Kiteretsu Boy's Gangagan | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Konohana 2: Todokanai Requiem | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Konohana: True Report | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
