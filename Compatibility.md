@@ -623,7 +623,6 @@ Sega Bass Fishing | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Bro
 Sega Bass Fishing 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sega Extreme Sports | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Sega GT | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Sega Kara | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Sega Marine Fishing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Sega Rally 2 |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Sega Smash Pack Volume 1 | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/17/2018-[Build](v1.1.4)
