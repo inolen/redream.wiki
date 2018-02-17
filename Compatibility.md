@@ -176,7 +176,7 @@ Dynamite Cop | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Ecco the Dolphin: Defender of the Future | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/21/2018-[Build](v1.1.0-12-g2aea7af)
+Ecco the Dolphin: Defender of the Future | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/17/2018-[Build](v1.1.4)
 ECW Anarchy Rulz | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/17/2018-[Build](v1.1.4)
 ECW Hardcore Revolution | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Eisei Meijin III: Game Creator Yoshimura Nobuhiro no Zunou | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
@@ -221,7 +221,7 @@ Fighting Force 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Play
 Fighting Vipers 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fire Pro Wrestling D | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 First Kiss Monogatari | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/31/2018-[Build](v1.1.1-8-ge6dd0a9)
-First Kiss Monogatari II: Anata ga Irukara | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+First Kiss Monogatari II: Anata ga Irukara | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/17/2018-[Build](v1.1.4)
 Flag to Flag | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, screen flickering | | 10/19/2017-[Build](https://github.com/inolen/redream/commit/f6dbdbcd0286298884e7f8502facd77358561d55)
 Floigan Bros. Episode 1 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 For Symphony: With All One's Heart |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -361,7 +361,7 @@ Kitahei Gold | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (
 Kiteretsu Boy's Gangagan | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Konohana 2: Todokanai Requiem | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Konohana: True Report | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
-Kuon no Kizuna: Sairinshou | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
+Kuon no Kizuna: Sairinshou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |02/17/2018-[Build](v1.1.4)
 
 ### L
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -407,7 +407,7 @@ MDK 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11
 Mei ☆ Puru | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Memories Off 2nd | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Memories Off Complete | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
-Mercurius Pretty: End of the Century | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
+Mercurius Pretty: End of the Century | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |02/17/2018-[Build](v1.1.4)
 Merge: Marginal | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 Metal Wolf |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Metropolis Street Racer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -526,7 +526,7 @@ Planet Ring | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |
 Plasma Sword: Nightmare of Bilstein |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| [video](https://www.youtube.com/watch?v=IXtewz_A2zw) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/5e35a2649fc626378e3336f542fe7152925cdf15)
 Plus Plum | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Pocke-Kano: Yumi-Shizuka-Fumio | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
-POD 2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
+POD 2 | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |02/17/2018-[Build](v1.1.4)
 Pop'n Music | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Pop'n Music 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Pop'n Music 3 Append Disc | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
@@ -661,7 +661,7 @@ Sister Princess Premium Edition | ![#3fef2f](https://placehold.it/15/3fef2f/0000
 Skies of Arcadia | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/17/2018-[Build](v1.1.0)
 Slave Zero | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 14/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Sno-Cross Championship Racing |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Snow | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (close the emulator after the intro)| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Snow | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |02/17/2018-[Build](v1.1.4)
 Soccer Tsuku Tokudaigou 2: J.League Pro Soccer Club o Tsukurou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
 Soccer Tsuku Tokudaigou: J.League Pro Soccer Club o Tsukurou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
 Soldier of Fortune | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-ge8e0afe)
