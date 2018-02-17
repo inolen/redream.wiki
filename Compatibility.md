@@ -818,7 +818,6 @@ Yoshia no Oka de Nekoronde...|![#ff0000](https://placehold.it/15/ff0000/000000?t
 Yu Suzuki Game Works Vol. 1 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
 Yukawa Motosenmu no Otakara Sagashi| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Yuki Gatari |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/4ad4fafb5497e6db4581cbeecc677fc1503b706c)
-Yume Baken '99 Internet |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts|| 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Yume no Tsubasa: Fate of Heart | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Yuukyuu Gensoukyoku 3: Perpetual Blue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 
