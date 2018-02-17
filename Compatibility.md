@@ -607,7 +607,6 @@ Sakura Taisen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playabl
 Sakura Taisen 2: Kimi, Shinitamou Koto Nakare | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Sakura Taisen 3: Paris wa Moeteiru ka | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
 Sakura Taisen 4: Koi Seyo, Otome | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
-Sakura Taisen Complete Box | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 26/12/2017-[Build](v1.0.0-75-g95ca5fd)
 Sakura Taisen Online - Teito no Yuugana Hibi | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |01/28/2018-[Build](v1.1.1-8-ge6dd0a9)
 Sakura Taisen Online - Paris no Nagai Hibi | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |01/28/2018-[Build](v1.1.1-8-ge6dd0a9)
 Samba de Amigo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
