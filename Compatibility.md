@@ -177,7 +177,7 @@ Dynamite Cop | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 Ecco the Dolphin: Defender of the Future | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/21/2018-[Build](v1.1.0-12-g2aea7af)
-ECW Anarchy Rulz | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/09/2017-[Build](v1.1.4)
+ECW Anarchy Rulz | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/17/2018-[Build](v1.1.4)
 ECW Hardcore Revolution | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Eisei Meijin III: Game Creator Yoshimura Nobuhiro no Zunou | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 Eldorado Gate Vol. 1 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-69-g856aad5)
@@ -748,7 +748,7 @@ Trizeal | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [v
 Tsukiha Higashini Hiha Nishini: Operation Sanctuary | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
 Tsuushin Taisen Logic Battle Daisessen | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Twinkle Star Sprites | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/06/2017-[Build](v1.0.0-106-g8329afc)
-Typing of the Date | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
+Typing of the Date | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 02/17/2018-[Build](v1.1.4)
 The Typing of the Dead | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 
 ### U
