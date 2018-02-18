@@ -510,7 +510,7 @@ Pachi-Slot Teiou Dream Slot: Olympia SP | ![#3fef2f](https://placehold.it/15/3fe
 Pachinko no Dendou CR Nanashi | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
 Pandora no Yume | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=irKz5kv5tis) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Panzer Front | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=qn2dNrn0ey4) | 11/10/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a) 
-Patisserie na Nyanko: Hatsukoi wa Ichigo Aji | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
+Patisserie na Nyanko: Hatsukoi wa Ichigo Aji | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/18/2018-[Build](v1.1.4)
 Pen Pen TriIceLon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-12-gc22cad2)
 Pen Pen TriIceLon Tentou Taikenban | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
 Phantasy Star Online |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
