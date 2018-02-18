@@ -48,7 +48,7 @@ Angel Present | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playabl
 Angel Wish: Kimi no Egao ni Chu! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 Animastar | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Ao no 6-go Saigetsufutai Hito: Time and Tide | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Aqua GT |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable, some glitches in menus. | [Video.](https://www.youtube.com/watch?v=doqKX1BZQGs)
+Aqua GT |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable | [Video.](https://www.youtube.com/watch?v=doqKX1BZQGs)
 Armada | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705) 
 Army Men - Sarge's Heroes | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/13/2018-[Build](v1.0.0-125-gf1a0fe2)
 Atari Anniversary Edition |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705) 
@@ -201,7 +201,7 @@ Evil Dead: Hail to the King |![#ebf442](https://placehold.it/15/ebf442/000000?te
 Evil Twin: Cyprien's Chronicles | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Q5g2w3-HiAs) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Evolution 2: Far Off Promise | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Evolution: The World of Sacred Device | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=cjeJMwPmSYo)
-Exhibition of Speed | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Starts, in game
+Exhibition of Speed | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Exodus Guilty Neos | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
 Expendable | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7Ok2RjDi82I)
 Extra Cawaii! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-69-g856aad5)
@@ -783,7 +783,7 @@ Virtua Tennis 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playa
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 Wacky Races |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable| [Video.](https://www.youtube.com/watch?v=j1uHQLvQ_4A)
-[Walt Disney World Quest: Magical Racing Tour](https://segaretro.org/Walt_Disney_World_Quest:_Magical_Racing_Tour) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable, but very bad sound. | [Video.](https://www.youtube.com/watch?v=Ra0lwR0mi8M)
+[Walt Disney World Quest: Magical Racing Tour](https://segaretro.org/Walt_Disney_World_Quest:_Magical_Racing_Tour) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [Video](https://www.youtube.com/watch?v=Ra0lwR0mi8M)
 Weakness Hero Torauman DC | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Web Mystery: Yochimu Wo Miru Neko | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
 Wetrix+ | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 13/12/2017-[Build](v1.0.0-38-g4c4bf71)
