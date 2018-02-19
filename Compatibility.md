@@ -115,7 +115,7 @@ Close to: Inori no Oka |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)
 Coaster Works | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/16/2018-[Build](v1.0.0)
 Comic Party | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Confidential Mission | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Conflict Zone | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/21/2018-[Build](v1.1.0-12-g2aea7af)
+Conflict Zone | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/19/2018-[Build](v1.1.4-30-g8c74d30)
 Cool Cool Toon | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=nraehACEihk) |11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Cool Herders | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 Cosmic Smash | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
