@@ -192,7 +192,7 @@ Elysion: Eien no Sanctuary |![#3fef2f](https://placehold.it/15/3fef2f/000000?tex
 Erde: Nezu no Kinoshitade |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Es | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 ESPN International Track & Field| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.0.0-136-g84d98c9)
-ESPN NBA 2Night | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+ESPN NBA 2Night | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts | | 02/20/2018-[Build](v1.1.5)
 European Super League | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Eve Zero Kanzenban: Ark of the Matter | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Ever 17: the out of infinity | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
