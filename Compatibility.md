@@ -278,7 +278,7 @@ Guru Guru Onsen 3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Pla
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Hanagumi Taisen Columns 2 | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/22/2018-[Build](v1.1.0-10-g137db00)
+Hanagumi Taisen Columns 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/19/2018-[Build](v1.1.4-32-g2e86bf9)
 Happy Breeding |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Happy Lesson |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Happy Lesson: First Lesson | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
@@ -325,7 +325,7 @@ Jahmong | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/
 Jeremy McGrath Supercross 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/16/2018-[Build](v1.0.0)
 Jet Coaster Dream 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Jet Set Radio| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
-Jikkyou Powerful Pro Yakyuu Dreamcast Edition | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |
+Jikkyou Powerful Pro Yakyuu Dreamcast Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/19/2018-[Build](v1.1.4-32-g2e86bf9)
 Jimmy White's 2: Cueball |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Jinsei Game for Dreamcast | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Jissen Pachi-Slot Hisshouhou! @VPACHI: Kongdom | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/22/2018-[Build](v1.1.0-10-g137db00)
@@ -684,7 +684,7 @@ Star Wars: Episode I Racer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?te
 StarLancer | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Street Fighter Alpha 3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable |[video](https://www.youtube.com/watch?v=GYKGt6v2JCY) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Street Fighter III: 3rd Strike | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable  | [video](https://www.youtube.com/watch?v=YcxZYcs0iNU)
-Street Fighter III: Double Impact | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/16/2018-[Build](v1.0.0)
+Street Fighter III: Double Impact | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/19/2018-[Build](v1.1.4-32-g2e86bf9)
 Stunt GP | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RpbQE9IrrJI) | 11/11/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Stupid Invaders | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken | | 11/21/2017-[Build](https://github.com/inolen/redream/commit/0e2a9b563d24dbf054ab4ded2a6994d28c6baac0)
 Sturmwind | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=y9g0ZOz3ZIQ) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
@@ -698,7 +698,7 @@ Super Puzzle Fighter II Turbo |![#3fef2f](https://placehold.it/15/3fef2f/000000?
 Super Robot Taisen Alpha For Dreamcast | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Super Runabout|![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/23/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Super Runabout: San Francisco Edition| ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue:[#85](https://github.com/inolen/redream/issues/85) | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
-Super Street Fighter II X for Matching Service |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Super Street Fighter II X for Matching Service | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/19/2018-[Build](v1.1.4-32-g2e86bf9)
 Surf Rocket Racers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Suzuki Alstare Extreme Racing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=BBvjbAthb7c) | 10/23/2017-[Build](https://github.com/inolen/redream/commit/1aa0dbf980620dddea95f5791030a10c60e3fd34)
 Sweet Season | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 27/12/2017-[Build](v1.0.0-75-g95ca5fd)
