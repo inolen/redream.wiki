@@ -76,9 +76,9 @@ Boku no Tennis Jinsei | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)
 Boku to, Bokura no Natsu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
 Bomber hehhe! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/ff7f103ffbc1b41fb074c2ba7e9bbdaf1de260f3)
 Bomberman Online | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
-Border Down | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=rGXQECaGtIY)
+Border Down | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
 Bounty Hunter Sarah: Holy Mountain no Teiou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=tVxh0QMZxEc) | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
-Buggy Heat | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [Video.](https://www.youtube.com/watch?v=vqCVk6qDhjE)
+Buggy Heat | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
 Bust-A-Move 4 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 
 ### C
@@ -156,7 +156,7 @@ Dino Crisis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|
 Disney's 102 Dalmatians: Puppies to the Rescue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 Disney's Dinosaur | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Disney's Donald Duck: Goin' Quackers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-[Disney/Pixar's Buzz Lightyear of Star Command](https://segaretro.org/Disney/Pixar%27s_Buzz_Lightyear_of_Star_Command) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [Videos.](https://www.youtube.com/watch?v=X2jsktdV3NQ)
+[Disney/Pixar's Buzz Lightyear of Star Command](https://segaretro.org/Disney/Pixar%27s_Buzz_Lightyear_of_Star_Command) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
 Disney/Pixar's Toy Story 2: Buzz Lightyear to the Rescue! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Divi-Dead| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Doguu Senki: Haou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
@@ -492,13 +492,13 @@ Nobunaga no Yabou: Shouseiroku with Power-Up Kit | ![#3fef2f](https://placehold.
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Ogami Ichiro Funtouki: Sakura Taisen Kayou Show "Benitokage" Yori | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
+Ogami Ichiro Funtouki: Sakura Taisen Kayou Show "Benitokage" Yori | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
 Omikron: The Nomad Soul | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/14/2017-[Build](v1.0.0-38-g4c4bf71)
 Omoide ni Kawaru Kimi: Memories Off | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
-Ooga Booga | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
+Ooga Booga | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
 Orange Pocket: Cornet | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
-Oukahouzin: Ouka Sakishi Toki | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
-Outtrigger | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
+Oukahouzin: Ouka Sakishi Toki | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
+Outtrigger | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
 
 ### P
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -521,10 +521,10 @@ Pia Carrot e Youkoso!! 3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text
 Pier Solar and the Great Architects | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Pizzicato Polka: Ensa Genya | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/24/2018-[Build](v1.1.1-1-g04e1b5f)
 Planet Ring | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
-Plasma Sword: Nightmare of Bilstein |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| [video](https://www.youtube.com/watch?v=IXtewz_A2zw) | 10/30/2017-[Build](https://github.com/inolen/redream/commit/5e35a2649fc626378e3336f542fe7152925cdf15)
+Plasma Sword: Nightmare of Bilstein |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| [video](https://www.youtube.com/watch?v=IXtewz_A2zw) | 02/22/2018-[Build](v1.1.5-9-gd8771ff )(https://github.com/inolen/redream/commit/5e35a2649fc626378e3336f542fe7152925cdf15)
 Plus Plum | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Pocke-Kano: Yumi-Shizuka-Fumio | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
-POD 2 | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| |02/17/2018-[Build](v1.1.4)
+POD 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
 Pop'n Music | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Pop'n Music 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/14/2017-[Build](v1.0.0-38-g4c4bf71)
 Pop'n Music 3 Append Disc | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
@@ -716,7 +716,7 @@ Tamakyuu |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 
 Tanaka Torahiko no Uru Toraryuu Shogi: Ibisha Anaguma-hen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/13/2017-[Build](v1.0.0-38-g4c4bf71)
 Tantei Shinshi Dash! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/13/2017-[Build](v1.0.0-38-g4c4bf71)
 Taxi 2: Le Jeu | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Tech Romancer | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+Tech Romancer | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
 Tee Off |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Tenohira wo, Taiyou Ni | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 01/17/2018-[Build](v1.1.0)
 Tentama: 1st Sunny Side | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/13/2017-[Build](v1.0.0-38-g4c4bf71)
