@@ -214,7 +214,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 F1 Racing Championship | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 F1 World Grand Prix (Europe) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 F1 World Grand Prix II (Europe) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
-F355 Challenge | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
+F355 Challenge | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/23/2018-[Build](v1.1.5-10-g7516323)
 Fast Striker |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Fatal Fury: Mark of the Wolves | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.0.0-136-g84d98c9)
 Fighting Force 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
@@ -498,7 +498,7 @@ Omoide ni Kawaru Kimi: Memories Off | ![#3fef2f](https://placehold.it/15/3fef2f/
 Ooga Booga | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
 Orange Pocket: Cornet | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 Oukahouzin: Ouka Sakishi Toki | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
-Outtrigger | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
+Outtrigger | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/23/2018-[Build](v1.1.5-10-g7516323)
 
 ### P
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -545,6 +545,7 @@ Pro Yakyuu Team o Tsukurou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?t
 Pro Yakyuu Team o Tsukurou! & Asobou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Pro-Pinball Trilogy | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Project Justice |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|[video](https://www.youtube.com/watch?v=nL3lNgZnyC8)
+Propeller Arena | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/23/2018-[Build](v1.1.5-10-g7516323)
 Psychic Force 2012 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Psyvariar 2: The Will To Fabricate | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/22/2018-[Build](v1.1.5-9-gd8771ff)
 Puyo Pop Fever | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=AUYqsG4xxpI) | 11/14/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
