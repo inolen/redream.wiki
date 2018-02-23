@@ -320,7 +320,7 @@ Izumo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-J.League Pro Soccer Club o Tsukurou! (Dreamcast) | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
+J.League Pro Soccer Club o Tsukurou! (Dreamcast) |  ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/23/2018-[Build](v1.1.5-10-g7516323)
 Jahmong | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Jeremy McGrath Supercross 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/16/2018-[Build](v1.0.0)
 Jet Coaster Dream 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
@@ -769,7 +769,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 V-Rally 2: Expert Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=7anhRQB41Xo)
 Vampire Chronicle for Matching Service | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Vanishing Point | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Vermilion Desert | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
+Vermilion Desert | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/23/2018-[Build](v1.1.5-10-g7516323)
 Vigilante 8: Second Offense | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=n2hX5Lo4cs4)
 Virtua Athlete 2K | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.1.0)
 Virtua Cop 2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
