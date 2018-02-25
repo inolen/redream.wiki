@@ -239,8 +239,8 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 Gaia Master Kessen! Seikiou Densetsu | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Gakkyuu Ou Yamazaki: Yamazaki Oukoku Daifunsou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 [Gauntlet Legends](https://segaretro.org/Gauntlet_Legends) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=IUR-vczVifo)
-Generator Vol. 1 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/31/2018-[Build](v1.1.1-8-ge6dd0a9)
-Generator Vol. 2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
+Generator Vol. 1 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/25/2018-[Build](v1.1.5-14-g2d6eac2)
+Generator Vol. 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/25/2018-[Build](v1.1.5-14-g2d6eac2)
 Get!! Colonies | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 [Ghost Blade](https://segaretro.org/Ghost_Blade) | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| |
 Giant Gram 2000: Zen Nihon Pro Wres 3 Eikou no Yuushatachi |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
