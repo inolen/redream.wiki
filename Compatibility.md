@@ -50,7 +50,7 @@ Animastar | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 Ao no 6-go Saigetsufutai Hito: Time and Tide | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Aqua GT |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable | [Video.](https://www.youtube.com/watch?v=doqKX1BZQGs)
 Armada | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705) 
-Army Men - Sarge's Heroes | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/13/2018-[Build](v1.0.0-125-gf1a0fe2)
+Army Men - Sarge's Heroes | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/25/2018-[Build](v1.1.5-14-g2d6eac2)
 Atari Anniversary Edition |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705) 
 Atsumare! Guru Guru Onsen |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Atsumare! Guru Guru Onsen BB | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
