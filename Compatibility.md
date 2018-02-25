@@ -67,7 +67,7 @@ Bass Rush Dream: EcoGear PowerWorm Championship | ![#3fef2f](https://placehold.i
 Battle Beaster | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Bikkuriman 2000 Viva! Festival! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Biohazard Code: Veronica Kanzenban | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
-Black/Matrix Advanced | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
+Black/Matrix Advanced | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 Blue Stinger |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=81cxMyIg8nM)
 Blue-Sky-Blue: Sora o Mau Tsubasa | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Boko Yume no Tatsujin | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
@@ -97,10 +97,10 @@ Capcom vs. SNK Millennium Fight 2000 Pro | ![#3fef2f](https://placehold.it/15/3f
 Capcom vs. SNK: Millennium Fight 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Sd56h_6xqks)
 Card of Destiny: Hikari to Yami no Tougousha | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/18/2018-[Build](v1.1.4)
 Cardcaptor Sakura: Tomoyo no Video Daisakusen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
-Carrier | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
+Carrier | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 Castle Fantasia Seima Taisen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 Cave Story | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 01/22/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Centipede | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/06/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
+Centipede | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 Championship Surfer | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Chaos Field | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/16/2018-[Build](v1.0.0)
 Charge 'N Blast | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
@@ -108,7 +108,7 @@ Cherry Blossom | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken
 Chicken Run | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 Chocolat: Maid Cafe "Curio" | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/14/2017-[Build](v1.0.0-38-g4c4bf71)
 Chou Hatsumei Boy Kani Pan: Bousou Roboto no Nazo!? | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Christmas Seaman: Omoi o Tsutaeru Mou Hitotsu no Houhou | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
+Christmas Seaman: Omoi o Tsutaeru Mou Hitotsu no Houhou | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 ChuChu Rocket! |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Cleopatra Fortune |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=MYOlvICXTGw) | 11/18/2017-[Build](https://github.com/inolen/redream/commit/a23a145a60cc376de35b3d8085d944298696f969)
 Close to: Inori no Oka |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/ff7f103ffbc1b41fb074c2ba7e9bbdaf1de260f3)
@@ -151,7 +151,7 @@ Derby Tsuku 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playabl
 Derby Tsuku: Derby Ba wo Tsukurou! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/25/2018-[Build](v1.1.1-1-g04e1b5f)
 DeSpiria | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
 Di Gi Charat Fantasy | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
-Digital Keiba Shinbun: My Trackman | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+Digital Keiba Shinbun: My Trackman | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 Dino Crisis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Disney's 102 Dalmatians: Puppies to the Rescue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |
 Disney's Dinosaur | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/17/2017-[Build](v1.0.0-52-g9d873fd)
@@ -177,8 +177,8 @@ Dynamite Cop | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 Ecco the Dolphin: Defender of the Future | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/17/2018-[Build](v1.1.4)
-ECW Anarchy Rulz | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/17/2018-[Build](v1.1.4)
-ECW Hardcore Revolution | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+ECW Anarchy Rulz | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/25/2018-[Build](v1.1.5-10-g7516323)
+ECW Hardcore Revolution | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 Eisei Meijin III: Game Creator Yoshimura Nobuhiro no Zunou | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 Eldorado Gate Vol. 1 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-69-g856aad5)
 Eldorado Gate Vol. 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-69-g856aad5)
@@ -197,7 +197,7 @@ European Super League | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)
 Eve Zero Kanzenban: Ark of the Matter | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Ever 17: the out of infinity | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Ever 17: the out of infinity: Premium Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/23/2018-[Build](v1.1.0-13-g1ca3f0c)
-Evil Dead: Hail to the King |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
+Evil Dead: Hail to the King |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 Evil Twin: Cyprien's Chronicles | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Q5g2w3-HiAs) | 11/16/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 Evolution 2: Far Off Promise | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Evolution: The World of Sacred Device | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=cjeJMwPmSYo)
@@ -371,8 +371,8 @@ L.O.L. | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01
 Lake Masters Pro Dreamcast plus! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Langrisser Millennium | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/21/2018-[Build](v1.1.0-9-g9f1a01a)
 The Last Blade 2: Heart of the Samurai | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/13/2018-[Build](v1.0.0-125-gf1a0fe2)
-Last Hope | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts | | 01/13/2018-[Build](v1.0.0-125-gf1a0fe2)
-Le Mans 24 Hours | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/13/2018-[Build](v1.0.0-125-gf1a0fe2)
+Last Hope | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts | | 02/25/2018-[Build](v1.1.5-10-g7516323)
+Le Mans 24 Hours | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 Legacy of Kain: Soul Reaver | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/06/2018-[Build](v1.1.3-3-gc6d61a4)
 Looney Tunes: Space Race | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=1uEYIyXfOs8) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Love Hina: Smile Again | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/22/2017-[Build](https://github.com/inolen/redream/commit/a8a130ebfa89468320472f50162376fdb034fbe0)
@@ -391,10 +391,10 @@ Mahjong Taikai II Special | ![#3fef2f](https://placehold.it/15/3fef2f/000000?tex
 Majo no Ochakai |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/26/2017-[Build](https://github.com/inolen/redream/commit/cdfbb58a6b49ba9c27b390119ea96a5bd79724b2)
 Maken X | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=jGhq4VIdJyE) | 10/23/2017-[Build](https://github.com/inolen/redream/commit/1aa0dbf980620dddea95f5791030a10c60e3fd34)
 Maqiupai | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
-Marie & Elie no Atelier: Zauruburugu no Renkinjutsushi 1-2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 12/27/2017-[Build](v1.0.0-75-g95ca5fd)
+Marie & Elie no Atelier: Zauruburugu no Renkinjutsushi 1-2 | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 Marionette Company | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Marionette Company 2 | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Marionette Handler | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/27/2018-[Build](v1.1.1-7-gac0aa4c)
+Marionette Handler | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 Marionette Handler 2 | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/27/2018-[Build](v1.1.1-7-gac0aa4c)
 Mars Matrix | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/17/2018-[Build](v1.1.0)
 Marvel vs. Capcom 2: New Age of Heroes| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
@@ -559,7 +559,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Q*bert | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Quake III Arena | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
-Quiz Aa! Megami-sama: Tatakau Tsubasa to Tomoni | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
+Quiz Aa! Megami-sama: Tatakau Tsubasa to Tomoni | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 
 ### R
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -703,7 +703,7 @@ Super Street Fighter II X for Matching Service | ![#3fef2f](https://placehold.it
 Surf Rocket Racers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Suzuki Alstare Extreme Racing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=BBvjbAthb7c) | 10/23/2017-[Build](https://github.com/inolen/redream/commit/1aa0dbf980620dddea95f5791030a10c60e3fd34)
 Sweet Season | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 12/27/2017-[Build](v1.0.0-75-g95ca5fd)
-Sword of the Berserk: Guts' Rage | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts
+Sword of the Berserk: Guts' Rage | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 Sydney 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/14/2017-[Build](v1.0.0-38-g4c4bf71)
 
 ### T
