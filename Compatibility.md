@@ -177,8 +177,8 @@ Dynamite Cop | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 Ecco the Dolphin: Defender of the Future | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/17/2018-[Build](v1.1.4)
-ECW Anarchy Rulz | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/25/2018-[Build](v1.1.5-10-g7516323)
-ECW Hardcore Revolution | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/25/2018-[Build](v1.1.5-10-g7516323)
+ECW Anarchy Rulz | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/25/2018-[Build](v1.1.5-14-g2d6eac2)
+ECW Hardcore Revolution | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/25/2018-[Build](v1.1.5-14-g2d6eac2)
 Eisei Meijin III: Game Creator Yoshimura Nobuhiro no Zunou | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 12/24/2017-[Build](v1.0.0-75-g95ca5fd)
 Eldorado Gate Vol. 1 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-69-g856aad5)
 Eldorado Gate Vol. 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/23/2017-[Build](v1.0.0-69-g856aad5)
