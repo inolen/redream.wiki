@@ -498,7 +498,7 @@ Omoide ni Kawaru Kimi: Memories Off | ![#3fef2f](https://placehold.it/15/3fef2f/
 Ooga Booga | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
 Orange Pocket: Cornet | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 Oukahouzin: Ouka Sakishi Toki | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
-Outtrigger | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/23/2018-[Build](v1.1.5-10-g7516323)
+Outtrigger | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/26/2018-[Build](v1.1.5-18-g4fbbf41)
 
 ### P
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
