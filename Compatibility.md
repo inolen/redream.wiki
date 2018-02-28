@@ -67,7 +67,7 @@ Bass Rush Dream: EcoGear PowerWorm Championship | ![#3fef2f](https://placehold.i
 Battle Beaster | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Bikkuriman 2000 Viva! Festival! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Biohazard Code: Veronica Kanzenban | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
-Black/Matrix Advanced | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/25/2018-[Build](v1.1.5-10-g7516323)
+Black/Matrix Advanced | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/28/2018-[Build](v1.1.6-8-g885c751)
 Blue Stinger |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=81cxMyIg8nM)
 Blue-Sky-Blue: Sora o Mau Tsubasa | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Boko Yume no Tatsujin | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
