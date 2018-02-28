@@ -790,7 +790,7 @@ Weakness Hero Torauman DC | ![#3fef2f](https://placehold.it/15/3fef2f/000000?tex
 Web Mystery: Yochimu Wo Miru Neko | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/13/2017-[Build](v1.0.0-38-g4c4bf71)
 Wetrix+ | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/13/2017-[Build](v1.0.0-38-g4c4bf71)
 What's Shenmue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/16/2017-[Build](v1.0.0-52-g9d873fd )
-Who Wants to Be a Millionaire? | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 17/02/2018-[Build](v1.1.4)
+Who Wants to Be a Millionaire? | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/28/2018-[Build](v1.1.6-8-g885c751)
 Who Wants to Beat Up a Millionaire | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Wild Metal | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE). Related issue: [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Wind and Water: Puzzle Battles | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
