@@ -371,7 +371,7 @@ L.O.L. | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01
 Lake Masters Pro Dreamcast plus! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Langrisser Millennium | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/21/2018-[Build](v1.1.0-9-g9f1a01a)
 The Last Blade 2: Heart of the Samurai | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/13/2018-[Build](v1.0.0-125-gf1a0fe2)
-Last Hope | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts | | 02/25/2018-[Build](v1.1.5-10-g7516323)
+Last Hope | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/28/2018-[Build](v1.1.6-8-g885c751)
 Le Mans 24 Hours | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/25/2018-[Build](v1.1.5-10-g7516323)
 Legacy of Kain: Soul Reaver | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/06/2018-[Build](v1.1.3-3-gc6d61a4)
 Looney Tunes: Space Race | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=1uEYIyXfOs8) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
