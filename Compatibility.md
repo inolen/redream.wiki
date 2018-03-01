@@ -18,7 +18,7 @@
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 [4x4 Evolution](https://segaretro.org/4x4_Evolution) |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken (Windows CE) [#85](https://github.com/inolen/redream/issues/85) | | 10/31/2017-[Build](https://github.com/inolen/redream/commit/f97782e777240526a59dd3a688730a749fffdbf6)
-[4 Wheel Thunder](https://segaretro.org/4_Wheel_Thunder) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| ! [video](https://www.youtube.com/watch?v=synTIuG3WYk) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
+[4 Wheel Thunder](https://segaretro.org/4_Wheel_Thunder) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=synTIuG3WYk) | 11/17/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 [18 Wheeler: American Pro Trucker](https://segaretro.org/18_Wheeler:_American_Pro_Trucker) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 11/29/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 [21: Two One](https://segaretro.org/21:_Two_One) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/3f1de035572b8dd3d3cff714a24df814648c68ec)
 [90 Minutes - Sega Championship Football](https://segaretro.org/90_Minutes:_Sega_Championship_Football) | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.0.0-136-g84d98c9)
