@@ -97,7 +97,7 @@ Capcom vs. SNK Millennium Fight 2000 Pro | ![#3fef2f](https://placehold.it/15/3f
 Capcom vs. SNK: Millennium Fight 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=Sd56h_6xqks)
 Card of Destiny: Hikari to Yami no Tougousha | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/18/2018-[Build](v1.1.4)
 Cardcaptor Sakura: Tomoyo no Video Daisakusen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/03/2017-[Build](https://github.com/inolen/redream/commit/d27198606420d1559e6c06384f74e90db09d3da4)
-Carrier | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/25/2018-[Build](v1.1.5-10-g7516323)
+Carrier | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 04/20/2018-[Build](v1.1.7-13-g11e9e82)
 Castle Fantasia Seima Taisen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 Cave Story | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 01/22/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Centipede | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/25/2018-[Build](v1.1.5-10-g7516323)
@@ -228,7 +228,7 @@ For Symphony: With All One's Heart |![#ff0000](https://placehold.it/15/ff0000/00
 Fragrance Tale |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Frame Gride | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=vtnc_VCXZzE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Frogger 2: Swampy's Revenge | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/06/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Fur Fighters | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 03/23/2018-[Build](v1.1.6-42-gec0af5d)
+Fur Fighters | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 04/20/2018-[Build](v1.1.7-13-g11e9e82)
 Fushigi no Dungeon: Fuurai no Shiren Gaiden: Onnakenshi Asuka Kenzan! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 
 ### G
@@ -321,7 +321,7 @@ Izumo | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
 J.League Pro Soccer Club o Tsukurou! |  ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/23/2018-[Build](v1.1.5-10-g7516323)
-Jahmong | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
+Jahmong | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 04/20/2018-[Build](v1.1.7-13-g11e9e82)
 Jeremy McGrath Supercross 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/16/2018-[Build](v1.0.0)
 Jet Coaster Dream 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/17/2017-[Build](https://github.com/inolen/redream/commit/65ae576148a3d8095430fe5da540c4e012b5b4bf)
 Jet Set Radio| ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
@@ -602,7 +602,7 @@ Rush Rush Rally Racing | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Sakura Momoko Gekijou: Coji Coji |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
+Sakura Momoko Gekijou: Coji Coji |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 04/20/2018-[Build](v1.1.7-13-g11e9e82)
 Sakura Taisen | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Sakura Taisen 2: Kimi, Shinitamou Koto Nakare | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/26/2017-[Build](v1.0.0-75-g95ca5fd)
 Sakura Taisen 3: Paris wa Moeteiru ka | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/17/2018-[Build](v1.1.0)
@@ -638,7 +638,7 @@ Seventh Cross F.I.D. | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) 
 Shadow Man | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=RjZvTa1yajo) | 10/26/2017-[Build](https://github.com/inolen/redream/commit/1ce904f5a9104b1fedf67c8ee46410925d130457)
 Shanghai Dynasty | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Shenmue | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
-Shenmue II | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 01/29/2017-[Build](v1.1.1-8-ge6dd0a9)
+Shenmue II | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 04/20/2018-[Build](v1.1.7-13-g11e9e82)
 Shikigami no Shiro II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 02/22/2018-[Build](v1.1.5-9-gd8771ff)
 Shin Honkaku Hanafuda |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/25/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
 Shin Nihon Pro Wrestling Toukon Retsuden 4 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/28/2018-[Build](v1.1.1-8-ge6dd0a9)
