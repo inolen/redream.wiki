@@ -622,7 +622,7 @@ Sega Extreme Sports | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) P
 Sega GT | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Sega Marine Fishing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Sega Rally 2 |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Sega Smash Pack Volume 1 | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 02/26/2018-[Build](v1.1.6)
+Sega Smash Pack Volume 1 | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts [#85](https://github.com/inolen/redream/issues/85)| | 02/26/2018-[Build](v1.1.6)
 Sega Tetris | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/22/2017-[Build](v1.0.0-69-g856aad5)
 Sega Worldwide Soccer 2000 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/28/2018-[Build](v1.1.6-6-g4aafd77)
 Sega Worldwide Soccer 2000: Euro Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
@@ -744,8 +744,8 @@ Trizeal | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [v
 Tsukiha Higashini Hiha Nishini: Operation Sanctuary | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |02/17/2018-[Build](v1.1.4)
 Tsuushin Taisen Logic Battle Daisessen | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Twinkle Star Sprites | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/06/2017-[Build](v1.0.0-106-g8329afc)
-Typing of the Date | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus| | 02/17/2018-[Build](v1.1.4)
-The Typing of the Dead | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
+Typing of the Date | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus [#144](https://github.com/inolen/redream/issues/144) | | 02/17/2018-[Build](v1.1.4)
+The Typing of the Dead | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#144](https://github.com/inolen/redream/issues/144) | | 12/19/2017-[Build](v1.0.0-52-g9d873fd)
 
 ### U
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
