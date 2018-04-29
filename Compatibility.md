@@ -521,7 +521,7 @@ Pia Carrot e Youkoso!! 3 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text
 Pier Solar and the Great Architects | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Pizzicato Polka: Ensa Genya | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/24/2018-[Build](v1.1.1-1-g04e1b5f)
 Planet Ring | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts [#399](https://github.com/inolen/redream/issues/399)| | 12/16/2017-[Build](v1.0.0-52-g9d873fd)
-Plasma Sword: Nightmare of Bilstein |![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| [video](https://www.youtube.com/watch?v=IXtewz_A2zw) | 02/22/2018-[Build](v1.1.5-9-gd8771ff)
+Plasma Sword: Nightmare of Bilstein | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=IXtewz_A2zw) | 04/29/2018-[Build](v1.1.9-16-g68c64b3)
 Plus Plum | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#85](https://github.com/inolen/redream/issues/85) | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Pocke-Kano: Yumi-Shizuka-Fumio | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| |12/17/2017-[Build](v1.0.0-52-g9d873fd)
 POD 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/22/2018-[Build](v1.1.5-9-gd8771ff )
