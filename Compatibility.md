@@ -754,7 +754,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 UEFA Dream Soccer |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/20/2017-[Build](https://github.com/inolen/redream/commit/3909d42ee1c237b09650476a956b58484c63d8e5)
 UEFA Striker |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/28/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
-Ultimate Fighting Championship | ![#DCAF1C](https://placehold.it/15/DCAF1C/000000?text=+) Menus | | 02/22/2018-[Build](v1.1.5-9-gd8771ff)
+Ultimate Fighting Championship | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 04/30/2018-[Build](v1.1.9-20-g425fc7a)
 Under Defeat | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=tWOV-XV57kA)
 UnderCover AD2025 Kei | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#85](https://github.com/inolen/redream/issues/85) | | 11/30/2017-[Build](https://github.com/inolen/redream/commit/621f65ca788578460bdf31e7656558bc6456e705)
 Unreal Tournament | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable
