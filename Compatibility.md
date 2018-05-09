@@ -480,7 +480,7 @@ NFL Quarterback Club 2000 | ![#ff0000](https://placehold.it/15/ff0000/000000?tex
 NHL 2K | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/26/2018-[Build](v1.1.6)
 NHL 2K2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 04/26/2018-[Build](v1.1.9)
 Nightmare Creatures II | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
-Nihon Pro Mahjong Renmei Kounin: Tetsuman Menkyokaiden | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 05/09/2018-[Build](v1.1.9-38-g35a1332)
+Nihon Pro Mahjong Renmei Kounin: Tetsuman Menkyokaiden |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 05/09/2018-[Build](v1.1.9-38-g35a1332)
 Nijuuei | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
 Nishikaze no Rhapsody | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#85](https://github.com/inolen/redream/issues/85)| | 01/31/2018-[Build](v1.1.1-8-ge6dd0a9)
 Nobunaga no Yabou: Reppuden | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/24/2018-[Build](v1.1.1-1-g04e1b5f)
