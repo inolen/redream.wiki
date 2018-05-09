@@ -722,7 +722,7 @@ Tee Off |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable|| 11/
 Tenohira wo, Taiyou Ni | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 05/05/2018-[Build](v1.1.9-25-gfcdbc41)
 Tentama: 1st Sunny Side | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/13/2017-[Build](v1.0.0-38-g4c4bf71)
 Test Drive 6 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=0WpMenzfcA8) | 11/02/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
-Tetris 4D | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 05/05/2018-[Build](v1.1.9-25-gfcdbc41)
+Tetris 4D | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 05/09/2018-[Build](v1.1.9-38-g35a1332)
 Time Stalkers | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=eSKW_dqq_UE) | 10/29/2017-[Build](https://github.com/inolen/redream/commit/a082e4733d749a3425a7312ef9f996876f85ff74)
 Tokusatsu Bouken Katsugeki Super Hero Retsuden | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/26/2017-[Build](v1.0.0-75-g95ca5fd)
 Tokyo Bus Guide | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/16/2017-[Build](v1.0.0-52-g9d873fd )
