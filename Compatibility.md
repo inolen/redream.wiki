@@ -284,7 +284,7 @@ Happy Lesson |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#
 Happy Lesson: First Lesson | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 Harusame Youbi | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Headhunter | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable |[video](https://www.youtube.com/watch?v=a-EdONdA2Nk) | 11/22/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
-Heavy Metal Geomatrix |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/06/2017-[Build](v1.0.0-106-g8329afc)
+Heavy Metal Geomatrix |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=5_feg96L3ms) | 01/06/2017-[Build](v1.0.0-106-g8329afc)
 Heisei Mahjong Sou | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/27/2017-[Build](v1.0.0-75-g95ca5fd)
 Hello Kitty no Garden Panic |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
 Hello Kitty no Lovely Fruit Park |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#85](https://github.com/inolen/redream/issues/85)||11/27/2017-[Build](https://github.com/inolen/redream/commit/d0024b8c4236583ba01455fc5e4c6fbedfebc7f9)
