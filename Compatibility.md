@@ -48,7 +48,7 @@ Angel Present | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playabl
 Angel Wish: Kimi no Egao ni Chu! | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
 Animastar | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Ao no 6-go Saigetsufutai Hito: Time and Tide | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
-Aqua GT |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable | [Video.](https://www.youtube.com/watch?v=doqKX1BZQGs)
+Aqua GT |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable | |
 Armada | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#85](https://github.com/inolen/redream/issues/85) | | 05/05/2018-[Build](v1.1.9-25-gfcdbc41) 
 Army Men - Sarge's Heroes | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/25/2018-[Build](v1.1.5-14-g2d6eac2)
 Atari Anniversary Edition |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#85](https://github.com/inolen/redream/issues/85) | | 05/05/2018-[Build](v1.1.9-25-gfcdbc41)
@@ -141,7 +141,7 @@ Daytona USA 2001 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Play
 Dead or Alive 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=SJf0-4VTQE0) | 10/16/2017-[Build](https://github.com/inolen/redream/commit/9926e82a82d2d5ede22a4a48983ab1bfac5a1c87)
 Dead or Alive 2: Limited Edition | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.0.0-136-g84d98c9)
 Death Crimson 2: Meranito no Saidan | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.1.0)
-Death Crimson OX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.1.0)
+Death Crimson OX | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| [video](https://www.youtube.com/watch?v=T_rmlhoiMLI) | 01/15/2018-[Build](v1.1.0)
 Deep Fighter | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Demolition Racer: No Exit | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/15/2018-[Build](v1.0.0-136-g84d98c9)
 Dengen Tenshi Taisen Mahjong Shangri-La | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/12/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
@@ -784,8 +784,8 @@ Volgarr the Viking | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Pl
 
 Game |  Comments | Screenshots/Videos | Date/Build | 
 ------------ | ------------- | ------------- | -------------
-Wacky Races |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable| [Video.](https://www.youtube.com/watch?v=j1uHQLvQ_4A)
-[Walt Disney World Quest: Magical Racing Tour](https://segaretro.org/Walt_Disney_World_Quest:_Magical_Racing_Tour) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [Video](https://www.youtube.com/watch?v=Ra0lwR0mi8M)
+Wacky Races |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+)  Playable| |
+[Walt Disney World Quest: Magical Racing Tour](https://segaretro.org/Walt_Disney_World_Quest:_Magical_Racing_Tour) |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | |
 Weakness Hero Torauman DC | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/29/2017-[Build](v1.0.0-82-g58256b5)
 Web Mystery: Yochimu Wo Miru Neko | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/13/2017-[Build](v1.0.0-38-g4c4bf71)
 Wetrix+ | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/13/2017-[Build](v1.0.0-38-g4c4bf71)
