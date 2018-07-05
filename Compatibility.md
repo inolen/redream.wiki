@@ -585,7 +585,7 @@ Resident Evil 2 |![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken
 Resident Evil 3: Nemesis | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | [video](https://www.youtube.com/watch?v=1ltzr3fZ_bI) | 11/19/2017-[Build](https://github.com/inolen/redream/commit/ffc48584f1b6838717291a1bfd18519294d1a14a)
 Resident Evil Code: Veronica | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/18/2017-[Build](v1.0.0-52-g9d873fd)
 Revive...: Sosei | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/13/2017-[Build](v1.0.0-38-g4c4bf71)
-Rez | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 05/09/2018-[Build](v1.1.9-38-g35a1332)
+Rez | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 07/05/2018-[Build](v1.2.2-52-g5827962)
 The Ring: Terror's Realm | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/07/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
 Rippin' Riders | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/27/2017-[Build](v1.0.0-75-g95ca5fd)
 Roadsters |![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable | | 11/24/2017-[Build](https://github.com/inolen/redream/commit/5ca08dbb4df3a030119b81cd56e60eb154f18a18)
