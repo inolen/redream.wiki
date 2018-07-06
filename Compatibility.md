@@ -497,7 +497,7 @@ Omikron: The Nomad Soul | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=
 Omoide ni Kawaru Kimi: Memories Off | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 01/29/2018-[Build](v1.1.1-8-ge6dd0a9)
 Ooga Booga | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 05/27/2018-[Build](v1.1.9-92-g7b05ab7)
 Orange Pocket: Cornet | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/10/2018-[Build](v1.1.3-5-gd9d9705)
-Oukahouzin: Ouka Sakishi Toki | ![#ebf442](https://placehold.it/15/ebf442/000000?text=+) Starts| | 05/05/2018-[Build](v1.1.9-25-gfcdbc41)
+Oukahouzin: Ouka Sakishi Toki | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 07/06/2018-[Build](v1.2.3-3-gf49db0b)
 Outtrigger | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 02/26/2018-[Build](v1.1.5-18-g4fbbf41)
 
 ### P
@@ -559,7 +559,7 @@ Game |  Comments | Screenshots/Videos | Date/Build |
 ------------ | ------------- | ------------- | -------------
 Q*bert | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#85](https://github.com/inolen/redream/issues/85) | | 11/12/2017-[Build](https://github.com/inolen/redream/commit/57e2558da90efcd122a1d695d684ffb0d438cb5d)
 Quake III Arena | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 05/05/2018-[Build](v1.1.9-25-gfcdbc41)
-Quiz Aa! Megami-sama: Tatakau Tsubasa to Tomoni | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 05/05/2018-[Build](v1.1.9-25-gfcdbc41)
+Quiz Aa! Megami-sama: Tatakau Tsubasa to Tomoni | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 07/06/2018-[Build](v1.2.3-3-gf49db0b)
 
 ### R
 [0-9](#0-9) - [A](#a) - [B](#b) - [C](#c) - [D](#d) - [E](#e) - [F](#f) - [G](#g) - [H](#h) - [I](#i) - [J](#j) - [K](#k) - [L](#l) - [M](#m) - [N](#n) - [O](#o) - [P](#p) - [Q](#q) - [R](#r) - [S](#s) - [T](#t) - [U](#u) - [V](#v) - [W](#w) - [X](#x) - [Y](#y) - [Z](#z)
@@ -616,7 +616,7 @@ Sangokushi VI | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playabl
 Sangokushi VI with Power-Up Kit | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/27/2017-[Build](v1.0.0-75-g95ca5fd)
 Seaman | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#370](https://github.com/inolen/redream/issues/370)| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
 Seaman: Kindan no Pet: 2001 Nen Taiouban | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken [#370](https://github.com/inolen/redream/issues/370)| | 12/24/2017-[Build](v1.0.0-75-g7817a22)
-Sega Bass Fishing | ![#ff0000](https://placehold.it/15/ff0000/000000?text=+) Broken| | 05/09/2018-[Build](v1.1.9-38-g35a1332)
+Sega Bass Fishing | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 07/06/2018-[Build](v1.2.3-3-gf49db0b)
 Sega Bass Fishing 2 | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/20/2017-[Build](v1.0.0-52-g9d873fd)
 Sega Extreme Sports | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 03/23/2017-[Build](v1.1.6-42-gec0af5d)
 Sega GT | ![#3fef2f](https://placehold.it/15/3fef2f/000000?text=+) Playable| | 12/09/2017-[Build](https://github.com/inolen/redream/commit/e032445a089b90e597eed77baa0aa316614b92b7)
